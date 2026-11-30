@@ -1,5 +1,13 @@
 # ChangeLog
 
+## v1.32.0
+
+Symfony 8.2 required for the routing condition service
+
+- Requires `symfony/routing` ^8.2 (30/11/2026)
+- `GalleryRoutePrefix` takes `AsRoutingConditionService` from the Routing component (30/11/2026)
+- Tests sign their urls with an expiration (30/11/2026)
+
 ## v1.31.4
 
 Markdown lint allows the centred README banner

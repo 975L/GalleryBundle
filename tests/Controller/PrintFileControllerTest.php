@@ -65,7 +65,7 @@ class PrintFileControllerTest extends TestCase
     // A signature made under another secret is not this site's, whatever it looks like
     public function testAnUrlSignedElsewhereIsRefused(): void
     {
-        $url = new UriSigner('another-secret')->sign('https://example.org/gallery-print-file/42');
+        $url = new UriSigner('another-secret')->sign('https://example.org/gallery-print-file/42', new \DateTimeImmutable('+7 days'));
 
         $this->expectException(NotFoundHttpException::class);
 

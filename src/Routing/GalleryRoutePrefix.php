@@ -11,7 +11,7 @@
 namespace c975L\GalleryBundle\Routing;
 
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
-use Symfony\Bundle\FrameworkBundle\Routing\Attribute\AsRoutingConditionService;
+use Symfony\Component\Routing\Attribute\AsRoutingConditionService;
 use Symfony\Contracts\Service\ResetInterface;
 
 // The first segment of the public routes, edited in the back office (ConfigBundle's "gallery-route-prefix" entry) and read at each request rather than baked into the router's cache - changing it in the dashboard takes effect straight away, with no cache to clear
