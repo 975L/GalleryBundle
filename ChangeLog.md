@@ -1,5 +1,17 @@
 # ChangeLog
 
+## v1.33.0
+
+MCP tools for every gallery screen, showing, trash and sales to admins
+
+- Added `Service\GalleryTrash`, the trash of galleries and medias shared by the screens and the MCP tools (30/11/2026)
+- Added `Service\GalleryEditions`, the numbered edition settled for the media screen and the MCP tools (30/11/2026)
+- Added `gallery_license` and `gallery_media_settings` for editors (30/11/2026)
+- Added `gallery_visibility`, `gallery_trashed`, `gallery_trash`, `gallery_restore`, `gallery_purge` and `gallery_media_sale` for administrators (30/11/2026)
+- Added `gallery_print_formats`, `gallery_print_format_save`, `gallery_print_format_sale`, `gallery_print_orders` and `gallery_print_order_release` (30/11/2026)
+- `GalleryBlockOwnerResolver` tells the MCP block tools the role and the block picker context of its screens (`BlockOwnerScreenInterface`) (30/11/2026)
+- Requires `c975l/core-bundle` ^1.108 for `McpGuard` and `BlockOwnerScreenInterface` (30/11/2026)
+
 ## v1.32.0
 
 Symfony 8.2 required for the routing condition service

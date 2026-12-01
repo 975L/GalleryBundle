@@ -46,4 +46,13 @@ class GalleryBlockOwnerResolverTest extends TestCase
 
         $this->assertNull($resolver->find('page', 1));
     }
+
+    // The role and the block picker's context its screens use, for the MCP block tools
+    public function testScreen(): void
+    {
+        $resolver = new GalleryBlockOwnerResolver($this->createStub(GalleryCategoryRepository::class));
+
+        $this->assertSame('site-role-editor', $resolver->getBlockRoleKey('item'));
+        $this->assertNull($resolver->getBlockContext(GalleryBlockOwnerResolver::TYPE_CATEGORY, new GalleryCategory()));
+    }
 }

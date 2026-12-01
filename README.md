@@ -40,7 +40,7 @@ The full [installation](#installation) section below walks through the remaining
 
 - **Skills** — read straight from `vendor/` by the coding agent of the site installing this bundle (see [AI agent skills](#ai-agent-skills)):
   - [c975l-gallery](skills/c975l-gallery/SKILL.md) — the url prefix, the settings, the image sizes and the video platforms, with the routes, entities, blocks and components
-- **MCP** — an AI agent works with the galleries through the site's MCP endpoint (CoreBundle's `/api/mcp`), with the rights of its token's account: `gallery_list`, `gallery_medias`, `gallery_create`, `gallery_edit`, `gallery_media_edit` (see [MCP tools](#mcp-tools)).
+- **MCP** — an AI agent works with the galleries through the site's MCP endpoint (CoreBundle's `/api/mcp`), with the rights of its token's account: galleries, medias, license, print formats and orders, and for an administrator showing, hiding, the trash and selling prints (see [MCP tools](#mcp-tools)).
 
 ## Reference
 
@@ -524,7 +524,7 @@ without a count.
 
 Filling it announces a limited edition of at most 100 copies (`GalleryMedia::EDITION_MAX_SIZE`), and the register is written on the spot: one row per copy
 (`GalleryPrintCopy`, through `GalleryPrintCopyRepository::openEdition()`). **The number can't be changed
-afterwards** — `GalleryMediaCrudController::settleEdition()` refuses it, raising an announced edition of
+afterwards** — `GalleryEditions::settle()`, which the media screen and the MCP tools share, refuses it, raising an announced edition of
 10 to one of 50 being a forgery against every certificate already signed. Selling a copy claims the lowest
 free row with a single conditional `UPDATE`, so two customers checking out on the last copy cannot both
 win it. A photograph in the trash, or filed in a gallery that is, is never for sale, whatever a basket still
@@ -1791,7 +1791,7 @@ across with [export / import categories](#export--import-categories), files and 
 
 ## MCP tools
 
-The galleries bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\GalleryMcpProvider`, under the `gallery` key of the agent tokens, for an account holding `site-role-editor` as on the back office. An agent's edit of a gallery or media already visible shows on the site at once, as an editor's would; what it adds stays hidden until a human publishes it.
+The galleries bring their tools to the site's MCP endpoint, `/api/mcp`, which c975l/core-bundle serves and opens (see its README, "Opening the site to AI agents"): `Mcp\GalleryMcpProvider`, under the `gallery` key of the agent tokens, for an account holding the role each tool asks (`McpGuard`): `site-role-editor` to read and write, `site-role-admin` to show, hide, put in the trash, restore, delete and sell. An agent is held one role above the back office, where an editor does all of it but the permanent deletion. An agent's edit of a gallery or media already visible shows on the site at once, as an editor's would; what it adds stays hidden until an administrator shows it.
 
 | Tool | Does |
 | --- | --- |
@@ -1800,8 +1800,21 @@ The galleries bring their tools to the site's MCP endpoint, `/api/mcp`, which c9
 | `gallery_create` | A hidden gallery added with its `title` and an optional `summary`, its slug built from the title and refused when taken, as the category form does; uploading and showing it stay a human's |
 | `gallery_edit` | Only the `title` or `summary` given of a `gallery` changed; a new title rebuilds the slug and redirects the old url and the media urls below it, as [renaming a category](#renaming-a-category) does on the back office |
 | `gallery_media_edit` | Only the `title` (also the alt text), `description` or `credits` given of a `media` changed, its slug kept as on the back office |
+| `gallery_license` | The license a `gallery`'s medias are shared under, `reserved` or a Creative Commons deed |
+| `gallery_media_settings` | Only the `rightsReserved`, `externalUrl` (an embed's player) or `position` given of a `media` changed, and the media moved to another `gallery` with its files through `GalleryMediaMover::move()`, its old url redirected, never to an automatic gallery |
+| `gallery_visibility` | Admin: a `gallery` or `media` shown or hidden |
+| `gallery_trashed` | Admin: the galleries in the trash, or the medias of one `gallery` in its trash |
+| `gallery_trash` | Admin: a gallery or media put in the trash, files and likes kept, its page answering 410 until restored; "Non classé" kept |
+| `gallery_restore` | Admin: a gallery or media of the trash brought back, a media at the end of its gallery |
+| `gallery_purge` | Admin: a gallery or media of the trash removed for good with its files and likes, its url answering 410 for good |
+| `gallery_media_sale` | Admin: a media offered as prints or not (`printable`) and its numbered edition announced (`editionSize`), frozen afterwards as on its screen |
+| `gallery_print_formats` | Every print format, its price in cents, tax and offer included |
+| `gallery_print_format_save` | A print format added, unoffered until an administrator offers it, or only the `fields` given of one changed: slug, label, widthCm, heightCm, dpi, weight, sku, paper, paperDescription, position; a format on offer by an administrator only |
+| `gallery_print_format_sale` | Admin: the `price` in cents, `vat` or offer (`published`) of a print format |
+| `gallery_print_orders` | The orders sent to the lab, of one `state` or of all, with their copies, the buyer named by the basket number only |
+| `gallery_print_order_release` | Admin: a pending or failed order sent to the lab again, as the screen's button does |
 
-The writes follow the back office's rules through the same `Service\GalleryCategoryUrls` the category screen uses: a text longer than its column is refused, never cut. The trash is left aside by every tool; nothing an agent does uploads a file, shows a hidden gallery or media, touches the prints or deletes.
+The writes follow the back office's rules through the services its screens use — `GalleryCategoryUrls`, `GalleryTrash`, `GalleryEditions`, `GalleryMediaMover` — and run the entity's constraints before the flush: a text longer than its column is refused, never cut. Uploading a file stays on the back office. A reading token is given none of the tools that write.
 
 ## AI agent skills
 

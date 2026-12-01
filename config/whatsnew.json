@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-11-30",
+        "description": [
+            {
+                "en": "Galleries: an AI agent connected to the site now works on every gallery screen: license, media settings and moves, print formats and orders. Showing, hiding, the trash, selling prints and prices need an administrator's token, even though an editor does them on the back office. An agent token naming no bundle receives these tools too.",
+                "fr": "Galeries : un agent IA connecté au site travaille désormais sur tous les écrans des galeries : licence, réglages et déplacement des médias, formats et commandes de tirages. Montrer, cacher, la corbeille, la vente de tirages et les prix demandent le jeton d'un administrateur, même si un éditeur les fait au back-office. Un jeton d'agent qui ne nomme aucun bundle reçoit aussi ces outils.",
+                "es": "Galerías: un agente de IA conectado al sitio trabaja ahora en todas las pantallas de las galerías: licencia, ajustes y traslado de los medios, formatos y pedidos de copias. Mostrar, ocultar, la papelera, la venta de copias y los precios requieren el token de un administrador, aunque un editor los haga en el back-office. Un token de agente que no nombra ningún bundle también recibe estas herramientas."
+            }
+        ]
+    },
+    {
         "date": "2026-11-21",
         "description": [
             {

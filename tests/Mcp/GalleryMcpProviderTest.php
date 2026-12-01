@@ -13,7 +13,10 @@ namespace c975L\GalleryBundle\Tests\Mcp;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Entity\GalleryMedia;
+use c975L\GalleryBundle\Mcp\GalleryAdminTools;
 use c975L\GalleryBundle\Mcp\GalleryMcpProvider;
+use c975L\GalleryBundle\Mcp\GalleryMediaTools;
+use c975L\GalleryBundle\Mcp\GalleryPrintTools;
 use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\GalleryBundle\Repository\GalleryMediaRepository;
 use c975L\GalleryBundle\Service\GalleryCategoryUrls;
@@ -35,8 +38,13 @@ class GalleryMcpProviderTest extends TestCase
 
         $this->assertSame('gallery', $this->provider()->getMcpKey());
         $this->assertStringContainsString('at once', $this->provider()->getMcpInstructions());
-        $this->assertSame(['gallery_list', 'gallery_medias', 'gallery_create', 'gallery_edit', 'gallery_media_edit'], array_map(static fn ($tool): string => $tool->name, $tools));
-        $this->assertSame([false, false, true, true, true], array_map(static fn ($tool): bool => $tool->writes, $tools));
+        $names = array_map(static fn ($tool): string => $tool->name, $tools);
+        $this->assertSame(['gallery_list', 'gallery_medias', 'gallery_create', 'gallery_edit', 'gallery_media_edit'], \array_slice($names, 0, 5));
+        $this->assertCount(18, array_unique($names));
+
+        // Only the reading tools leave out "writes", only the trash and the purge are destructive
+        $this->assertSame(['gallery_list', 'gallery_medias', 'gallery_trashed', 'gallery_print_formats', 'gallery_print_orders'], array_values(array_map(static fn ($tool): string => $tool->name, array_filter($tools, static fn ($tool): bool => !$tool->writes))));
+        $this->assertSame(['gallery_trash', 'gallery_purge'], array_values(array_map(static fn ($tool): string => $tool->name, array_filter($tools, static fn ($tool): bool => $tool->destroys))));
     }
 
     // A gallery added hidden, its slug from the title and its freed url and the media urls below it released
@@ -217,6 +225,9 @@ class GalleryMcpProviderTest extends TestCase
             $entityManager ?? $this->createStub(EntityManagerInterface::class),
             $config,
             $security,
+            $this->createStub(GalleryMediaTools::class),
+            $this->createStub(GalleryAdminTools::class),
+            $this->createStub(GalleryPrintTools::class),
         );
     }
 }

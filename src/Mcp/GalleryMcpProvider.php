@@ -22,7 +22,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The galleries and their medias on the site's MCP endpoint, for an account that edits them on the back office: listed, a hidden gallery added and the texts written with the back office's own rules, uploading, showing and deleting left to a human
+// The galleries, their medias and their prints on the site's MCP endpoint: an editor lists, adds hidden and writes, an administrator shows, hides, deletes and sells, one role above the back office where an editor does it all but the purge; uploading stays on the back office
 class GalleryMcpProvider implements McpToolProviderInterface
 {
     // Galleries or medias a list gives at most
@@ -35,6 +35,9 @@ class GalleryMcpProvider implements McpToolProviderInterface
         private readonly EntityManagerInterface $entityManager,
         private readonly ConfigServiceInterface $configService,
         private readonly Security $security,
+        private readonly GalleryMediaTools $mediaTools,
+        private readonly GalleryAdminTools $adminTools,
+        private readonly GalleryPrintTools $printTools,
     ) {
     }
 
@@ -45,7 +48,7 @@ class GalleryMcpProvider implements McpToolProviderInterface
 
     public function getMcpInstructions(): string
     {
-        return 'Galleries hold the medias (photos and videos) of the site. A gallery added by an agent is hidden: a human uploads its medias and shows it from the back office. A media title is also its alt text. An edit of a gallery or a media already shown is on the site at once.';
+        return 'Galleries hold the medias (photos and videos) of the site. A gallery added by an agent is hidden; medias are uploaded from the back office. A media title is also its alt text. An edit of a gallery or a media already shown is on the site at once. Showing, hiding, the trash, deleting for good and selling prints (a media printable, its numbered edition, frozen once announced, the price of a print format, sending an order to the lab again) are an administrator\'s. Print orders name their buyer by the basket number only.';
     }
 
     public function getMcpTools(): iterable
@@ -55,6 +58,19 @@ class GalleryMcpProvider implements McpToolProviderInterface
         yield new McpTool('gallery_create', 'Add a hidden gallery', 'Adds a hidden gallery with its title and an optional summary, its slug made from the title.', $this->create(...), true);
         yield new McpTool('gallery_edit', 'Write a gallery', 'Changes only the title or summary given of a gallery; a new title rebuilds its slug and redirects the old url, as the back office does; at once on the site when the gallery is shown.', $this->edit(...), true);
         yield new McpTool('gallery_media_edit', 'Write a media', 'Changes only the title (also its alt text), description or credits given of a media, its url kept; at once on the site when it is shown.', $this->editMedia(...), true);
+        yield new McpTool('gallery_license', 'License', 'Sets the license a gallery\'s medias are shared under: reserved or a Creative Commons deed.', $this->mediaTools->license(...), true);
+        yield new McpTool('gallery_media_settings', 'Media settings', 'Changes only the rights, embed address or rank given of a media, and moves it to another gallery with its files when one is named, its old url redirected; an automatic gallery holds none.', $this->mediaTools->settings(...), true);
+        yield new McpTool('gallery_visibility', 'Show or hide', 'For an administrator: shows a gallery or a media on the site or hides it.', $this->adminTools->visibility(...), true);
+        yield new McpTool('gallery_trashed', 'Trash', 'For an administrator: the galleries in the trash, or the medias of one gallery in its trash.', $this->adminTools->trashed(...));
+        yield new McpTool('gallery_trash', 'Put in the trash', 'For an administrator: puts a gallery or a media in the trash, its files and likes kept, its page answering 410 until restored.', $this->adminTools->trash(...), true, true);
+        yield new McpTool('gallery_restore', 'Restore', 'For an administrator: brings a gallery or a media of the trash back, a media at the end of its gallery.', $this->adminTools->restore(...), true);
+        yield new McpTool('gallery_purge', 'Delete for good', 'For an administrator: removes a gallery or a media of the trash for good with its files and likes, its url answering 410 for good.', $this->adminTools->purge(...), true, true);
+        yield new McpTool('gallery_media_sale', 'Sell prints', 'For an administrator: offers prints of a media or not, and announces its numbered edition, which never changes afterwards.', $this->adminTools->sale(...), true);
+        yield new McpTool('gallery_print_formats', 'Print formats', 'Every print format: size, resolution needed, weight, lab reference, paper, rank, price in cents, tax and whether it is offered.', $this->printTools->formats(...));
+        yield new McpTool('gallery_print_format_save', 'Save a print format', 'Adds a print format, unoffered until an administrator offers it, or changes only the fields given of one; a format on offer is changed by an administrator only.', $this->printTools->saveFormat(...), true);
+        yield new McpTool('gallery_print_format_sale', 'Price a print format', 'For an administrator: sets the price in cents, the tax rate or the offer of a print format.', $this->printTools->sale(...), true);
+        yield new McpTool('gallery_print_orders', 'Print orders', 'The orders sent to the lab, of one state or of all, the latest first, with their copies; the buyer named by the basket number only.', $this->printTools->orders(...));
+        yield new McpTool('gallery_print_order_release', 'Send an order again', 'For an administrator: sends a pending or failed order to the lab again.', $this->printTools->release(...), true);
     }
 
     // The galleries whose title holds the words, every one without them, the trash left aside

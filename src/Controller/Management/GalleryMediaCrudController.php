@@ -17,13 +17,14 @@ use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Field\GalleryDataField;
 use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
-use c975L\GalleryBundle\Repository\GalleryPrintCopyRepository;
 use c975L\GalleryBundle\Service\GalleryCustomizationRegistry;
+use c975L\GalleryBundle\Service\GalleryEditions;
 use c975L\GalleryBundle\Service\GalleryMediaLikeCounter;
 use c975L\GalleryBundle\Service\GalleryMediaMover;
 use c975L\GalleryBundle\Service\GalleryMediaSlugger;
 use c975L\GalleryBundle\Service\GallerySocialContentSource;
 use c975L\GalleryBundle\Service\GalleryTranslator;
+use c975L\GalleryBundle\Service\GalleryTrash;
 use c975L\GalleryBundle\Service\GalleryUrlRedirector;
 use c975L\GalleryBundle\Service\UploadLimits;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
@@ -83,9 +84,10 @@ class GalleryMediaCrudController extends AbstractCrudController
         private readonly GalleryMediaLikeCounter $likeCounter,
         private readonly GalleryMediaMover $mediaMover,
         private readonly GalleryMediaSlugger $mediaSlugger,
-        private readonly GalleryPrintCopyRepository $printCopyRepository,
+        private readonly GalleryEditions $galleryEditions,
         private readonly GalleryTranslator $galleryTranslator,
         private readonly GalleryUrlRedirector $urlRedirector,
+        private readonly GalleryTrash $galleryTrash,
         private readonly TranslatorInterface $translator,
         private readonly UploadLimits $uploadLimits,
         private readonly ?SocialContentStatusProviderInterface $socialStatuses = null,
@@ -294,7 +296,10 @@ class GalleryMediaCrudController extends AbstractCrudController
 
             $this->redirectUrlChange($entityManager, $original, $entityInstance);
 
-            $this->settleEdition($entityManager, $original, $entityInstance);
+            // An edition is a promise made in public: once announced, a change is put back and the admin told (see GalleryEditions::settle)
+            if (!$this->galleryEditions->settle($entityInstance, $original['editionSize'] ?? null)) {
+                $this->addFlash('warning', $this->translator->trans('label.gallery_edition_frozen', [], 'gallery'));
+            }
 
             // The category field of this very form is the second way a media changes gallery, the selection of the category screen being the first (see GalleryCategoryCrudController::moveMedias) - the slug and the redirect are settled just above, so what is left to follow is the files and the ranks of the two galleries
             // The rank an admin typed on this form is honoured rather than overwritten: they arranged the media themselves, where an untouched one simply lands after what the arrival gallery already holds
@@ -307,42 +312,6 @@ class GalleryMediaCrudController extends AbstractCrudController
         }
 
         parent::updateEntity($entityManager, $entityInstance);
-    }
-
-    /**
-     * Writes the register of an edition the first time one is announced, and refuses to touch it afterwards.
-     *
-     * An edition is a promise made in public - thirty, and no thirty-first. Once its rows exist they are what the
-     * certificates already issued point at, so raising the number, lowering it or turning the edition back into an open
-     * one are all the same act: rewriting a promise after it was kept. The field is put back as it was and the admin is
-     * told, rather than the change being applied quietly.
-     *
-     * @param array<string, mixed> $original
-     */
-    private function settleEdition(EntityManagerInterface $entityManager, array $original, GalleryMedia $media): void
-    {
-        // Anything but a positive number is an open edition, and is stored as one: a zero saved as it was announced an edition of nothing, which no row could ever be claimed from and which the freeze below then refused to let anyone correct
-        // Both sides normalised, so a media already carrying a zero compares as open and is repairable
-        $previous = $original['editionSize'] ?? null;
-        $previous = \is_int($previous) && $previous > 0 ? $previous : null;
-
-        $size = $media->getEditionSize();
-        $size = null !== $size && $size > 0 ? $size : null;
-        $media->setEditionSize($size);
-
-        if ($previous === $size) {
-            return;
-        }
-
-        // Nothing has been sold and nothing was ever announced, so this is the announcement: the rows are written now, and claiming from them is what selling a numbered print means (see GalleryPrintCopyRepository::claimNumber)
-        if (null === $previous) {
-            $this->printCopyRepository->openEdition($media, $size);
-
-            return;
-        }
-
-        $media->setEditionSize($previous);
-        $this->addFlash('warning', $this->translator->trans('label.gallery_edition_frozen', [], 'gallery'));
     }
 
     // Both urls are generated rather than concatenated, the first segment being the configured route prefix (see GalleryRoutePrefix)
@@ -363,19 +332,13 @@ class GalleryMediaCrudController extends AbstractCrudController
         );
     }
 
-    // Move to trash: the media leaves the grid and its page answers 410 (see GalleryController::resolveCategoryAndMedia), but the row and its four files stay exactly where they are - what removes them is deletePermanently() on its category's trash screen, or the category's own permanent deletion. No "gone" Redirect is recorded here any more: the 410 lasts only as long as the media can still be restored, and a Redirect row would outlive the restore (see GalleryCategoryCrudController::removeForGood, which records the tree for good)
+    // Move to trash: the media leaves the grid and its page answers 410 (see GalleryController::resolveCategoryAndMedia), but the row and its four files stay exactly where they are - what removes them is deletePermanently() on its category's trash screen, or the category's own permanent deletion. No "gone" Redirect is recorded here any more: the 410 lasts only as long as the media can still be restored, and a Redirect row would outlive the restore (see GalleryTrash::purgeCategory, which records the tree for good)
     #[\Override]
     public function deleteEntity(EntityManagerInterface $entityManager, object $entityInstance): void
     {
         if ($entityInstance instanceof GalleryMedia) {
-            // The cover is released here as GalleryCategoryCrudController::deleteMedias() does it for a whole selection - the two ways to trash a media must leave the category in the same state, or restoring one silently makes it the cover again
-            $category = $entityInstance->getCategory();
-            if ($category?->getCoverMedia() === $entityInstance) {
-                $category->setCoverMedia(null);
-            }
-
-            $entityInstance->setIsDeleted(true);
-            $entityManager->flush();
+            // The cover released as for a whole selection of the category screen, the two ways to trash a media leaving the category in the same state (see GalleryTrash::trashMedias)
+            $this->galleryTrash->trashMedias($entityManager, [$entityInstance]);
 
             return;
         }

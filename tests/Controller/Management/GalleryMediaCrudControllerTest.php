@@ -20,11 +20,14 @@ use c975L\GalleryBundle\Controller\Management\GalleryMediaCrudController;
 use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Repository\GalleryPrintCopyRepository;
+use c975L\GalleryBundle\Service\GalleryCategoryUrls;
 use c975L\GalleryBundle\Service\GalleryCustomizationRegistry;
+use c975L\GalleryBundle\Service\GalleryEditions;
 use c975L\GalleryBundle\Service\GalleryMediaLikeCounter;
 use c975L\GalleryBundle\Service\GalleryMediaMover;
 use c975L\GalleryBundle\Service\GalleryMediaSlugger;
 use c975L\GalleryBundle\Service\GalleryTranslator;
+use c975L\GalleryBundle\Service\GalleryTrash;
 use c975L\GalleryBundle\Service\GalleryUrlRedirector;
 use c975L\GalleryBundle\Service\UploadLimits;
 use c975L\UiBundle\Contract\SocialContentStatusProviderInterface;
@@ -96,10 +99,11 @@ class GalleryMediaCrudControllerTest extends TestCase
             likeCounter: new GalleryMediaLikeCounter($this->createConfigService(), $this->createStub(RatingRepository::class)),
             mediaMover: $this->createMediaMover($redirectRepository),
             mediaSlugger: new GalleryMediaSlugger(new AsciiSlugger()),
-            // Only reached by the tests that save an edition: what it writes is the register of a numbered edition, and only the first time one is announced (see GalleryMediaCrudController::settleEdition)
-            printCopyRepository: $printCopyRepository,
+            // Only reached by the tests that save an edition: what it writes is the register of a numbered edition, and only the first time one is announced (see GalleryEditions::settle)
+            galleryEditions: new GalleryEditions($printCopyRepository),
             galleryTranslator: $this->createStub(GalleryTranslator::class),
             urlRedirector: new GalleryUrlRedirector($redirectRepository),
+            galleryTrash: new GalleryTrash($this->createStub(GalleryCategoryUrls::class), new GalleryUrlRedirector($redirectRepository), $this->createStub(RatingRepository::class), $this->createStub(UrlGeneratorInterface::class)),
             translator: $translator,
             // Fixed ceilings rather than the machine's own php.ini, so the video field's limit is the same on every runner
             uploadLimits: new UploadLimits('20', '64M', '128M'),
@@ -725,12 +729,7 @@ class GalleryMediaCrudControllerTest extends TestCase
     /** @param array<string, mixed> $original */
     private function settleEdition(GalleryPrintCopyRepository $printCopyRepository, array $original, GalleryMedia $media): void
     {
-        new \ReflectionMethod(GalleryMediaCrudController::class, 'settleEdition')->invoke(
-            $this->createController(printCopyRepository: $printCopyRepository),
-            $this->createStub(EntityManagerInterface::class),
-            $original,
-            $media,
-        );
+        new GalleryEditions($printCopyRepository)->settle($media, $original['editionSize'] ?? null);
     }
 
     // A media that was not the cover leaves it exactly where it was

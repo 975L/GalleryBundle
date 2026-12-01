@@ -12,10 +12,11 @@ namespace c975L\GalleryBundle\Management;
 
 use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\UiBundle\Contract\BlockOwnerResolverInterface;
+use c975L\UiBundle\Contract\BlockOwnerScreenInterface;
 use c975L\UiBundle\Contract\HasBlocksInterface;
 
 // Lets BlockMoveController relocate a GalleryCategory's Block without depending on the entity itself
-class GalleryBlockOwnerResolver implements BlockOwnerResolverInterface
+class GalleryBlockOwnerResolver implements BlockOwnerResolverInterface, BlockOwnerScreenInterface
 {
     // Shared with GalleryCategoryCrudController's own blockMoveRowAttr() call, so the owner-type string only ever exists in one place
     public const TYPE_CATEGORY = 'gallery_category';
@@ -33,5 +34,17 @@ class GalleryBlockOwnerResolver implements BlockOwnerResolverInterface
     public function find(string $ownerType, int $ownerId): ?HasBlocksInterface
     {
         return self::TYPE_CATEGORY === $ownerType ? $this->categoryRepository->find($ownerId) : null;
+    }
+
+    // The galleries are the editor's, as on their screen, which restricts no kind
+    public function getBlockRoleKey(string $ownerType): string
+    {
+        return 'site-role-editor';
+    }
+
+    // The context their screens build the block picker with
+    public function getBlockContext(string $ownerType, HasBlocksInterface $owner): ?string
+    {
+        return null;
     }
 }

@@ -35,6 +35,7 @@ use c975L\GalleryBundle\Service\GalleryMediaFactory;
 use c975L\GalleryBundle\Service\GalleryMediaLikeCounter;
 use c975L\GalleryBundle\Service\GalleryMediaMover;
 use c975L\GalleryBundle\Service\GalleryTranslator;
+use c975L\GalleryBundle\Service\GalleryTrash;
 use c975L\GalleryBundle\Service\GalleryUrlRedirector;
 use c975L\GalleryBundle\Service\UploadLimits;
 use c975L\UiBundle\Contract\VichWatermarkableInterface;
@@ -43,7 +44,6 @@ use c975L\UiBundle\Form\BlockType;
 use c975L\UiBundle\Form\TrixEditorType;
 use c975L\UiBundle\Form\Util\CollectionReconciler;
 use c975L\UiBundle\Model\QrCodeOptions;
-use c975L\UiBundle\Repository\RatingRepository;
 use c975L\UiBundle\Service\BlockMoveRowAttrBuilder;
 use c975L\UiBundle\Service\QrCodeGenerator;
 use Doctrine\Common\Collections\ArrayCollection;
@@ -136,7 +136,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         private readonly GalleryMediaRepository $galleryMediaRepository,
         private readonly GalleryTranslator $galleryTranslator,
         private readonly GalleryUrlRedirector $urlRedirector,
-        private readonly RatingRepository $ratingRepository,
+        private readonly GalleryTrash $galleryTrash,
         private readonly RequestStack $requestStack,
         private readonly TranslatorInterface $translator,
         private readonly UploadLimits $uploadLimits,
@@ -383,13 +383,12 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
                 // From the trash, at the admin role like its row button - TrashBatchDeleteTrait checked it before the first row and says once what went, this holds EasyAdmin's single delete to the same bar
                 $this->denyAccessUnlessGranted((string) $this->configService->get('site-role-admin'));
-                $this->removeForGood($entityManager, $entityInstance);
+                $this->galleryTrash->purgeCategory($entityManager, $entityInstance);
 
                 return;
             }
 
-            $entityInstance->setIsDeleted(true);
-            $entityManager->flush();
+            $this->galleryTrash->trashCategory($entityManager, $entityInstance);
 
             return;
         }
@@ -407,15 +406,8 @@ class GalleryCategoryCrudController extends AbstractCrudController
             return $this->redirect($this->trashIndexUrl());
         }
 
-        $category = $context->getEntity()->getInstance();
-        $category->setIsDeleted(false);
-        $entityManager->flush();
-
-        // Same pair persistEntity() lifts for a category created under a freed slug: a "gone" row an earlier permanent deletion left on that path would shadow the gallery for good, RedirectSubscriber running before the router
-        if (\is_string($category->getSlug())) {
-            $this->categoryUrls->release($entityManager, $category);
-            $entityManager->flush();
-        }
+        // Same release persistEntity() lifts for a category created under a freed slug (see GalleryTrash::restoreCategory)
+        $this->galleryTrash->restoreCategory($entityManager, $context->getEntity()->getInstance());
 
         $this->addFlash('success', $this->translator->trans('flash.gallery_category_restored', [], 'gallery'));
 
@@ -445,29 +437,11 @@ class GalleryCategoryCrudController extends AbstractCrudController
             return $this->redirect($this->trashIndexUrl());
         }
 
-        $this->removeForGood($entityManager, $category);
+        $this->galleryTrash->purgeCategory($entityManager, $category);
 
         $this->addFlash('success', $this->translator->trans('flash.gallery_category_deleted_permanently', [], 'gallery'));
 
         return $this->redirect($this->trashIndexUrl());
-    }
-
-    // What removing a category for good takes, whether from its row button or from the batch action of the trash - the cascade and GalleryMediaDerivativeCleanupListener only ever run from here
-    private function removeForGood(EntityManagerInterface $entityManager, GalleryCategory $category): void
-    {
-        // The 410 the trash served only lasted as long as the category could still be restored; a "gone" Redirect keeps answering it for good, which search engines act on far faster than the plain 404 the url would otherwise fall back to. Recorded here rather than at the move to trash, where it used to sit: a category that can still come back must not have its url declared gone
-        if (\is_string($category->getSlug())) {
-            $this->urlRedirector->recordGoneTree($entityManager, $this->generateUrl('gallery_category', ['category' => $category->getSlug()]));
-        }
-
-        // The visitors' likes, which hang off "gallery_media" + id rather than off a relation (see c975L\UiBundle\Entity\Rating): the medias go with the cascade below, and nothing would take their likes with them
-        $mediaIds = $this->mediaIds($category->getMedias());
-
-        $entityManager->remove($category);
-        $entityManager->flush();
-
-        // Only once the medias have actually gone: a flush that fails leaves them in place, and they must find their likes where they left them
-        $this->dropRatings($mediaIds);
     }
 
     // The upload screen for a category, reached from the index's row button and from the edit screen's media list alike
@@ -923,7 +897,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->galleryMediaRepository->findByCategory($category);
     }
 
-    // Moves the medias checked under the category's edit form (see gallery_category_edit.html.twig) to the trash - the media CRUD only ever handles one at a time, which is a screen per media for a batch an admin wants off the grid in one go. Only medias of the category the url carries are ever touched, whatever ids are posted, and none of their files is touched at all - they wait in the trash view of this very screen, which restores them or drops them for good. Their likes stay where they are, this action never calling dropRatings: the trash is reversible, and a photo coming back has to find them (see dropRatings, which only removeForGood and deleteMediasPermanently reach)
+    // Moves the medias checked under the category's edit form (see gallery_category_edit.html.twig) to the trash - the media CRUD only ever handles one at a time, which is a screen per media for a batch an admin wants off the grid in one go. Only medias of the category the url carries are ever touched, whatever ids are posted, and none of their files is touched at all - they wait in the trash view of this very screen, which restores them or drops them for good. Their likes stay where they are: the trash is reversible, and a photo coming back has to find them (only GalleryTrash::purgeCategory() and purgeMedias() drop them)
     #[AdminRoute('/{entityId}/delete-medias', options: ['methods' => ['POST']])]
     public function deleteMedias(AdminContext $context, Request $request, EntityManagerInterface $entityManager): Response
     {
@@ -937,18 +911,8 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
         $medias = $this->selectedMedias($category, $request, deleted: false);
 
-        foreach ($medias as $media) {
-            // The category would keep showing a cover it no longer displays anywhere else - cleared here rather than left to getCoverOrRandomMedia() to step over, so restoring the media does not silently make it the cover again
-            // The media's own category, not the screen's: from the automatic gallery a photo is trashed out of the gallery it actually belongs to, which is the one holding it as a cover
-            $owner = $media->getCategory() ?? $category;
-            if ($owner->getCoverMedia() === $media) {
-                $owner->setCoverMedia(null);
-            }
-
-            // Same move to trash the media CRUD makes one at a time (see GalleryMediaCrudController::deleteEntity): the files stay, and so does the row, until the media is dropped from the trash screen
-            $media->setIsDeleted(true);
-        }
-        $entityManager->flush();
+        // Same move to trash the media CRUD makes one at a time: the files stay, and so does the row, until the media is dropped from the trash screen
+        $this->galleryTrash->trashMedias($entityManager, $medias, $category);
 
         if (!$medias->isEmpty()) {
             $this->addFlash('success', $this->translator->trans('label.gallery_medias_trashed', ['%count%' => $medias->count()], 'gallery'));
@@ -971,27 +935,8 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
         $medias = $this->selectedMedias($category, $request, deleted: true);
 
-        // A restored media comes back at the end of the gallery rather than at the rank it held: an upload made while it sat in the trash counts nothing of the trash and may have taken that very rank (see GalleryMediaFactory::nextPosition), and two medias sharing one position leave their order to the database
-        $next = 0;
-        foreach ($category->getMedias() as $existing) {
-            if (!$existing->isDeleted()) {
-                $next = max($next, $existing->getPosition() + 1);
-            }
-        }
-
-        foreach ($medias as $media) {
-            $media->setIsDeleted(false);
-            $media->setPosition($next++);
-
-            // The media page answered 410 while the media sat in the trash and answers the media again from here, so a "gone" row an earlier permanent deletion left under that url would shadow it - same release persistEntity() does for a category
-            if (\is_string($category->getSlug()) && \is_string($media->getSlug())) {
-                $this->urlRedirector->release($entityManager, $this->generateUrl('gallery_media', [
-                    'category' => $category->getSlug(),
-                    'slug' => $media->getSlug(),
-                ]));
-            }
-        }
-        $entityManager->flush();
+        // Back at the end of the gallery, their urls released (see GalleryTrash::restoreMedias)
+        $this->galleryTrash->restoreMedias($entityManager, $category, $medias);
 
         if (!$medias->isEmpty()) {
             $this->addFlash('success', $this->translator->trans('label.gallery_medias_restored', ['%count%' => $medias->count()], 'gallery'));
@@ -1014,57 +959,14 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
         $medias = $this->selectedMedias($category, $request, deleted: true);
 
-        foreach ($medias as $media) {
-            // The media page is declared in the sitemap (see GallerySitemapProvider), so its url is left answering 410 Gone rather than the 404 a crawler retries for months - recorded here and not at the move to trash, a media that can still come back having no url to declare gone
-            if (\is_string($category->getSlug()) && \is_string($media->getSlug())) {
-                $this->urlRedirector->recordGone($entityManager, $this->generateUrl('gallery_media', [
-                    'category' => $category->getSlug(),
-                    'slug' => $media->getSlug(),
-                ]));
-            }
-
-            $entityManager->remove($media);
-        }
-
-        // Read before the flush, which nulls the identifier of everything it deletes, and only here: a media sitting in the trash can still come back, and it has to find its likes where it left them
-        $mediaIds = $this->mediaIds($medias);
-
-        $entityManager->flush();
-
-        // Only once the medias have actually gone: a flush that fails leaves them in place, likes and all
-        $this->dropRatings($mediaIds);
+        // Their urls left answering 410 Gone, the sitemap having declared them, and their likes dropped once they are gone (see GalleryTrash::purgeMedias)
+        $this->galleryTrash->purgeMedias($entityManager, $category, $medias);
 
         if (!$medias->isEmpty()) {
             $this->addFlash('success', $this->translator->trans('label.gallery_medias_deleted_permanently', ['%count%' => $medias->count()], 'gallery'));
         }
 
         return $this->redirect($url);
-    }
-
-    /**
-     * The ids of the medias about to be removed for good - read while they still have one, the flush nulling the identifier of what it deletes.
-     *
-     * @param iterable<GalleryMedia> $medias
-     *
-     * @return int[]
-     */
-    private function mediaIds(iterable $medias): array
-    {
-        $ids = [];
-        foreach ($medias as $media) {
-            if (null !== $media->getId()) {
-                $ids[] = $media->getId();
-            }
-        }
-
-        return $ids;
-    }
-
-    // Drops the likes of medias removed for good, in one query for the whole set - a rating names its owner (see c975L\UiBundle\Entity\Rating) rather than relating to it, so no foreign key cascades it
-    /** @param int[] $mediaIds */
-    private function dropRatings(array $mediaIds): void
-    {
-        $this->ratingRepository->deleteForOwners(GalleryMediaLikeCounter::OWNER_TYPE, $mediaIds);
     }
 
     // The category the posted selection belongs to, and the screen to return to - the three selection actions share it rather than each rebuilding the same two things

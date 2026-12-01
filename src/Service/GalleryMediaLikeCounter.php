@@ -48,7 +48,7 @@ class GalleryMediaLikeCounter
             return [];
         }
 
-        // The very owner type the heart under the photograph votes on, and the one a permanent deletion drops its rows by (see GalleryCategoryCrudController::dropRatings)
+        // The very owner type the heart under the photograph votes on, and the one a permanent deletion drops its rows by (see GalleryTrash::purgeMedias)
         return array_map(
             static fn (array $aggregate): int => $aggregate['count'],
             $this->ratingRepository->getAggregates(self::OWNER_TYPE, $ids)

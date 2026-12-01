@@ -32,6 +32,7 @@ use c975L\GalleryBundle\Service\GalleryMediaLikeCounter;
 use c975L\GalleryBundle\Service\GalleryMediaMover;
 use c975L\GalleryBundle\Service\GalleryMediaSlugger;
 use c975L\GalleryBundle\Service\GalleryTranslator;
+use c975L\GalleryBundle\Service\GalleryTrash;
 use c975L\GalleryBundle\Service\GalleryUrlRedirector;
 use c975L\GalleryBundle\Service\UploadLimits;
 use c975L\UiBundle\Contract\VichWatermarkableInterface;
@@ -213,7 +214,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
             galleryTranslator: $this->createStub(GalleryTranslator::class),
             urlRedirector: new GalleryUrlRedirector($services['redirectRepository']),
             // The recording double rather than a bare stub, so a test reads back which likes a permanent deletion dropped
-            ratingRepository: $this->createRatingRepository(),
+            galleryTrash: new GalleryTrash(new GalleryCategoryUrls(new GalleryUrlRedirector($services['redirectRepository']), $this->createRouter(), new AsciiSlugger()), new GalleryUrlRedirector($services['redirectRepository']), $this->createRatingRepository(), $this->createRouter()),
             requestStack: $services['requestStack'],
             translator: $translator,
             uploadLimits: new UploadLimits(),
