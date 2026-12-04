@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.33.2
+
+CI actions bumped, Dependabot grouped in one pull request
+
+- CI actions bumped: checkout v7.0.1, setup-php 2.40.0, setup-python v7.1.0 (04/12/2026)
+- Dependabot groups the action updates in one monthly pull request (04/12/2026)
+
 ## v1.33.1
 
 Security policy, CI actions pinned by SHA
