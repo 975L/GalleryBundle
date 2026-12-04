@@ -4,6 +4,7 @@
 [![Packagist Version](https://img.shields.io/packagist/v/c975l/gallery-bundle)](https://packagist.org/packages/c975l/gallery-bundle)
 [![PHP Version](https://img.shields.io/packagist/php-v/c975l/gallery-bundle)](https://packagist.org/packages/c975l/gallery-bundle)
 [![Codacy Grade](https://app.codacy.com/project/badge/Grade/afc2cddbc52444d99c991da76354d622)](https://app.codacy.com/gh/975L/GalleryBundle/dashboard)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/975L/GalleryBundle/badge)](https://scorecard.dev/viewer/?uri=github.com/975L/GalleryBundle)
 
 <p align="center"><img src=".github/images/GalleryBundle.svg" alt="GalleryBundle"></p>
 
