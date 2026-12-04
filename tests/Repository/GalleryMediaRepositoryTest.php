@@ -17,7 +17,6 @@ use Doctrine\DBAL\Platforms\AbstractPlatform;
 use Doctrine\DBAL\Platforms\MariaDBPlatform;
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 use Doctrine\DBAL\Platforms\PostgreSQLPlatform;
-use Doctrine\DBAL\Platforms\SQLitePlatform;
 use PHPUnit\Framework\TestCase;
 
 class GalleryMediaRepositoryTest extends TestCase
@@ -207,7 +206,7 @@ class GalleryMediaRepositoryTest extends TestCase
     {
         $this->assertSame('RAND()', GalleryMediaRepositorySummaryFixture::random(new MariaDBPlatform()));
         $this->assertSame('RAND()', GalleryMediaRepositorySummaryFixture::random(new MySQLPlatform()));
-        $this->assertSame('RANDOM()', GalleryMediaRepositorySummaryFixture::random(new SQLitePlatform()));
+        $this->assertSame('RANDOM()', GalleryMediaRepositorySummaryFixture::random(new \Doctrine\DBAL\Platforms\SQLitePlatform()));
         $this->assertSame('RANDOM()', GalleryMediaRepositorySummaryFixture::random(new PostgreSQLPlatform()));
     }
 
