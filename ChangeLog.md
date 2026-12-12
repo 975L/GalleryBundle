@@ -1,5 +1,11 @@
 # ChangeLog
 
+## v1.33.7
+
+EasyAdmin 5.11 required
+
+- `easycorp/easyadmin-bundle` ^5.11 required (12/12/2026)
+
 ## v1.33.6
 
 Rector and PHPStan no longer pinned
