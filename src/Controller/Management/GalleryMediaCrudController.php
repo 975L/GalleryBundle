@@ -122,13 +122,14 @@ class GalleryMediaCrudController extends AbstractCrudController
         ;
     }
 
-    // What the contact sheet leaves out: the trash on both sides - a media in it, and every media of a gallery in it, trashing a category flagging the category alone; hidden medias stay in, as they do in a category's own grid, an admin having to see what he has masked
+    // What the contact sheet leaves out: the trash on both sides - a media in it, and every media of a gallery in it, trashing a category flagging the category alone; hidden medias stay in, as they do in a category's own grid, an admin having to see what he has masked. The category comes with each media, each thumbnail naming its gallery
     #[\Override]
     public function createIndexQueryBuilder(SearchDto $searchDto, EntityDto $entityDto, FieldCollection $fields, FilterCollection $filters): QueryBuilder
     {
         return parent::createIndexQueryBuilder($searchDto, $entityDto, $fields, $filters)
             ->andWhere('entity.isDeleted = false')
             ->innerJoin('entity.category', 'sheetCategory')
+            ->addSelect('sheetCategory')
             ->andWhere('sheetCategory.isDeleted = false')
         ;
     }

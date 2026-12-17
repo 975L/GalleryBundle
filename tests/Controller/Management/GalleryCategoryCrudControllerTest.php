@@ -76,6 +76,7 @@ use Symfony\Component\HttpFoundation\Session\Session;
 use Symfony\Component\HttpFoundation\Session\Storage\MockArraySessionStorage;
 use Symfony\Component\HttpKernel\Exception\BadRequestHttpException;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
+use Symfony\Component\PropertyAccess\PropertyAccess;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Component\Routing\RouterInterface;
 use Symfony\Component\Security\Core\Authorization\AuthorizationCheckerInterface;
@@ -1957,13 +1958,25 @@ class GalleryCategoryCrudControllerTest extends TestCase
 
         $mediasCount = null;
         foreach ($fields as $field) {
-            if ('mediasCount' === $field->getAsDto()->getProperty()) {
+            if ('mediasTotal' === $field->getAsDto()->getProperty()) {
                 $mediasCount = $field->getAsDto();
             }
         }
 
         $this->assertNotNull($mediasCount);
         $this->assertFalse($mediasCount->isSortable());
+    }
+
+    // The thumbnail and the count are named after no property of a category: EasyAdmin reading them while it builds the rows would load each category's medias, one query apiece, before the summary is handed over
+    public function testTheIndexColumnsReadNoPropertyOfTheCategory(): void
+    {
+        $properties = array_map(static fn ($field): string => $field->getAsDto()->getProperty(), iterator_to_array($this->createController()->configureFields(Crud::PAGE_INDEX)));
+        $accessor = PropertyAccess::createPropertyAccessor();
+
+        foreach (['thumbnail', 'mediasTotal'] as $property) {
+            $this->assertContains($property, $properties);
+            $this->assertFalse($accessor->isReadable(new GalleryCategory(), $property));
+        }
     }
 
     // The watermark position's placeholder is translated in the form's own domain, EasyAdmin's here - a plain key would be rendered as it stands, "choice_translation_domain" only covering the choices

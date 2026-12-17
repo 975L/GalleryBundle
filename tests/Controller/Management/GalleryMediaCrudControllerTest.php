@@ -38,6 +38,8 @@ use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\Mapping\ClassMetadata;
 use Doctrine\ORM\QueryBuilder;
 use Doctrine\ORM\UnitOfWork;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FieldCollection;
+use EasyCorp\Bundle\EasyAdminBundle\Collection\FilterCollection;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Actions;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
@@ -45,9 +47,11 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Filters;
 use EasyCorp\Bundle\EasyAdminBundle\Config\KeyValueStore;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
 use EasyCorp\Bundle\EasyAdminBundle\Context\RequestContext;
+use EasyCorp\Bundle\EasyAdminBundle\Contracts\Orm\EntityRepositoryInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Provider\AdminContextProviderInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\FieldDto;
+use EasyCorp\Bundle\EasyAdminBundle\Dto\SearchDto;
 use EasyCorp\Bundle\EasyAdminBundle\Field\AssociationField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\SlugField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\UrlField;
@@ -224,6 +228,33 @@ class GalleryMediaCrudControllerTest extends TestCase
             $this->createController($adminUrlGenerator)->index($context);
         } catch (\Throwable) {
         }
+    }
+
+    // The contact sheet leaves out the trash on both sides and reads each media's gallery with it, rather than one query per thumbnail
+    public function testTheIndexReadsTheGalleryWithEachMediaAndLeavesTheTrashOut(): void
+    {
+        $queryBuilder = $this->createMock(QueryBuilder::class);
+        $queryBuilder->method('getRootAliases')->willReturn(['entity']);
+        $queryBuilder->method('leftJoin')->willReturnSelf();
+        $queryBuilder->method('setParameter')->willReturnSelf();
+        $queryBuilder->expects($this->once())->method('innerJoin')->with('entity.category', 'sheetCategory')->willReturnSelf();
+        $queryBuilder->expects($this->once())->method('addSelect')->with('sheetCategory')->willReturnSelf();
+        $wheres = [];
+        $queryBuilder->method('andWhere')->willReturnCallback(static function (string $where) use (&$wheres, $queryBuilder): QueryBuilder {
+            $wheres[] = $where;
+
+            return $queryBuilder;
+        });
+        $repository = $this->createStub(EntityRepositoryInterface::class);
+        $repository->method('createQueryBuilder')->willReturn($queryBuilder);
+        $container = new Container();
+        $container->set(EntityRepositoryInterface::class, $repository);
+        $controller = $this->createController();
+        $controller->setContainer($container);
+
+        $controller->createIndexQueryBuilder(new SearchDto(new Request(), null, null, [], [], null), new EntityDto(GalleryMedia::class, new ClassMetadata(GalleryMedia::class)), new FieldCollection([]), new FilterCollection([]));
+
+        $this->assertSame(['entity.isDeleted = false', 'sheetCategory.isDeleted = false'], $wheres);
     }
 
     // --- configureCrud / configureFilters ----------------------------------------------------------------

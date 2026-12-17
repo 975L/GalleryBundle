@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.33.8
+
+Fewer queries on the gallery and contact sheet indexes
+
+- Contact sheet reading each media's gallery with it (17/12/2026)
+- Gallery index counting the medias from its summary, no longer loading each gallery's medias (17/12/2026)
+
 ## v1.33.7
 
 EasyAdmin 5.11 required

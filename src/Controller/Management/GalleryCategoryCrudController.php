@@ -631,7 +631,8 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return [
             IdField::new('id')->onlyOnIndex(),
 
-            Field::new('medias')
+            // Named after no property, like the count below: EasyAdmin reads a field's property while it builds the rows, before configureResponseParameters() hands each category its summary
+            Field::new('thumbnail')
                 ->setLabel(t('label.thumbnail', [], 'gallery'))
                 ->onlyOnIndex()
                 ->setTemplatePath('@c975LGallery/management/_gallery_category_thumbnail.html.twig'),
@@ -647,9 +648,8 @@ class GalleryCategoryCrudController extends AbstractCrudController
                     'data-title-confirm-message-value' => $this->translator->trans('confirm.title_change', [], 'gallery'),
                 ]),
 
-            // Counted on the loaded collection (GalleryCategory::getMediasCount()), so there is no column to sort on
-            // Rendered by a template, like the thumbnail above: the automatic gallery only receives its medias in configureResponseParameters(), long after the fields are processed, so the count has to be read at render time
-            Field::new('mediasCount')
+            // Read at render time from GalleryCategory::getMediasCount(), once configureResponseParameters() has handed each category its summary, so there is no column to sort on; named after no property, or EasyAdmin reading it while building the rows would load every category's medias, one query each
+            Field::new('mediasTotal')
                 ->setLabel(t('label.gallery_medias', [], 'gallery'))
                 ->setSortable(false)
                 ->onlyOnIndex()
