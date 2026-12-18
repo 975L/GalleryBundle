@@ -1,5 +1,11 @@
 # ChangeLog
 
+## v1.33.9
+
+Category and media field lists split into smaller methods
+
+- Category and media back-office fields declared from one private method per group, under Codacy's method length limit (18/12/2026)
+
 ## v1.33.8
 
 Fewer queries on the gallery and contact sheet indexes

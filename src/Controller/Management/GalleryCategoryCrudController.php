@@ -58,6 +58,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Actions;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Config\KeyValueStore;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
+use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Provider\AdminContextProviderInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Controller\AbstractCrudController;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\BatchActionDto;
@@ -617,6 +618,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         ];
     }
 
+    // The category's fields, gathered from one private method per group, the blocks last
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
@@ -628,6 +630,30 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
         $entity = $this->adminContextProvider->getContext()?->getEntity()?->getInstance();
 
+        return [
+            ...$this->categoryFields($pageName),
+            ...$this->dataFields(),
+            ...$this->batchFields(),
+            ...$this->batchWatermarkFields(),
+
+            // Editorial heading rendered above the category's grid (see gallery/category.html.twig)
+            CollectionField::new('blocks')
+                ->setLabel(t('label.blocks', [], 'ui'))
+                // CollectionField's own default is "col-md-8 col-xxl-7", which every nesting level of blocks-in-blocks eats into - same reasoning as SiteBundle's PageCrudController
+                ->setColumns('col-12')
+                ->setEntryType(BlockType::class)
+                ->allowAdd()
+                ->allowDelete()
+                ->setFormTypeOption('by_reference', false)
+                ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(GalleryBlockOwnerResolver::TYPE_CATEGORY, $entity instanceof GalleryCategory ? $entity->getId() : null))
+                ->hideOnIndex(),
+        ];
+    }
+
+    // The category's own fields, from its id down to its licence
+    /** @return list<FieldInterface> */
+    private function categoryFields(string $pageName): array
+    {
         return [
             IdField::new('id')->onlyOnIndex(),
 
@@ -681,9 +707,14 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ->setHelp(t('help.gallery_license', [], 'gallery'))
                 ->setTranslatableChoices(array_combine(GalleryLicense::all(), array_map(static fn (string $license) => t(GalleryLicense::label($license), [], 'gallery'), GalleryLicense::all())))
                 ->hideOnIndex(),
+        ];
+    }
 
-            ...$this->dataFields(),
-
+    // The batch of files offered at creation time, with what seeds the medias built from them
+    /** @return list<FieldInterface> */
+    private function batchFields(): array
+    {
+        return [
             // The same batch as the upload screen's, offered at creation time so a category can be filled in one go (see createNewFormBuilder for where the files become medias, and GalleryMediaBatchUploadType for the screen that adds them to a category that already exists)
             // Unmapped: a category has no files of its own, and the medias they become are built from them afterwards
             Field::new('files')
@@ -742,7 +773,14 @@ class GalleryCategoryCrudController extends AbstractCrudController
                     'label_attr' => ['class' => 'checkbox-switch'],
                 ])
                 ->onlyWhenCreating(),
+        ];
+    }
 
+    // The watermark pair of the creation batch
+    /** @return list<FieldInterface> */
+    private function batchWatermarkFields(): array
+    {
+        return [
             // Same pair as the upload screen's, a category being filled the same way whichever screen does it (see GalleryMediaBatchUploadType)
             Field::new('watermark')
                 ->setLabel(t('label.gallery_watermark', [], 'gallery'))
@@ -774,18 +812,6 @@ class GalleryCategoryCrudController extends AbstractCrudController
                     ],
                 ])
                 ->onlyWhenCreating(),
-
-            // Editorial heading rendered above the category's grid (see gallery/category.html.twig)
-            CollectionField::new('blocks')
-                ->setLabel(t('label.blocks', [], 'ui'))
-                // CollectionField's own default is "col-md-8 col-xxl-7", which every nesting level of blocks-in-blocks eats into - same reasoning as SiteBundle's PageCrudController
-                ->setColumns('col-12')
-                ->setEntryType(BlockType::class)
-                ->allowAdd()
-                ->allowDelete()
-                ->setFormTypeOption('by_reference', false)
-                ->setFormTypeOption('row_attr', $this->blockMoveRowAttrBuilder->build(GalleryBlockOwnerResolver::TYPE_CATEGORY, $entity instanceof GalleryCategory ? $entity->getId() : null))
-                ->hideOnIndex(),
         ];
     }
 

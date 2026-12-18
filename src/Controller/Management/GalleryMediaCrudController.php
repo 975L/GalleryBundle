@@ -40,6 +40,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Filters;
 use EasyCorp\Bundle\EasyAdminBundle\Config\KeyValueStore;
 use EasyCorp\Bundle\EasyAdminBundle\Context\AdminContext;
+use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Provider\AdminContextProviderInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Controller\AbstractCrudController;
 use EasyCorp\Bundle\EasyAdminBundle\Dto\EntityDto;
@@ -363,7 +364,7 @@ class GalleryMediaCrudController extends AbstractCrudController
         ];
     }
 
-    // A declaration of fields, one line per field: its length says how much the screen shows, not how much the method decides
+    // The media's fields, gathered from one private method per group, the files last
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
@@ -373,6 +374,17 @@ class GalleryMediaCrudController extends AbstractCrudController
             return $this->translationFields($contentLocale);
         }
 
+        return [
+            ...$this->mediaFields(),
+            ...$this->dataFields(),
+            ...$this->fileFields(),
+        ];
+    }
+
+    // The media's own fields, from its gallery down to its edition size
+    /** @return list<FieldInterface> */
+    private function mediaFields(): array
+    {
         return [
             // Only the galleries that actually show their medias are offered: an automatic gallery holds none of its own (it lists the last additions of the others, see GalleryLatestProvider), and a trashed one would show none - a media moved to either would disappear from every grid, front and back alike
             AssociationField::new('category')
@@ -438,9 +450,14 @@ class GalleryMediaCrudController extends AbstractCrudController
             IntegerField::new('editionSize')
                 ->setLabel(t('label.gallery_media_edition_size', [], 'gallery'))
                 ->setHelp(t('help.gallery_media_edition_size', [], 'gallery')),
+        ];
+    }
 
-            ...$this->dataFields(),
-
+    // The fields answering for the files: the watermark of an upload, the video and the position
+    /** @return list<FieldInterface> */
+    private function fileFields(): array
+    {
+        return [
             // Kept below the media's own fields rather than under the upload above: the pair is answered once in a while, where everything above it is retouched at every pass
             // Same pair as the batch screens', asked again here because a replacement is an upload of its own: the media keeps no flag from the batch that created it (see GalleryMedia::wantsWatermark), and the file already stored carries whatever signature it was given
             // Unmapped, and read back on submit (see createEditFormBuilder): they answer for the file being uploaded, not for the media
