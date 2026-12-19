@@ -285,6 +285,12 @@ class SkillsTest extends TestCase
                     continue;
                 }
 
+                // A method inherited from a base class or a trait of another bundle is not in the file, and is held all the same
+                $fqcn = 'c975L\\GalleryBundle\\' . strtr(substr($file, \strlen($this->root() . '/src/'), -4), '/', '\\');
+                if (str_ends_with($member, '()') && method_exists($fqcn, substr($member, 0, -2))) {
+                    continue;
+                }
+
                 $source = (string) file_get_contents($file);
 
                 // A constant may carry a type since PHP 8.3 ("const string AUTOMATIC_LATEST"), so the name is matched rather than a fixed prefix - a plain substring reads the typed one as absent

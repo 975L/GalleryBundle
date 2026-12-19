@@ -15,6 +15,7 @@ use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Entity\GalleryPrintFormat;
 use c975L\GalleryBundle\Service\GalleryTranslator;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\ContentTranslator;
 use PHPUnit\Framework\TestCase;
 
@@ -107,6 +108,16 @@ class GalleryTranslatorTest extends TestCase
         $this->assertSame(GalleryTranslator::OWNER_MEDIA, $translator->owner(new GalleryMedia()));
         $this->assertSame(GalleryTranslator::OWNER_PRINT_FORMAT, $translator->owner(new GalleryPrintFormat()));
         $this->assertSame(['label', 'paper', 'paperDescription'], $translator->fields(new GalleryPrintFormat()));
+    }
+
+    // A row of another bundle is refused rather than filed under the print formats' owner
+    public function testARowOfAnotherBundleIsRefused(): void
+    {
+        $row = $this->createStub(TranslatedRowInterface::class);
+
+        $this->expectException(\InvalidArgumentException::class);
+
+        $this->translator()->owner($row);
     }
 
     // A row never saved has no id: nothing to hang a translation on, so nothing is read and nothing staged

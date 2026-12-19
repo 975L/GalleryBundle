@@ -1,5 +1,15 @@
 # ChangeLog
 
+## v1.33.10
+
+Guided projects and shared code moved onto CoreBundle's bases
+
+- Moved the guided projects onto CoreBundle's `AbstractGuidedProjectProvider` (19/12/2026)
+- Moved the narration test onto CoreBundle's `NarrationCatalogueTestCase` (19/12/2026)
+- Moved the block forms onto CoreBundle's `AbstractBlockType` (19/12/2026)
+- Moved `GalleryTranslator` onto CoreBundle's `AbstractRowTranslator` (19/12/2026)
+- Required `c975l/core-bundle` ^1.123 (19/12/2026)
+
 ## v1.33.9
 
 Category and media field lists split into smaller methods

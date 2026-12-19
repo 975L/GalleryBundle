@@ -12,22 +12,24 @@ namespace c975L\GalleryBundle\Form\Block;
 
 use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\CheckboxType;
 use Symfony\Component\Form\Extension\Core\Type\ChoiceType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\NotBlank;
 use Symfony\Component\Validator\Constraints\Positive;
 
-class GalleryMediasBlockType extends AbstractType
+class GalleryMediasBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'gallery';
+
     public function __construct(
         private readonly GalleryCategoryRepository $categoryRepository,
     ) {
     }
 
+    // The settings this block kind is given on the page it sits in
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -77,11 +79,5 @@ class GalleryMediasBlockType extends AbstractType
         }
 
         return $choices;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label below would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'gallery']);
     }
 }

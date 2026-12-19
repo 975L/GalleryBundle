@@ -12,6 +12,7 @@ namespace c975L\GalleryBundle\Entity;
 
 use c975L\GalleryBundle\Model\GalleryLicense;
 use c975L\UiBundle\Contract\HasBlocksInterface;
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Contract\TrashableInterface;
 use c975L\UiBundle\Entity\Block;
 use c975L\UiBundle\Entity\Trait\HasBlocksTrait;
@@ -29,7 +30,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: \c975L\GalleryBundle\Repository\GalleryCategoryRepository::class)]
 #[ORM\Table(name: 'gallery_category')]
 #[UniqueEntity('slug')]
-class GalleryCategory implements HasBlocksInterface, TrashableInterface, \Stringable
+class GalleryCategory implements HasBlocksInterface, TrashableInterface, \Stringable, TranslatedRowInterface
 {
     use HasBlocksTrait;
     // A category deleted from the back-office only lands here, its medias and their files untouched - what actually removes them is the trash's own permanent deletion, row button or batch (see GalleryTrash::purgeCategory), the only path left that reaches the cascade below

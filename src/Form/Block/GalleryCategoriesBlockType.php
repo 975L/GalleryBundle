@@ -10,14 +10,16 @@
 
 namespace c975L\GalleryBundle\Form\Block;
 
-use Symfony\Component\Form\AbstractType;
+use c975L\UiBundle\Form\Block\AbstractBlockType;
 use Symfony\Component\Form\Extension\Core\Type\IntegerType;
 use Symfony\Component\Form\FormBuilderInterface;
-use Symfony\Component\OptionsResolver\OptionsResolver;
 use Symfony\Component\Validator\Constraints\Positive;
 
-class GalleryCategoriesBlockType extends AbstractType
+class GalleryCategoriesBlockType extends AbstractBlockType
 {
+    protected const string TRANSLATION_DOMAIN = 'gallery';
+
+    // The settings this block kind is given on the page it sits in
     public function buildForm(FormBuilderInterface $builder, array $options): void
     {
         $builder
@@ -28,11 +30,5 @@ class GalleryCategoriesBlockType extends AbstractType
                 'constraints' => [new Positive()],
             ])
         ;
-    }
-
-    // BlockType translates the embedded data form in the "ui" domain: without this, every label below would be looked up there and rendered raw
-    public function configureOptions(OptionsResolver $resolver): void
-    {
-        $resolver->setDefaults(['translation_domain' => 'gallery']);
     }
 }

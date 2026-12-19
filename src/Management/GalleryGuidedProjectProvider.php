@@ -11,7 +11,7 @@
 namespace c975L\GalleryBundle\Management;
 
 use c975L\ConfigBundle\Controller\Management\ConfigCrudController;
-use c975L\ConfigBundle\Management\GuidedProjectProviderInterface;
+use c975L\ConfigBundle\Management\AbstractGuidedProjectProvider;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\GalleryBundle\Controller\Management\GalleryCategoryCrudController;
 use c975L\GalleryBundle\Controller\Management\GalleryMediaCrudController;
@@ -22,8 +22,10 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
 // This bundle's guided projects, running the 5000 block GuidedProjectProviderInterface reserves them - the same docblock stating every other bundle's, so a range is read there rather than recopied here. Only the opening step of each carries an url: from there the parcours walks the screen the user has been sent to, highlighting the button or the field they are meant to use next - one they click themselves, which brings the panel back on that very step (see ConfigBundle's assets/js/guided-project.js)
-class GalleryGuidedProjectProvider implements GuidedProjectProviderInterface
+class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
+    protected const string TRANSLATION_DOMAIN = 'gallery';
+
     public function __construct(
         private readonly AdminUrlGeneratorInterface $adminUrlGenerator,
         private readonly ConfigServiceInterface $configService,
@@ -32,6 +34,7 @@ class GalleryGuidedProjectProvider implements GuidedProjectProviderInterface
     ) {
     }
 
+    // Every project this bundle offers, the social one only where SocialBundle is installed
     public function getGuidedProjects(): array
     {
         $projects = [
@@ -60,634 +63,182 @@ class GalleryGuidedProjectProvider implements GuidedProjectProviderInterface
     // A gallery and its first photographs in one go: the creation form carries the whole batch, which is the only screen doing both
     private function galleryCreationProject(): array
     {
-        return [
-            'slug' => 'gallery-creation',
-            'label' => 'label.guided_project_gallery_creation',
-            'description' => 'description.guided_project_gallery_creation',
-            'translation_domain' => 'gallery',
-            'order' => 5010,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_creation_open',
-                    'description' => 'description.guided_step_gallery_creation_open',
-                    'narration' => 'narration.guided_step_gallery_creation_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_new',
-                    'description' => 'description.guided_step_gallery_creation_new',
-                    'narration' => 'narration.guided_step_gallery_creation_new',
-                    'highlight' => '.action-new',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_title',
-                    'description' => 'description.guided_step_gallery_creation_title',
-                    'narration' => 'narration.guided_step_gallery_creation_title',
-                    'highlight' => '#GalleryCategory_title',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_license',
-                    'description' => 'description.guided_step_gallery_creation_license',
-                    'narration' => 'narration.guided_step_gallery_creation_license',
-                    'highlight' => '#GalleryCategory_license',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_files',
-                    'description' => 'description.guided_step_gallery_creation_files',
-                    'narration' => 'narration.guided_step_gallery_creation_files',
-                    'highlight' => '#GalleryCategory_files',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_title_root',
-                    'description' => 'description.guided_step_gallery_creation_title_root',
-                    'narration' => 'narration.guided_step_gallery_creation_title_root',
-                    'highlight' => '#GalleryCategory_titleRoot',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_save',
-                    'narration' => 'narration.guided_step_gallery_creation_save',
-                    'highlight' => '.action-saveAndReturn',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_creation_done',
-                    'description' => 'description.guided_step_gallery_creation_done',
-                    'narration' => 'narration.guided_step_gallery_creation_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_creation', 5010, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'new', 'highlight' => '.action-new'],
+            ['key' => 'title', 'highlight' => '#GalleryCategory_title'],
+            ['key' => 'license', 'highlight' => '#GalleryCategory_license'],
+            ['key' => 'files', 'highlight' => '#GalleryCategory_files'],
+            ['key' => 'title_root', 'highlight' => '#GalleryCategory_titleRoot'],
+            ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
+            ['key' => 'done'],
+        ]);
     }
 
     // What a gallery looks like is decided on its own edit screen, where the order, the cover and the batch edits all save as they go
     private function mediasArrangementProject(): array
     {
-        return [
-            'slug' => 'gallery-medias-arrangement',
-            'label' => 'label.guided_project_gallery_medias_arrangement',
-            'description' => 'description.guided_project_gallery_medias_arrangement',
-            'translation_domain' => 'gallery',
-            'order' => 5020,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_open',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_open',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_edit',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_edit',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_edit',
-                    // The gallery that can be filled and not simply the first row: the automatic one carries neither the upload zone nor the handles the next steps point at, and is told apart by the very action it does not offer (see GalleryCategoryCrudController's "uploadMedias")
-                    'highlight' => 'tr:has(.action-uploadMedias) .action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_upload',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_upload',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_upload',
-                    'highlight' => '[data-gallery-upload-medias]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_sort',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_sort',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_sort',
-                    'highlight' => '[data-gallery-media-sort-handle]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_cover',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_cover',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_cover',
-                    'highlight' => '[data-gallery-cover-radio]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_selection',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_selection',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_selection',
-                    'highlight' => '[data-gallery-media-selection-target="toggle"]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_arrangement_done',
-                    'description' => 'description.guided_step_gallery_medias_arrangement_done',
-                    'narration' => 'narration.guided_step_gallery_medias_arrangement_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_medias_arrangement', 5020, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            // The gallery that can be filled and not simply the first row: the automatic one carries neither the upload zone nor the handles the next steps point at, and is told apart by the very action it does not offer (see GalleryCategoryCrudController's "uploadMedias")
+            ['key' => 'edit', 'highlight' => 'tr:has(.action-uploadMedias) .action-edit'],
+            ['key' => 'upload', 'highlight' => '[data-gallery-upload-medias]'],
+            ['key' => 'sort', 'highlight' => '[data-gallery-media-sort-handle]'],
+            ['key' => 'cover', 'highlight' => '[data-gallery-cover-radio]'],
+            ['key' => 'selection', 'highlight' => '[data-gallery-media-selection-target="toggle"]'],
+            ['key' => 'done'],
+        ]);
     }
 
     // A gallery filled too fast is sorted out afterwards: the selection leaves for another gallery with its files, and the toolbar carrying it only shows once a second gallery exists to receive them
     private function mediasMoveProject(): array
     {
-        return [
-            'slug' => 'gallery-medias-move',
-            'label' => 'label.guided_project_gallery_medias_move',
-            'description' => 'description.guided_project_gallery_medias_move',
-            'translation_domain' => 'gallery',
-            'order' => 5025,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_open',
-                    'description' => 'description.guided_step_gallery_medias_move_open',
-                    'narration' => 'narration.guided_step_gallery_medias_move_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_edit',
-                    'description' => 'description.guided_step_gallery_medias_move_edit',
-                    'narration' => 'narration.guided_step_gallery_medias_move_edit',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_select',
-                    'description' => 'description.guided_step_gallery_medias_move_select',
-                    'narration' => 'narration.guided_step_gallery_medias_move_select',
-                    'highlight' => '[data-gallery-media-selection-target="toggle"]',
-                ],
-                // The group is the only stable hook the toolbar offers, its controls being reached from it (see gallery_category_edit.html.twig)
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_target',
-                    'description' => 'description.guided_step_gallery_medias_move_target',
-                    'narration' => 'narration.guided_step_gallery_medias_move_target',
-                    'highlight' => '[data-gallery-move-medias] select',
-                ],
-                // Named rather than taken as "the input of the group", which the box naming a gallery created on the spot now comes before
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_title_root',
-                    'description' => 'description.guided_step_gallery_medias_move_title_root',
-                    'narration' => 'narration.guided_step_gallery_medias_move_title_root',
-                    'highlight' => '[data-gallery-move-medias] input[name="titleRoot"]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_move',
-                    'description' => 'description.guided_step_gallery_medias_move_move',
-                    'narration' => 'narration.guided_step_gallery_medias_move_move',
-                    'highlight' => '[data-gallery-move-medias] button',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_move_done',
-                    'description' => 'description.guided_step_gallery_medias_move_done',
-                    'narration' => 'narration.guided_step_gallery_medias_move_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_medias_move', 5025, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'edit', 'highlight' => '.action-edit'],
+            ['key' => 'select', 'highlight' => '[data-gallery-media-selection-target="toggle"]'],
+            // The group is the only stable hook the toolbar offers, its controls being reached from it (see gallery_category_edit.html.twig)
+            ['key' => 'target', 'highlight' => '[data-gallery-move-medias] select'],
+            // Named rather than taken as "the input of the group", which the box naming a gallery created on the spot now comes before
+            ['key' => 'title_root', 'highlight' => '[data-gallery-move-medias] input[name="titleRoot"]'],
+            ['key' => 'move', 'highlight' => '[data-gallery-move-medias] button'],
+            ['key' => 'done'],
+        ]);
     }
 
     // A media has one screen of its own, reached from the gallery holding it - it is where a caption is written and where a video is attached
     private function mediaDetailProject(): array
     {
-        return [
-            'slug' => 'gallery-media-detail',
-            'label' => 'label.guided_project_gallery_media_detail',
-            'description' => 'description.guided_project_gallery_media_detail',
-            'translation_domain' => 'gallery',
-            'order' => 5030,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_open',
-                    'description' => 'description.guided_step_gallery_media_detail_open',
-                    'narration' => 'narration.guided_step_gallery_media_detail_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_edit',
-                    'description' => 'description.guided_step_gallery_media_detail_edit',
-                    'narration' => 'narration.guided_step_gallery_media_detail_edit',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_thumbnail',
-                    'description' => 'description.guided_step_gallery_media_detail_thumbnail',
-                    'narration' => 'narration.guided_step_gallery_media_detail_thumbnail',
-                    'highlight' => '.management-media-grid__item',
-                ],
-                // The second way a media changes gallery, the selection of the categories screen being the first (see gallery-medias-move above and GalleryMediaCrudController::updateEntity)
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_category',
-                    'description' => 'description.guided_step_gallery_media_detail_category',
-                    'narration' => 'narration.guided_step_gallery_media_detail_category',
-                    'highlight' => '#GalleryMedia_category',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_title',
-                    'description' => 'description.guided_step_gallery_media_detail_title',
-                    'narration' => 'narration.guided_step_gallery_media_detail_title',
-                    'highlight' => '#GalleryMedia_title',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_credits',
-                    'description' => 'description.guided_step_gallery_media_detail_credits',
-                    'narration' => 'narration.guided_step_gallery_media_detail_credits',
-                    'highlight' => '#GalleryMedia_credits',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_video',
-                    'description' => 'description.guided_step_gallery_media_detail_video',
-                    'narration' => 'narration.guided_step_gallery_media_detail_video',
-                    'highlight' => '#GalleryMedia_externalUrl',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_save',
-                    'narration' => 'narration.guided_step_gallery_media_detail_save',
-                    'highlight' => '.action-saveAndReturn',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_media_detail_done',
-                    'description' => 'description.guided_step_gallery_media_detail_done',
-                    'narration' => 'narration.guided_step_gallery_media_detail_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_media_detail', 5030, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'edit', 'highlight' => '.action-edit'],
+            ['key' => 'thumbnail', 'highlight' => '.management-media-grid__item'],
+            // The second way a media changes gallery, the selection of the categories screen being the first (see gallery-medias-move above and GalleryMediaCrudController::updateEntity)
+            ['key' => 'category', 'highlight' => '#GalleryMedia_category'],
+            ['key' => 'title', 'highlight' => '#GalleryMedia_title'],
+            ['key' => 'credits', 'highlight' => '#GalleryMedia_credits'],
+            ['key' => 'video', 'highlight' => '#GalleryMedia_externalUrl'],
+            ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
+            ['key' => 'done'],
+        ]);
     }
 
     // A gallery is translated once it is composed: the parcours opens its first language screen from the list, the tabs moving between the others - a photograph being translated from its own screen the same way (see ContentLocaleCrudTrait)
     private function translationProject(): array
     {
-        return [
-            'slug' => 'gallery-translation',
-            'label' => 'label.guided_project_gallery_translation',
-            'description' => 'description.guided_project_gallery_translation',
-            'translation_domain' => 'gallery',
-            'order' => 5035,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_translation_open',
-                    'description' => 'description.guided_step_gallery_translation_open',
-                    'narration' => 'narration.guided_step_gallery_translation_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    // Shown only where the site declares more than one language, like the tabs it leads to (see ContentLocaleCrudTrait::translateAction())
-                    'label' => 'label.guided_step_gallery_translation_action',
-                    'description' => 'description.guided_step_gallery_translation_action',
-                    'narration' => 'narration.guided_step_gallery_translation_action',
-                    'highlight' => '.action-translate',
-                ],
-                [
-                    // Drawn by ConfigBundle's own tab strip, which is what carries the "?contenu=xx" the language screens are read at
-                    'label' => 'label.guided_step_gallery_translation_locale',
-                    'description' => 'description.guided_step_gallery_translation_locale',
-                    'narration' => 'narration.guided_step_gallery_translation_locale',
-                    'highlight' => '[data-content-locales]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_translation_title',
-                    'description' => 'description.guided_step_gallery_translation_title',
-                    'narration' => 'narration.guided_step_gallery_translation_title',
-                    'highlight' => '#GalleryCategory_title',
-                ],
-                [
-                    // A plain textarea on a language screen, Donovan under it, where the writing screen hides its own behind Trix (see ContentLocaleCrudTrait::translationFields())
-                    'label' => 'label.guided_step_gallery_translation_summary',
-                    'description' => 'description.guided_step_gallery_translation_summary',
-                    'narration' => 'narration.guided_step_gallery_translation_summary',
-                    'highlight' => '#GalleryCategory_summarySocialNetwork',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_translation_save',
-                    'narration' => 'narration.guided_step_gallery_translation_save',
-                    'highlight' => '.action-saveAndReturn',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_translation_done',
-                    'description' => 'description.guided_step_gallery_translation_done',
-                    'narration' => 'narration.guided_step_gallery_translation_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_translation', 5035, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            // Shown only where the site declares more than one language, like the tabs it leads to (see ContentLocaleCrudTrait::translateAction())
+            ['key' => 'action', 'highlight' => '.action-translate'],
+            // Drawn by ConfigBundle's own tab strip, which is what carries the "?contenu=xx" the language screens are read at
+            ['key' => 'locale', 'highlight' => '[data-content-locales]'],
+            ['key' => 'title', 'highlight' => '#GalleryCategory_title'],
+            // A plain textarea on a language screen, Donovan under it, where the writing screen hides its own behind Trix (see ContentLocaleCrudTrait::translationFields())
+            ['key' => 'summary', 'highlight' => '#GalleryCategory_summarySocialNetwork'],
+            ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
+            ['key' => 'done'],
+        ]);
     }
 
     // Nothing is lost in one click any more: a gallery put aside stays whole, and the way back is on the same screen - the parcours stops before the permanent deletion, which is held one role higher and would highlight a button an editor never sees
     private function trashProject(): array
     {
-        return [
-            'slug' => 'gallery-trash',
-            'label' => 'label.guided_project_gallery_trash',
-            'description' => 'description.guided_project_gallery_trash',
-            'translation_domain' => 'gallery',
-            'order' => 5040,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_trash_open',
-                    'description' => 'description.guided_step_gallery_trash_open',
-                    'narration' => 'narration.guided_step_gallery_trash_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_trash_delete',
-                    'description' => 'description.guided_step_gallery_trash_delete',
-                    'narration' => 'narration.guided_step_gallery_trash_delete',
-                    'highlight' => '.action-delete',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_trash_switch',
-                    'description' => 'description.guided_step_gallery_trash_switch',
-                    'narration' => 'narration.guided_step_gallery_trash_switch',
-                    'highlight' => '.action-trash',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_trash_restore',
-                    'description' => 'description.guided_step_gallery_trash_restore',
-                    'narration' => 'narration.guided_step_gallery_trash_restore',
-                    'highlight' => '.action-restore',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_trash_done',
-                    'description' => 'description.guided_step_gallery_trash_done',
-                    'narration' => 'narration.guided_step_gallery_trash_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_trash', 5040, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'delete', 'highlight' => '.action-delete'],
+            ['key' => 'switch', 'highlight' => '.action-trash'],
+            ['key' => 'restore', 'highlight' => '.action-restore'],
+            ['key' => 'done'],
+        ]);
     }
 
     // The files themselves come back out of the site, as one archive - the photos' own trash is told rather than walked, its way in only showing once something has been put there
     private function mediasRecoveryProject(): array
     {
-        return [
-            'slug' => 'gallery-medias-recovery',
-            'label' => 'label.guided_project_gallery_medias_recovery',
-            'description' => 'description.guided_project_gallery_medias_recovery',
-            'translation_domain' => 'gallery',
-            'order' => 5050,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_medias_recovery_open',
-                    'description' => 'description.guided_step_gallery_medias_recovery_open',
-                    'narration' => 'narration.guided_step_gallery_medias_recovery_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_recovery_edit',
-                    'description' => 'description.guided_step_gallery_medias_recovery_edit',
-                    'narration' => 'narration.guided_step_gallery_medias_recovery_edit',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_recovery_select',
-                    'description' => 'description.guided_step_gallery_medias_recovery_select',
-                    'narration' => 'narration.guided_step_gallery_medias_recovery_select',
-                    'highlight' => '[data-gallery-media-selection-target="toggle"]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_recovery_download',
-                    'description' => 'description.guided_step_gallery_medias_recovery_download',
-                    'narration' => 'narration.guided_step_gallery_medias_recovery_download',
-                    'highlight' => '[data-gallery-download-medias]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_medias_recovery_trash',
-                    'description' => 'description.guided_step_gallery_medias_recovery_trash',
-                    'narration' => 'narration.guided_step_gallery_medias_recovery_trash',
-                ],
-            ],
-        ];
+        return self::project('gallery_medias_recovery', 5050, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'edit', 'highlight' => '.action-edit'],
+            ['key' => 'select', 'highlight' => '[data-gallery-media-selection-target="toggle"]'],
+            ['key' => 'download', 'highlight' => '[data-gallery-download-medias]'],
+            ['key' => 'trash'],
+        ]);
     }
 
     // The one gallery holding no photo of its own: it is arranged by nobody, so the arrangement parcours stays away from it and this one says what it is instead
     private function latestGalleryProject(): array
     {
-        return [
-            'slug' => 'gallery-latest',
-            'label' => 'label.guided_project_gallery_latest',
-            'description' => 'description.guided_project_gallery_latest',
-            'translation_domain' => 'gallery',
-            'order' => 5060,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_latest_open',
-                    'description' => 'description.guided_step_gallery_latest_open',
-                    'narration' => 'narration.guided_step_gallery_latest_open',
-                    'url' => $this->indexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_latest_edit',
-                    'description' => 'description.guided_step_gallery_latest_edit',
-                    'narration' => 'narration.guided_step_gallery_latest_edit',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_latest_days',
-                    'description' => 'description.guided_step_gallery_latest_days',
-                    'narration' => 'narration.guided_step_gallery_latest_days',
-                    'highlight' => '.management-media-grid',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_latest_selection',
-                    'description' => 'description.guided_step_gallery_latest_selection',
-                    'narration' => 'narration.guided_step_gallery_latest_selection',
-                    'highlight' => '[data-gallery-media-selection-target="toggle"]',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_latest_done',
-                    'description' => 'description.guided_step_gallery_latest_done',
-                    'narration' => 'narration.guided_step_gallery_latest_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_latest', 5060, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->indexUrl()],
+            ['key' => 'edit', 'highlight' => '.action-edit'],
+            ['key' => 'days', 'highlight' => '.management-media-grid'],
+            ['key' => 'selection', 'highlight' => '[data-gallery-media-selection-target="toggle"]'],
+            ['key' => 'done'],
+        ]);
     }
 
     // Sorting a library is not composing a gallery: what is asked here is asked of every photograph at once, which is the one thing a gallery's own screen cannot answer (see GalleryMediaCrudController)
     private function librarySortingProject(): array
     {
-        return [
-            'slug' => 'gallery-library-sorting',
-            'label' => 'label.guided_project_gallery_library_sorting',
-            'description' => 'description.guided_project_gallery_library_sorting',
-            'translation_domain' => 'gallery',
-            'order' => 5065,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_library_sorting_open',
-                    'description' => 'description.guided_step_gallery_library_sorting_open',
-                    'narration' => 'narration.guided_step_gallery_library_sorting_open',
-                    'url' => $this->mediaIndexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_library_sorting_badges',
-                    'description' => 'description.guided_step_gallery_library_sorting_badges',
-                    'narration' => 'narration.guided_step_gallery_library_sorting_badges',
-                    // The first thumbnail of the sheet, which is also what the last step opens
-                    'highlight' => '.management-media-grid__item',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_library_sorting_filters',
-                    'description' => 'description.guided_step_gallery_library_sorting_filters',
-                    'narration' => 'narration.guided_step_gallery_library_sorting_filters',
-                    'highlight' => '.action-filters-button',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_library_sorting_search',
-                    'description' => 'description.guided_step_gallery_library_sorting_search',
-                    'narration' => 'narration.guided_step_gallery_library_sorting_search',
-                    'highlight' => '.form-action-search',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_library_sorting_done',
-                    'description' => 'description.guided_step_gallery_library_sorting_done',
-                    'narration' => 'narration.guided_step_gallery_library_sorting_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_library_sorting', 5065, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->mediaIndexUrl()],
+            // The first thumbnail of the sheet, which is also what the last step opens
+            ['key' => 'badges', 'highlight' => '.management-media-grid__item'],
+            ['key' => 'filters', 'highlight' => '.action-filters-button'],
+            ['key' => 'search', 'highlight' => '.form-action-search'],
+            ['key' => 'done'],
+        ]);
     }
 
     // The only parcours not opening on the galleries: what is for sale is decided on the formats screen, and a photograph is only ticked "printable" once a format exists to sell it in
     private function printSetupProject(): array
     {
-        return [
-            'slug' => 'gallery-print-setup',
-            'label' => 'label.guided_project_gallery_print_setup',
-            'description' => 'description.guided_project_gallery_print_setup',
-            'translation_domain' => 'gallery',
-            'order' => 5070,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_open',
-                    'description' => 'description.guided_step_gallery_print_setup_open',
-                    'narration' => 'narration.guided_step_gallery_print_setup_open',
-                    'url' => $this->printFormatIndexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_import',
-                    'description' => 'description.guided_step_gallery_print_setup_import',
-                    'narration' => 'narration.guided_step_gallery_print_setup_import',
-                    // Only there where the lab publishes its range (see GalleryPrintFormatCrudController::configureActions); the step reads as well without it, telling a shop printing by hand to write its formats itself
-                    'highlight' => '.action-importPrintCatalogue',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_edit',
-                    'description' => 'description.guided_step_gallery_print_setup_edit',
-                    'narration' => 'narration.guided_step_gallery_print_setup_edit',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_price',
-                    'description' => 'description.guided_step_gallery_print_setup_price',
-                    'narration' => 'narration.guided_step_gallery_print_setup_price',
-                    'highlight' => '#GalleryPrintFormat_price',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_weight',
-                    'description' => 'description.guided_step_gallery_print_setup_weight',
-                    'narration' => 'narration.guided_step_gallery_print_setup_weight',
-                    'highlight' => '#GalleryPrintFormat_weight',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_published',
-                    'description' => 'description.guided_step_gallery_print_setup_published',
-                    'narration' => 'narration.guided_step_gallery_print_setup_published',
-                    'highlight' => '#GalleryPrintFormat_published',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_setup_done',
-                    'description' => 'description.guided_step_gallery_print_setup_done',
-                    'narration' => 'narration.guided_step_gallery_print_setup_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_print_setup', 5070, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->printFormatIndexUrl()],
+            // Only there where the lab publishes its range (see GalleryPrintFormatCrudController::configureActions); the step reads as well without it, telling a shop printing by hand to write its formats itself
+            ['key' => 'import', 'highlight' => '.action-importPrintCatalogue'],
+            ['key' => 'edit', 'highlight' => '.action-edit'],
+            ['key' => 'price', 'highlight' => '#GalleryPrintFormat_price'],
+            ['key' => 'weight', 'highlight' => '#GalleryPrintFormat_weight'],
+            ['key' => 'published', 'highlight' => '#GalleryPrintFormat_published'],
+            ['key' => 'done'],
+        ]);
     }
 
     // What an admin actually does with an order, the rest being written by the checkout and by the lab: the screen offers neither creation nor edition (see GalleryPrintOrderCrudController::configureActions), so the parcours walks the two actions carried by a row
     private function printOrderProject(): array
     {
-        return [
-            'slug' => 'gallery-print-order',
-            'label' => 'label.guided_project_gallery_print_order',
-            'description' => 'description.guided_project_gallery_print_order',
-            'translation_domain' => 'gallery',
-            'order' => 5075,
-            'role' => $this->roleNeeded(),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_print_order_open',
-                    'description' => 'description.guided_step_gallery_print_order_open',
-                    'narration' => 'narration.guided_step_gallery_print_order_open',
-                    'url' => $this->printOrderIndexUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_order_detail',
-                    'description' => 'description.guided_step_gallery_print_order_detail',
-                    'narration' => 'narration.guided_step_gallery_print_order_detail',
-                    'highlight' => '.action-detail',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_order_certificates',
-                    'description' => 'description.guided_step_gallery_print_order_certificates',
-                    'narration' => 'narration.guided_step_gallery_print_order_certificates',
-                    // Only there on an order holding a numbered copy (see GalleryPrintOrderCrudController::configureActions); the step reads as well without it, an open edition having nothing to certify
-                    'highlight' => '.action-printCertificates',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_order_release',
-                    'description' => 'description.guided_step_gallery_print_order_release',
-                    'narration' => 'narration.guided_step_gallery_print_order_release',
-                    // Only there on an order waiting for a human, an order on its way to the lab needing nothing
-                    'highlight' => '.action-releaseToLab',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_print_order_done',
-                    'description' => 'description.guided_step_gallery_print_order_done',
-                    'narration' => 'narration.guided_step_gallery_print_order_done',
-                ],
-            ],
-        ];
+        return self::project('gallery_print_order', 5075, $this->roleNeeded(), [
+            ['key' => 'open', 'url' => $this->printOrderIndexUrl()],
+            ['key' => 'detail', 'highlight' => '.action-detail'],
+            // Only there on an order holding a numbered copy (see GalleryPrintOrderCrudController::configureActions); the step reads as well without it, an open edition having nothing to certify
+            ['key' => 'certificates', 'highlight' => '.action-printCertificates'],
+            // Only there on an order waiting for a human, an order on its way to the lab needing nothing
+            ['key' => 'release', 'highlight' => '.action-releaseToLab'],
+            ['key' => 'done'],
+        ]);
     }
 
     // The one parcours opening on ConfigBundle's screen: what the gallery hands SocialBundle is a single setting, the publication itself being SocialBundle's to walk
     private function socialProject(): array
     {
-        return [
-            'slug' => 'gallery-social',
-            'label' => 'label.guided_project_gallery_social',
-            'description' => 'description.guided_project_gallery_social',
-            'translation_domain' => 'gallery',
-            'order' => 5080,
-            // The bar ConfigCrudController sets on its own index and edit
-            'role' => (string) $this->configService->get('site-role-admin'),
-            'steps' => [
-                [
-                    'label' => 'label.guided_step_gallery_social_open',
-                    'description' => 'description.guided_step_gallery_social_open',
-                    'narration' => 'narration.guided_step_gallery_social_open',
-                    // Straight onto the entry: the "gallery" group, searched down to its one row
-                    'url' => $this->adminUrlGenerator
-                        ->unsetAll()
-                        ->setController(ConfigCrudController::class)
-                        ->setAction(Action::INDEX)
-                        ->set('group', 'gallery')
-                        ->set('query', 'gallery-social-order')
-                        ->generateUrl(),
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_social_entry',
-                    'description' => 'description.guided_step_gallery_social_entry',
-                    'narration' => 'narration.guided_step_gallery_social_entry',
-                    'highlight' => '.action-edit',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_social_value',
-                    'description' => 'description.guided_step_gallery_social_value',
-                    'narration' => 'narration.guided_step_gallery_social_value',
-                    'highlight' => '#Config_value',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_social_save',
-                    'narration' => 'narration.guided_step_gallery_social_save',
-                    'highlight' => '.action-saveAndReturn',
-                ],
-                [
-                    'label' => 'label.guided_step_gallery_social_done',
-                    'description' => 'description.guided_step_gallery_social_done',
-                    'narration' => 'narration.guided_step_gallery_social_done',
-                ],
+        // The bar ConfigCrudController sets on its own index and edit
+        return self::project('gallery_social', 5080, (string) $this->configService->get('site-role-admin'), [
+            // Straight onto the entry: the "gallery" group, searched down to its one row
+            [
+                'key' => 'open',
+                'url' => $this->adminUrlGenerator
+                    ->unsetAll()
+                    ->setController(ConfigCrudController::class)
+                    ->setAction(Action::INDEX)
+                    ->set('group', 'gallery')
+                    ->set('query', 'gallery-social-order')
+                    ->generateUrl(),
             ],
-        ];
+            ['key' => 'entry', 'highlight' => '.action-edit'],
+            ['key' => 'value', 'highlight' => '#Config_value'],
+            ['key' => 'save', 'description' => null, 'highlight' => '.action-saveAndReturn'],
+            ['key' => 'done'],
+        ]);
     }
 
     // The role every gallery management screen sits behind, the same ConfigBundle entry its controllers read (see GalleryCategoryCrudController) - a parcours walking screens the user can't open reads as a broken one
@@ -714,11 +265,13 @@ class GalleryGuidedProjectProvider implements GuidedProjectProviderInterface
         return $this->crudIndexUrl(GalleryPrintFormatCrudController::class);
     }
 
+    // Where the order parcours opens: the orders a sale has written
     private function printOrderIndexUrl(): string
     {
         return $this->crudIndexUrl(GalleryPrintOrderCrudController::class);
     }
 
+    // The index of a back-office screen, every other parameter of the current url dropped
     private function crudIndexUrl(string $controller): string
     {
         return $this->adminUrlGenerator

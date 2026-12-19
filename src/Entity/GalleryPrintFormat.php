@@ -10,6 +10,7 @@
 
 namespace c975L\GalleryBundle\Entity;
 
+use c975L\UiBundle\Contract\TranslatedRowInterface;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
@@ -24,7 +25,7 @@ use Symfony\Component\Validator\Constraints as Assert;
 #[ORM\Entity(repositoryClass: \c975L\GalleryBundle\Repository\GalleryPrintFormatRepository::class)]
 #[ORM\Table(name: 'gallery_print_format')]
 #[UniqueEntity('slug')]
-class GalleryPrintFormat implements \Stringable
+class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
 {
     // Below this, an image printed at the size asked for shows its pixels. Overridable per format because a print meant to be read at arm's length and one meant for a wall are not looked at from the same distance
     public const DEFAULT_DPI = 300;
