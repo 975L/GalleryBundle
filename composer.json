@@ -46,8 +46,6 @@
         "symfony/phpunit-bridge": "^8.0",
         "symfony/var-dumper": "^8.0"
     },
-    "minimum-stability": "dev",
-    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "c975L\\GalleryBundle\\": "src/"
