@@ -146,7 +146,7 @@ the other is never read by a visitor.
 `getCurrentPageNumber()`, `getPageCount()`, `getTotalItemCount()`, `route` and `query()`, an ordinary
 gallery's page read in SQL (`GalleryMediaRepository::findVisiblePage()`) — and UiBundle's
 `infinite-scroll.js` appends the next page as the visitor scrolls, into the grid
-`<twig:c975LGallery:Gallery:Medias … infinite="true"/>` marks. A page past the last one answers 404.
+`<twig:c975LGallery:Gallery:Medias … infinite="true"/>` marks. A page past the last one answers a 301 to the last page (the bare url for page 1), and 404 to the infinite scroll's fetch.
 
 The first segment is the `gallery-route-prefix` setting, renamed from the dashboard (`galerie`,
 `fotos`) with **no cache to clear**. A route path is compiled into the router cache, so the prefix

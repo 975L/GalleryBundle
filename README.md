@@ -869,7 +869,7 @@ the first time the visitor asks for it, so a run through a category costs what i
 A category's **grid grows as the visitor scrolls**, `GalleryController::MEDIAS_PER_PAGE` (60) thumbnails at a
 time: UiBundle's infinite scroll fetches the page the **Load more media** link points to (`?p=2`, `?p=3`…)
 and appends its thumbnails, the counter under the grid saying how many are shown so far. Without javascript,
-and for a crawler, that link is an ordinary link to the next page; a page past the last one answers 404.
+and for a crawler, that link is an ordinary link to the next page; a page past the last one answers a 301 to the last page (the bare url for page 1), and 404 to the infinite scroll's fetch.
 Medias sharing a position are ordered by id, so no photograph shows twice or goes missing between two pages.
 
 The **breadcrumb** opening every page says how much each level holds — the number of categories beside the

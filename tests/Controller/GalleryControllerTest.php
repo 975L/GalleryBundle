@@ -222,20 +222,58 @@ class GalleryControllerTest extends TestCase
         $this->assertSame(GalleryController::MEDIAS_PER_PAGE + 5, $capturedParameters['medias']->getTotalItemCount());
     }
 
-    // An old link to a page the gallery no longer reaches answers 404, rather than an empty grid a crawler would index
-    public function testCategoryAnswersNotFoundPastItsLastPage(): void
+    // An old link to a page the gallery no longer reaches is sent for good to its last page, rather than a 404 a crawler retries for months
+    public function testCategoryRedirectsPastItsLastPageToTheLastOne(): void
     {
         $categoryRepository = $this->createStub(GalleryCategoryRepository::class);
         $categoryRepository->method('findOneBySlug')->willReturn(new GalleryCategory()->setSlug('voyages')->setListingSummary(GalleryController::MEDIAS_PER_PAGE + 5, null));
 
-        // Refused before anything is read
+        // Redirected before anything is read
         $mediaRepository = $this->createMock(GalleryMediaRepository::class);
         $mediaRepository->expects($this->never())->method('findVisiblePage');
 
-        $controller = $this->createController($categoryRepository, $mediaRepository);
+        $response = $this->createController($categoryRepository, $mediaRepository)->category('voyages', Request::create('https://example.com/gallery/voyages?p=3&from=item-1'));
+
+        $this->assertSame(301, $response->getStatusCode());
+        $this->assertSame('https://example.com/gallery/voyages?from=item-1&p=2', $response->headers->get('Location'));
+    }
+
+    // A gallery holding a single page lands on its url without any "?p=", the canonical one
+    public function testCategoryRedirectsPastItsOnlyPageToItsCanonicalUrl(): void
+    {
+        $categoryRepository = $this->createStub(GalleryCategoryRepository::class);
+        $categoryRepository->method('findOneBySlug')->willReturn(new GalleryCategory()->setSlug('voyages')->setListingSummary(5, null));
+
+        $response = $this->createController($categoryRepository)->category('voyages', Request::create('https://example.com/gallery/voyages?p=2'));
+
+        $this->assertSame(301, $response->getStatusCode());
+        $this->assertSame('https://example.com/gallery/voyages', $response->headers->get('Location'));
+    }
+
+    // The infinite scroll's fetch past the last page gets a 404, as following the redirect would append the last page twice
+    public function testCategoryFetchedPastItsLastPageAnswersNotFound(): void
+    {
+        $categoryRepository = $this->createStub(GalleryCategoryRepository::class);
+        $categoryRepository->method('findOneBySlug')->willReturn(new GalleryCategory()->setSlug('voyages')->setListingSummary(GalleryController::MEDIAS_PER_PAGE + 5, null));
+
+        $request = Request::create('https://example.com/gallery/voyages?p=3');
+        $request->headers->set('X-Requested-With', 'XMLHttpRequest');
 
         $this->expectException(NotFoundHttpException::class);
-        $controller->category('voyages', new Request(['p' => '3']));
+        $this->createController($categoryRepository)->category('voyages', $request);
+    }
+
+    // The automatic gallery, whose list is gathered rather than counted, is redirected the same way
+    public function testCategoryOfTheAutomaticGalleryRedirectsPastItsLastPage(): void
+    {
+        $categoryRepository = $this->createStub(GalleryCategoryRepository::class);
+        $categoryRepository->method('findOneBySlug')->willReturn(new GalleryCategory()->setSlug('latest')->setAutomaticKind(GalleryCategory::AUTOMATIC_LATEST));
+
+        $controller = $this->createController($categoryRepository, null, $this->createAutomaticProvider([new GalleryMedia()]));
+        $response = $controller->category('latest', Request::create('https://example.com/gallery/latest?p=2'));
+
+        $this->assertSame(301, $response->getStatusCode());
+        $this->assertSame('https://example.com/gallery/latest', $response->headers->get('Location'));
     }
 
     // A gallery without any photograph still has its first page, which answers 200 on an empty grid

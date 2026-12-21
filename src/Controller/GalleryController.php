@@ -22,6 +22,7 @@ use c975L\GalleryBundle\Service\GalleryTranslator;
 use c975L\UiBundle\Model\Pagination;
 use c975L\UiBundle\Service\Paginator;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\GoneHttpException;
@@ -94,7 +95,17 @@ class GalleryController extends AbstractController
         // An automatic gallery is rendered by this very template, from this very route: it is a category like the others, only its list is gathered instead of being read from a relation it has none of (see GalleryAutomaticProvider)
         $this->automaticProvider->hydrate([$category]);
 
-        $medias = $this->pageOfMedias($category, $this->paginator->getPage($request->query));
+        $page = $this->paginator->getPage($request->query);
+        $medias = $this->pageOfMedias($category, $page);
+
+        // A page past the last one is a link that outlived the photographs it listed: sent for good to the last page there is, so a crawler drops the old url instead of retrying a 404 - while the infinite scroll's fetch still gets its 404, as following the redirect would append the last page's photographs a second time
+        if ($page > $medias->getPageCount()) {
+            if ($request->isXmlHttpRequest()) {
+                throw $this->createNotFoundException();
+            }
+
+            return $this->redirectToPage($request, $medias->getPageCount());
+        }
 
         // The gallery and the photographs this page shows, in the language being read (see GalleryTranslator::apply)
         $this->galleryTranslator->apply([$category]);
@@ -152,20 +163,27 @@ class GalleryController extends AbstractController
     {
         $total = $category->isAutomatic() ? null : $category->getMediasCount();
 
-        // A page past the last one is a link that outlived the photographs it listed, not an empty page to serve - refused before anything is read, so a huge "?p=" never reaches the offset
+        // A page past the last one reads nothing, only its total: the caller redirects it, and a huge "?p=" never reaches the offset
         if (null !== $total && $page > max(1, (int) ceil($total / self::MEDIAS_PER_PAGE))) {
-            throw $this->createNotFoundException();
+            return $this->paginator->paginateSlice([], $page, self::MEDIAS_PER_PAGE, $total);
         }
 
-        $medias = null === $total
+        return null === $total
             ? $this->paginator->paginate($this->automaticProvider->getMedias($category), $page, self::MEDIAS_PER_PAGE)
             : $this->paginator->paginateSlice($this->mediaRepository->findVisiblePage($category, ($page - 1) * self::MEDIAS_PER_PAGE, self::MEDIAS_PER_PAGE), $page, self::MEDIAS_PER_PAGE, $total);
+    }
 
-        if ($medias->getCurrentPageNumber() > $medias->getPageCount()) {
-            throw $this->createNotFoundException();
+    // The same url at another page, its other query parameters kept, the first page without any "?p=" so it lands on the canonical url
+    private function redirectToPage(Request $request, int $page): RedirectResponse
+    {
+        $query = $request->query->all();
+        unset($query[Paginator::PAGE_PARAMETER]);
+        if ($page > 1) {
+            $query[Paginator::PAGE_PARAMETER] = $page;
         }
+        $queryString = http_build_query($query);
 
-        return $medias;
+        return $this->redirect($request->getSchemeAndHttpHost() . $request->getBaseUrl() . $request->getPathInfo() . ('' !== $queryString ? '?' . $queryString : ''), Response::HTTP_MOVED_PERMANENTLY);
     }
 
     // The gallery named by the "from" parameter, and only when it is the automatic one: every other category holds its medias, so browsing one of them is already what the url says

@@ -1,5 +1,11 @@
 # ChangeLog
 
+## v1.33.11
+
+Gallery pages past the last one redirected for good
+
+- Gallery page past the last one (`?p=N`) redirected with a 301 to the last page, no longer a 404, the infinite scroll's fetch keeping its 404 (21/12/2026)
+
 ## v1.33.10
 
 Guided projects and shared code moved onto CoreBundle's bases
