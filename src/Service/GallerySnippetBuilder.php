@@ -116,8 +116,8 @@ class GallerySnippetBuilder
                 'availability' => $availability,
                 'itemCondition' => 'https://schema.org/NewCondition',
                 'url' => trim((string) $url),
-                // Priced on the grid for the format's packed weight, as GalleryPrintBasketItemProvider weighs the basket line
-                'shippingDetails' => $this->offerSnippetBuilder->shippingDetails($offer->format->getWeight()),
+                // Priced on the grid for the format's packed weight, as GalleryPrintBasketItemProvider weighs the basket line, free at or above the shop's threshold
+                'shippingDetails' => $this->offerSnippetBuilder->shippingDetails($offer->format->getWeight(), false, $offer->format->getPrice()),
                 'hasMerchantReturnPolicy' => $this->offerSnippetBuilder->returnPolicy(),
             ]), $offers),
         ]);

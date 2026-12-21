@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.33.12
+
+Print offers passing their price to the shipping details
+
+- Print offers passing their price to `OfferSnippetBuilder::shippingDetails()`, a print at or above the free shipping threshold published with a zero rate (21/12/2026)
+- Requiring `c975l/payment-bundle` ^6.36.2 (21/12/2026)
+
 ## v1.33.11
 
 Gallery pages past the last one redirected for good

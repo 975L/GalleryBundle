@@ -682,7 +682,7 @@ Two graphs are the exception to "never by a template": `print/_offer.html.twig` 
 through `gallery_print_json_ld(media, offersByPaper, remaining, imageUrl, url)` (`GallerySnippetBuilder::buildPrint()`,
 one `Offer` per `PrintOffer`, price in cents divided by 100, `shop-currency`, `SoldOut` when `remaining` is `0`,
 `sku` = `PrintOffer::getId()`, `description` falling back on the gallery's `summarySocialNetwork`, `brand`,
-`shippingDetails` on the format's weight and `hasMerchantReturnPolicy` from PaymentBundle's `OfferSnippetBuilder`),
+`shippingDetails` on the format's weight, at a zero rate when its price reaches `shop-shipping-free`, and `hasMerchantReturnPolicy` from PaymentBundle's `OfferSnippetBuilder`),
 and `Gallery:Navigation` publishes its trail as a `BreadcrumbList` through UiBundle's `breadcrumb_json_ld()`, counts
 left out. Item lists, plain text and encoding are UiBundle's `JsonLdBuilder`, injected in the builder.
 

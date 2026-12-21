@@ -310,6 +310,17 @@ class GallerySnippetBuilderTest extends TestCase
         $this->assertSame(14, $snippet['offers'][0]['hasMerchantReturnPolicy']['merchantReturnDays']);
     }
 
+    // A print priced at or above the free shipping threshold is published with a zero rate, whatever the grid charges for its weight
+    public function testAPrintAboveTheFreeShippingThresholdShipsFree(): void
+    {
+        $media = new GalleryMedia()->setTitle('Lac d\'Annecy');
+        $offers = [new PrintOffer($media, new GalleryPrintFormat()->setLabel('A3')->setSlug('a3')->setPrice(4500)->setWeight(300))];
+
+        $snippet = $this->builder(['shop-shipping-country' => 'fr', 'shop-shipping-free' => 4500], 950)->buildPrint($media, $offers, 'EUR');
+
+        $this->assertSame('0.00', $snippet['offers'][0]['shippingDetails']['shippingRate']['value']);
+    }
+
     // A photograph without a caption is described by its gallery's summary, the shop's name standing for the photographer nobody credited
     public function testAnUncaptionedPrintIsDescribedByItsGallery(): void
     {
