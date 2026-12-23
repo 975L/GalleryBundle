@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.33.14
+
+Print prices without their zeros
+
+- Prices of the print offers written without their decimals when they are zeros, "45 €" yet "7,50 €" (23/12/2026)
+- Required `c975l/payment-bundle` ^6.39.5 (23/12/2026)
+
 ## v1.33.13
 
 Composer stability settings removed

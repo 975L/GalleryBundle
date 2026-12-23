@@ -46,7 +46,7 @@
                         <span class="gallery-print__format">{{ paper is empty ? offer.format.label : offer.format.sizeLabel }}</span>
 
                         <span class="gallery-print__action">
-                            <span class="gallery-print__price">{{ (offer.format.price / 100)|format_currency(config('shop-currency')) }}</span>
+                            <span class="gallery-print__price">{{ offer.format.price|payment_short_price(config('shop-currency')) }}</span>
 
                             <button type="button"
                                     class="btn btn-primary btn-small"

@@ -469,7 +469,7 @@ office never hides anything because of it. `MenuProvider` always lists the `gall
 screen is always there. While the switch is off, both print indexes draw an `alert alert-warning`
 (`_gallery_print_sale_notice.html.twig`, fed `print_enabled` and `print_switch_url` by each CRUD's
 `configureResponseParameters()`), the switch's edit url - from UiBundle's `ConfigEditUrlResolver` - being
-handed to `site-role-admin` only, ConfigCrudController denying anything below. Requires `c975l/payment-bundle` `^6.18`: a print is sold through
+handed to `site-role-admin` only, ConfigCrudController denying anything below. Requires `c975l/payment-bundle` `^6.39.5`: a print is sold through
 the one basket, this bundle plugging in as a `BasketItemProviderInterface` of kind `gallery_print`. It
 also answers `CatalogueBasketItemProviderInterface`, whose `getCatalogueUrl()` hands the basket the path
 its "continue shopping" button goes back to — `gallery_index`, PaymentBundle knowing of no shop to send

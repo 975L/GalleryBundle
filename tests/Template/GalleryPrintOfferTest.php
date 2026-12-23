@@ -58,6 +58,12 @@ class GalleryPrintOfferTest extends TestCase
         $this->assertStringNotContainsString('c975LShop:', $this->read(self::OFFER));
     }
 
+    // The price without its zeros, "45 €" yet "7,50 €", as everywhere outside the basket
+    public function testThePriceIsWrittenShort(): void
+    {
+        $this->assertStringContainsString("{{ offer.format.price|payment_short_price(config('shop-currency')) }}", $this->read(self::OFFER));
+    }
+
     private function read(string $relativePath): string
     {
         $path = \dirname(__DIR__, 2) . '/' . $relativePath;

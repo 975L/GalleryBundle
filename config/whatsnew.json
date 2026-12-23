@@ -1,5 +1,15 @@
 [
     {
+        "date": "2026-12-23",
+        "description": [
+            {
+                "en": "Galleries: the prices of the prints are shown without their zeros, \"45 €\" instead of \"45.00 €\".",
+                "fr": "Galeries : les prix des tirages s'affichent sans leurs zéros, « 45 € » au lieu de « 45,00 € ».",
+                "es": "Galerías: los precios de las copias se muestran sin sus ceros, «45 €» en lugar de «45,00 €»."
+            }
+        ]
+    },
+    {
         "date": "2026-11-30",
         "description": [
             {
