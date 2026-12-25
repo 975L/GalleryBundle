@@ -1,5 +1,11 @@
 # ChangeLog
 
+## v1.33.15
+
+Contact address of the 975L Community
+
+- Contact address of the 975L Community author given in `composer.json` (25/12/2026)
+
 ## v1.33.14
 
 Print prices without their zeros
