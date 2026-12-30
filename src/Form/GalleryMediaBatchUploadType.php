@@ -26,7 +26,7 @@ use Symfony\Component\Validator\Constraints\Image;
 use Symfony\Component\Validator\Constraints\Length;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Not bound to any single entity (data_class null): one GalleryMedia is built per uploaded file by GalleryMediaUploadController, with the credits and rights applied to the whole batch - anything that varies media by media is retouched afterwards in the media edit screen
+// No entity (data_class null): one GalleryMedia is built per file with the batch credits and rights, the rest edited per media
 class GalleryMediaBatchUploadType extends AbstractType
 {
     public function __construct(
@@ -61,7 +61,7 @@ class GalleryMediaBatchUploadType extends AbstractType
                 ],
                 'constraints' => [new All([new Image(maxSize: UploadLimits::MAX_FILE_SIZE)])],
             ])
-            // Seeds every title of the batch, numbered from where the category leaves off - the one field that spares retouching fifty medias named IMG_1234, and the only moment it costs nothing, a title typed afterwards being a title typed one media at a time
+            // Title seed for the whole batch, numbered from where the category leaves off
             ->add('titleRoot', TextType::class, [
                 'label' => 'label.gallery_title_root',
                 'help' => 'label.gallery_batch_title_root_help',
@@ -115,8 +115,7 @@ class GalleryMediaBatchUploadType extends AbstractType
         $resolver->setDefaults([
             'data_class' => null,
             'translation_domain' => 'gallery',
-            // Declared on the form itself rather than in the template, so an app overriding gallery_media_upload.html.twig keeps the check - the messages are translated here, javascript having no translator of its own
-            // UiBundle's own upload-progress controller is armed over them: a batch of fifty photos is minutes of transfer and processing, and a screen showing nothing of it reads as a submit that never took (see UploadProgress)
+            // Declared on the form so template overrides keep the check, with translated messages and UiBundle's upload-progress for long batches
             'attr' => $this->uploadProgress->formAttr([
                 'data-controller' => 'gallery-upload-limits',
                 'data-gallery-upload-limits-max-files-value' => $this->uploadLimits->getMaxFiles(),

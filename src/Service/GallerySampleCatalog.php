@@ -12,17 +12,7 @@ namespace c975L\GalleryBundle\Service;
 
 use c975L\UiBundle\Registry\PlaceholderMediaRegistry;
 
-/**
- * The made-up gallery this bundle stands behind, held as plain data and read by its two consumers, down to the
- * photograph each of its medias is shown under.
- *
- * GalleryShowcaseProvider turns it into the arrays a block showcase renders, GalleryDemoFixtureProvider into the
- * rows a demo site is browsed for. One dataset, two readings: enriching it here shows up in both, which is the
- * whole reason it is not written twice.
- *
- * Everything a visitor reads is a key of the "gallery" domain rather than a sentence, so a demo site seeded in
- * Spanish reads as a Spanish gallery.
- */
+// Demo gallery as plain data used by both showcase and demo fixtures, all visitor text being "gallery" domain keys
 class GallerySampleCatalog
 {
     // Every media of a made-up gallery says the same of who took it, there being no one to credit
@@ -33,12 +23,8 @@ class GallerySampleCatalog
     ) {
     }
 
-    /**
-     * Three categories of four medias: the showcase reads the first three categories and the first four medias
-     * of one of them, so a thinner catalog would leave one of its two kinds half drawn.
-     *
-     * @return list<array{slug: string, title: string, medias: list<array{slug: string, title: string}>}>
-     */
+    // Three categories of four medias: the showcase reads the first three categories and the first four medias of one of them, so a thinner catalog would leave one of its two kinds half drawn.
+    /** @return list<array{slug: string, title: string, medias: list<array{slug: string, title: string}>}> */
     public function getCategories(): array
     {
         return [
@@ -75,18 +61,8 @@ class GallerySampleCatalog
         ];
     }
 
-    /**
-     * The photograph the site declares for this one media, keyed as "gallery/<slug>" (see
-     * PlaceholderMediaProviderInterface) - a gallery being the one place where the picture is not an illustration of
-     * the row but the row itself, so a rotated placeholder is the stopgap and never the point.
-     *
-     * Read here by both consumers rather than resolved on each side, so the showcase and the gallery its links lead
-     * to show the same picture under the same title.
-     *
-     * Falls back on the generic pool, rotated over the medias, for a slug the site declares no photograph for.
-     *
-     * @param list<string> $images
-     */
+    // Site photograph for this media under "gallery/<slug>", read by both consumers so they match, else a rotated placeholder
+    /** @param list<string> $images */
     public function photograph(string $slug, array $images, int $index): string
     {
         $declared = $this->placeholderMediaRegistry->getImagesFor('gallery/' . $slug);

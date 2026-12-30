@@ -14,16 +14,7 @@ use c975L\GalleryBundle\Contract\PrintFulfilmentInterface;
 use c975L\GalleryBundle\Entity\GalleryPrintOrder;
 use c975L\GalleryBundle\Exception\PrintFulfilmentException;
 
-/**
- * No lab at all - the order waits in the back-office with its print file ready, and a human places it.
- *
- * Two situations, neither of them a fallback nobody wants. A shop that has its own printer down the road and no wish
- * for an api; and the day the configured lab is unreachable, where an order already paid for must not be lost because a
- * third party is down.
- *
- * Refuses to pretend it sent anything: createOrder() throws, which is exactly what leaves the order pending and in
- * front of the admin. Saying "sent" here would be the one lie that loses a print.
- */
+// No-lab provider: createOrder() throws so the order stays pending for a human, never claiming it was sent
 class ManualFulfilment implements PrintFulfilmentInterface
 {
     public function getName(): string

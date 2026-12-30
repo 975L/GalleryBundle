@@ -15,7 +15,7 @@ use c975L\GalleryBundle\Entity\GalleryPrintCopy;
 use c975L\GalleryBundle\Model\PrintCopySnapshot;
 use PHPUnit\Framework\TestCase;
 
-// A certificate is signed by hand and posted, so from that day the buyer holds the document: everything the site can still redraw has to keep saying what the paper says. These are the tests of that promise
+// Tests that a certificate, signed and posted, keeps matching the sale whatever the site later redraws
 class GalleryPrintCopyTest extends TestCase
 {
     private function snapshot(): PrintCopySnapshot

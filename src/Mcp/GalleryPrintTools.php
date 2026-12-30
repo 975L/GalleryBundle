@@ -18,7 +18,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Component\Messenger\MessageBusInterface;
 
-// The print formats sold and the orders sent to the lab, as their screens show them: an editor reads and writes a format's description, an administrator its price, tax and whether it is offered, and sends an order again - one role above those screens, where an editor does it all
+// MCP print formats and orders: editors read and describe; admins set price, tax, offer status and resend, one role above the screens
 class GalleryPrintTools
 {
     // Orders a list gives at most

@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Service;
 
 use c975L\GalleryBundle\Contract\GalleryCustomizationProviderInterface;
 
-// Reads what the site declares about its own galleries. The first provider answering wins, as a site declares one - the iterator exists so an app running several bundles of its own is not forced into a single class
+// The first provider answering wins, the iterator only letting an app with several bundles avoid one class
 class GalleryCustomizationRegistry
 {
     /** @param iterable<GalleryCustomizationProviderInterface> $providers */

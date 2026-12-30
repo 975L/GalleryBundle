@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Management;
 use c975L\ConfigBundle\Management\UrlMetadataProviderInterface;
 use c975L\GalleryBundle\Routing\GalleryRoutePrefix;
 
-// Lists the gallery index in "Descriptions d'urls" (c975l:url-metadata:sync), the one page of the bundle no entity speaks for - a category and a media each say their own from their columns, and a row written for them would never be read (see UrlMetadataResolver)
+// Lists only the gallery index in url-metadata sync, categories and medias describing themselves from their columns
 class GalleryUrlMetadataProvider implements UrlMetadataProviderInterface
 {
     public function __construct(
@@ -22,7 +22,7 @@ class GalleryUrlMetadataProvider implements UrlMetadataProviderInterface
     ) {
     }
 
-    // The prefix is read at sync time, not at build time: a row already written keeps its text, and a renamed prefix simply adds the new url and reports the former one as orphaned, for the back office to remove by hand
+    // The prefix is read at sync time, so a renamed one adds the new url and reports the old one as orphaned
     public function getUrlMetadataPaths(): array
     {
         return ['/' . $this->routePrefix->get()];

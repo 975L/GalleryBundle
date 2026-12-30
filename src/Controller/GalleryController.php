@@ -29,13 +29,12 @@ use Symfony\Component\HttpKernel\Exception\GoneHttpException;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-// Public front-office viewer - the categories are the gallery, so the index lists them all
-// The first segment is ConfigBundle's "gallery-route-prefix" entry: it is carried as a route parameter and checked at each request by GalleryRoutePrefix (the routes' condition), so a site can rename it from the dashboard - "galerie", "fotos" - and the change applies straight away, no cache to clear. GalleryRoutePrefixListener feeds the same value to the generator, so nothing has to pass {gallery_prefix} to path()
+// Public gallery viewer; the first segment is "gallery-route-prefix", checked per request by GalleryRoutePrefix, so renaming it needs no cache clear
 class GalleryController extends AbstractController
 {
     private const string PREFIX_CONDITION = "service('" . GalleryRoutePrefix::ALIAS . "').matches(params['" . GalleryRoutePrefix::PARAMETER . "'])";
 
-    // The thumbnails a category page is served with, the next ones being appended as the visitor scrolls (see UiBundle's infinite-scroll.js) - ten rows of the 150px grid on a desktop, which fills a tall screen before the link below it is reached
+    // Thumbnails served per category page, more appended on scroll, ten rows of the 150px grid on desktop
     public const int MEDIAS_PER_PAGE = 60;
 
     public function __construct(
@@ -49,7 +48,7 @@ class GalleryController extends AbstractController
     ) {
     }
 
-    // INDEX - the writing language keeps "/gallery" byte for byte, the others going through "/{_locale}/gallery", whose pattern matches nothing while the site declares a single language (see ConfigBundle's c975LConfigBundle::declareLocalesPattern())
+    // The writing language keeps "/gallery", others use "/{_locale}/gallery", which matches nothing while a single language is declared
     #[Route('/{_locale}/{gallery_prefix}', name: 'gallery_index_localized', requirements: ['_locale' => '%c975l_config.locales_pattern%'], methods: ['GET'], condition: self::PREFIX_CONDITION)]
     #[Route('/{gallery_prefix}', name: 'gallery_index', methods: ['GET'], condition: self::PREFIX_CONDITION)]
     public function index(Request $request): Response
@@ -59,7 +58,7 @@ class GalleryController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // The automatic galleries are among them, written on the first render that misses them and handed the lists they show - they hold no media of their own, so their tile and their count come from there (see GalleryAutomaticProvider)
+        // Automatic galleries are included, written on the first render that misses them, their tile and count coming from GalleryAutomaticProvider
         $categories = $this->automaticProvider->prepare($this->categoryRepository->findAllOrdered());
 
         // The language being read laid over the galleries' own names, for this render and no longer (see GalleryTranslator::apply)
@@ -92,13 +91,13 @@ class GalleryController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // An automatic gallery is rendered by this very template, from this very route: it is a category like the others, only its list is gathered instead of being read from a relation it has none of (see GalleryAutomaticProvider)
+        // An automatic gallery is a category like others, rendered by this template and route, only its list being gathered instead of read from a relation
         $this->automaticProvider->hydrate([$category]);
 
         $page = $this->paginator->getPage($request->query);
         $medias = $this->pageOfMedias($category, $page);
 
-        // A page past the last one is a link that outlived the photographs it listed: sent for good to the last page there is, so a crawler drops the old url instead of retrying a 404 - while the infinite scroll's fetch still gets its 404, as following the redirect would append the last page's photographs a second time
+        // A page past the last one redirects permanently to the last page, while the infinite scroll fetch still gets 404 to avoid appending photos twice
         if ($page > $medias->getPageCount()) {
             if ($request->isXmlHttpRequest()) {
                 throw $this->createNotFoundException();
@@ -119,7 +118,7 @@ class GalleryController extends AbstractController
         ]));
     }
 
-    // MEDIA - the stored (medium) file, the only media page there is, the high resolution opening over it in a lightbox. Reached by slug rather than by id, the url being what an image search shows under the result (see GalleryMediaSlugger)
+    // The only media page, showing the medium file with highres in a lightbox, reached by slug as it shows in image search results
     #[Route('/{_locale}/{gallery_prefix}/{category}/{slug}', name: 'gallery_media_localized', requirements: ['_locale' => '%c975l_config.locales_pattern%'], methods: ['GET'], condition: self::PREFIX_CONDITION)]
     #[Route('/{gallery_prefix}/{category}/{slug}', name: 'gallery_media', methods: ['GET'], condition: self::PREFIX_CONDITION)]
     public function media(string $category, string $slug, Request $request): Response
@@ -139,8 +138,7 @@ class GalleryController extends AbstractController
             return $this->negotiator->vary($request, $askedLanguage);
         }
 
-        // Which gallery the visitor is walking through, when it isn't the one holding the photo: a media opened from the last additions belongs to a category of its own, and its neighbours there are the ones just added, not the ones filed next to it (see GalleryAutomaticProvider)
-        // The url stays the media's own, the same one an image search shows: where the visitor came from is a parameter over it, not a second path to the same photo
+        // Gallery the visitor walks through when not the photo's own, given as a parameter so the media keeps a single url
         $browsedFrom = $this->browsedFrom($request);
         $previousNext = $browsedFrom instanceof GalleryCategory ? $this->automaticProvider->findPreviousAndNext($media, $browsedFrom) : null;
 
@@ -205,7 +203,7 @@ class GalleryController extends AbstractController
         return $category;
     }
 
-    // A trashed category answers 410 rather than 404, the same way SiteBundle serves a trashed Page: it says the url held something and no longer does, which a search engine acts on far faster than on a 404 - and it only lasts as long as the category can still be restored, its permanent deletion replacing it with a "gone" Redirect that says it for good (see GalleryCategoryCrudController). A hidden one answers 404, exactly as a hidden media does below and for the same reason: masking is reversible, and a crawler must not be told anything a change of mind would have to be taken back. The medias it holds answer 404 with it, their pages being resolved through here
+    // A trashed category answers 410 while restorable, a hidden one 404 as hiding is reversible, and its medias answer 404 with it
     private function resolveCategory(string $slug): GalleryCategory
     {
         $category = $this->categoryRepository->findOneBySlug($slug) ?? $this->automaticProvider->findAutomaticBySlug($slug);
@@ -221,13 +219,13 @@ class GalleryController extends AbstractController
         return $category;
     }
 
-    // Both segments are matched at once, the media's slug only being unique within its category (see GalleryMediaSlugger) - which is also what keeps a media from being browsed under an arbitrary category slug
+    // Both segments are matched at once, the slug being unique only within its category, which also blocks browsing a media under any category slug
     private function resolveCategoryAndMedia(string $categorySlug, string $slug): array
     {
         $category = $this->resolveCategory($categorySlug);
         $media = $this->mediaRepository->findOneBySlugInCategory($category, $slug);
 
-        // A hidden media answers 404 and not 410: 410 says "this was here and is gone for good", which is what the trash means. Hiding is reversible, and nothing should be told to a crawler that a change of mind would have to be taken back
+        // A hidden media answers 404, not 410, which would tell crawlers it is gone for good while hiding is reversible
         if (!$media instanceof GalleryMedia || $media->isHidden()) {
             throw new NotFoundHttpException('Gallery media not found');
         }

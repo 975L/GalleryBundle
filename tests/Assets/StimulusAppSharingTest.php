@@ -12,10 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// One Stimulus application per page. startStimulusApp() does not only start an application: it also registers whatever
-// the consuming app's controllers.json enables, "live" and "chart" among them. A page loading several c975L barrels,
-// each starting its own, therefore built those controllers once per barrel - a Live Component answered as many
-// requests and morphed its results in as many times. The repository has no browser to catch that in
+// One Stimulus app per page, since each extra start duplicated controllers like Live Components requests
 class StimulusAppSharingTest extends TestCase
 {
     public function testEveryBarrelJoinsTheSharedApplication(): void

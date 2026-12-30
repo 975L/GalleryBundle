@@ -20,17 +20,7 @@ use Symfony\Component\HttpFoundation\UriSigner;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-/**
- * Hands a lab the file it is printing.
- *
- * The one place the untouched original leaves this site, and it leaves it composed - resized to the size ordered and
- * signed at that size (see GalleryPrintFileBuilder). Nobody browses here: the url is built for one copy, signed, and
- * expires, and a request without a valid signature is a 404 rather than a 403 - there is nothing to tell whoever is
- * asking, including that the copy exists.
- *
- * Deliberately outside the gallery's configurable prefix: this is a machine's url, and renaming "gallery" to "photos"
- * in the dashboard must not break the orders a lab is already fetching.
- */
+// Serves the lab the print file composed from the original, signed, expiring url, invalid signature gives 404, outside the renamable gallery prefix
 class PrintFileController extends AbstractController
 {
     public function __construct(

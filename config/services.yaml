@@ -41,7 +41,7 @@ services:
             - { name: 'ui.stylesheet', priority: 100 }
             - { name: 'ui.management_stylesheet' }
 
-    # Block kinds registered in UiBundle - both resolve their content live via gallery_block_*() on entities BlockCacheInvalidationListener does not watch, so they are cached under the tag GalleryBlockCacheTagProvider applies and GalleryCacheInvalidationListener drops. A gallery drawn at random, the one of the last additions, and a listing where a gallery has no cover decline their entry rather than freeze a draw or a window of days (see GalleryBlockCacheTagProvider)
+    # Blocks cached under this bundle's tag, except random draws, latest additions and coverless listings
     gallery.block.categories:
         class: stdClass
         tags:

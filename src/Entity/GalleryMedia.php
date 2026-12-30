@@ -26,38 +26,36 @@ use Symfony\Component\HttpFoundation\File\File;
 use Symfony\Component\Validator\Constraints as Assert;
 use Vich\UploaderBundle\Mapping\Attribute as Vich;
 
-// getImageWidth()/getThumbnailSize()/getHighresWidth() (VichMultiSizeImageInterface, from UiBundle) drive UiBundle's own VichImageResizeListener - naming/resizing itself stays centralized there, this bundle only declares the target sizes and reads back the derivative filenames it produces
-// The slug is the media's url segment under its category, so it can only be unique within it - two categories are free to both hold a "col-du-galibier", GalleryMediaSlugger suffixing only what would collide inside one category
+// Target sizes for UiBundle's VichImageResizeListener, which names and resizes; the slug is unique only within its category
 #[ORM\Entity(repositoryClass: GalleryMediaRepository::class)]
 #[ORM\Table(name: 'gallery_media')]
 #[ORM\UniqueConstraint(name: 'gallery_media_category_slug', columns: ['category_id', 'slug'])]
-// The automatic gallery reads the whole table ordered by date of addition, once per page it appears on (see GalleryMediaRepository::findLatest) - the index is what keeps that read off a full scan on a library of thousands of photos
+// The latest additions gallery orders the whole table by addition date, this index avoiding a full scan on large libraries
 #[ORM\Index(name: 'gallery_media_created_at', columns: ['created_at'])]
 #[Vich\Uploadable]
 class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, VichMediaNamableInterface, VichOriginalKeepableInterface, VichWatermarkableInterface, TranslatedRowInterface
 {
-    // Its own trash, independent of its category's: a media put here is hidden while its category stays online, and a category put in the trash hides all of its medias without marking a single one - so restoring a category gives back exactly the medias that were showing when it left, no more
+    // Media trash independent of the category's, so restoring a category returns exactly the medias that were showing
     use TrashableTrait;
 
-    // Where a kept original lands, outside public/: it is an untouched multi-megabyte upload nothing on the site ever serves, only kept so a media can be re-processed (a new target size, a new format) without a re-upload
+    // Kept originals go outside public/, never served, only used to re-process a media without re-upload
     public const ORIGINAL_DIRECTORY = 'private';
 
-    // What every file of every media hangs under, on both sides (see getVichMediaPath) - the one directory this bundle writes in, which is what lets an import check that a name coming out of an archive lands where this bundle's files belong and nowhere else (see GalleryImportProvider::archivedFilename)
+    // The only directory this bundle writes in, against which an import checks the archived names (see GalleryImportProvider)
     public const MEDIA_DIRECTORY = 'medias/gallery';
 
-    // "Medium" is the uploaded file's own stored size/format, used for the standard media detail view. The thumbnail (grid) and highres (zoom) are generated as sibling files alongside it - see UiBundle's VichImageResizeListener::processMultiSizeDerivatives()
-    // The thumbnail holds the whole media, its longest side capped here, the grid being what squares it (see the "gallery-thumbnail-whole" config): 600 rather than the tile's own measure so the cropped display, which only keeps the shortest side of a 3:2 photo, still has 400 pixels to fill a 150px tile on a 2x screen
+    // Medium is the stored file, with thumbnail and highres siblings; thumbnails cap the longest side at 600 so a cropped 3:2 still fills a 2x screen tile
     public const MEDIUM_WIDTH = 1024;
     public const HIGHRES_WIDTH = 2048;
     public const THUMBNAIL_SIZE = 600;
 
-    // What the detail page shows. Every entry carries an uploaded image whatever its type - it is what the grid displays, and what a video entry has instead of a poster fetched from a third party at render time; the type only decides whether that image or an embed is shown once the entry is opened
+    // Every entry has an uploaded image for the grid and video poster; the type only decides whether it or an embed shows when opened
     public const MEDIA_TYPE_IMAGE = 'image';
 
-    // A video hosted somewhere nobody declared - an instance of one's own, a platform this ecosystem doesn't know. It is framed exactly as pasted, landscape by default, which is the whole difference with the declared platforms: nothing is known about it beyond the url an admin vouched for
+    // A video on an undeclared host, framed exactly as pasted in landscape, nothing being known beyond the url an admin vouched for
     public const MEDIA_TYPE_EMBED = 'embed';
 
-    // A video file of the site's own, played by the browser itself: no third party, nothing to consent to, and a video that outlives whatever a platform decides. What it costs is the storage and the bandwidth, which is why it stands next to the embeds rather than replacing them
+    // A self-hosted video file, no third party or consent, at the cost of storage and bandwidth, alongside embeds rather than replacing them
     public const MEDIA_TYPE_VIDEO = 'video';
 
     // The three formats every browser's <video> can play, which is also what the upload field accepts - the same list UiBundle's own "video" block declares
@@ -98,8 +96,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
     #[Assert\Length(max: 100)]
     private ?string $mimeType = null;
 
-    // The site's own copy of the video, played by the browser instead of framed from a third party. Same mapping as the image above, which is what puts it in the same folder under the same name root - UiMediaNamer only forces the webp extension on the image formats, so a video keeps its own (see determineExtension)
-    // It sits on this entity rather than on a Media of the library: the still, the title, the slug and the credits are already here, and a video of one's own is that entry's file, not a second entry pointing at it
+    // Self-hosted video mapped like the image so it shares folder and name root, keeping its extension; on this entity as it is this entry's file
     #[Vich\UploadableField(
         mapping: 'block_media',
         fileNameProperty: 'videoFilename',
@@ -125,43 +122,43 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
     #[ORM\Column]
     private int $position = 0;
 
-    // One field for three jobs: what the media is called on screen, its alt text, and what its slug is built from - an admin retouching it retouches all three at once, where a separate alt would be the one nobody thinks of filling in
+    // Screen name, alt text and slug source in one field, so retouching it updates all three
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $title = null;
 
-    // The caption a photograph carries under it, free text and as long as it needs to be - the title names the media in a grid, this one says what there is to say about it. Nothing writes it but an admin, and a media without one renders no caption at all
+    // Free text caption under the photograph, only written by an admin, none rendered when empty
     #[ORM\Column(type: Types::TEXT, nullable: true)]
     private ?string $description = null;
 
-    // Posed once, when the media is created, and never recomputed from the title afterwards: it is a public url, and a title is retouched precisely because the first one was a placeholder - having the url follow it made every such correction cost a redirect, and made naming the batch right the first time a problem it never had to be. Only an admin editing the slug field itself moves it now, and that one is recorded as a redirect (see GalleryMediaCrudController::updateEntity)
+    // Public url set once at creation and never recomputed from the title; only editing the slug moves it, recorded as a redirect
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $slug = null;
 
-    // Path of the kept original under ORIGINAL_DIRECTORY, null when none was kept - written back by UiBundle's VichImageResizeListener, which is the only place the untouched upload still exists. Doubles as the answer to "does this media have an original", no separate flag being needed
+    // Path of the kept original under ORIGINAL_DIRECTORY, null when none, written by VichImageResizeListener
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $originalFilename = null;
 
-    // Not a column: what the upload screen's checkbox asks for, carried to the listener that acts on it. What deserves to be stored is whether an original was actually kept, which originalFilename already says - a media whose file is later replaced keeps whatever it had (see getOriginalDirectory)
+    // Not a column: the upload screen's checkbox, handed to the listener, as originalFilename already tells whether an original was kept
     private bool $keepOriginal = false;
 
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $credits = null;
 
-    // The fields this site adds to a media and no other site has, held as one JSON payload rather than a column each - same reasoning as UiBundle's Block::$data: what a single site needs is then a form type it declares (see GalleryCustomizationProviderInterface::getMediaDataFormType()), no schema migration for every app running this bundle. Anything the database itself has to filter, sort or join on stays a real column
+    // Site-specific media fields in one JSON payload, so no migration per app; anything filtered, sorted or joined on stays a real column
     /** @var array<string, mixed>|null */
     #[ORM\Column(type: Types::JSON, nullable: true)]
     private ?array $data = null;
 
-    // Not an admin's choice but a reading of the url below, posed by setExternalUrl() alone - one of UiBundle's declared platforms, "embed" for a player nobody declared, "image" for an entry carrying no url at all
+    // Derived from the url by setExternalUrl() alone: a declared platform, "embed" for an undeclared player, "image" without url
     #[ORM\Column(length: 20, options: ['default' => self::MEDIA_TYPE_IMAGE])]
     #[Assert\Length(max: 20)]
     private string $mediaType = self::MEDIA_TYPE_IMAGE;
 
-    // The url the player is framed from, stored whole rather than as an id: it is what lets a gallery hold a video from a platform this ecosystem never declared - an instance of one's own among them - where an id alone is only meaningful next to a scheme somebody wrote down. What is stored is always the canonical embed url of whatever was pasted, normalized once on the way in (see setExternalUrl): the privacy-first host is picked there, so nothing downstream has to remember to ask for it. The length is doubled by a constraint so an url longer than the column - tracking parameters make that ordinary - comes back as a form error instead of a "Data too long" the visitor reads as a 500. No top-level domain demanded, as the field's own constraint (see GalleryMediaCrudController): a self-hosted platform may answer on an internal name
+    // Canonical privacy-first embed url stored whole so any platform works; length constraint turns overlong urls into a form error; no TLD required
     #[ORM\Column(length: 500, nullable: true)]
     #[Assert\Length(max: 500)]
     #[Assert\Url(protocols: ['http', 'https'], requireTld: false)]
@@ -170,21 +167,20 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
     #[ORM\Column(options: ['default' => false])]
     private bool $rightsReserved = false;
 
-    // Withheld from every public page while staying whole in the back-office - the answer to a media that is worth keeping and not worth showing, which deleting it does not give. Deliberately not merged with printable below: "do not show this" and "this is for sale" are two questions, and one flag holding both would have to invent an answer for the pair that makes no sense
+    // Hidden from public pages but kept in back-office, deliberately separate from printable since "do not show" and "for sale" are distinct
     #[ORM\Column(options: ['default' => false])]
     private bool $hidden = false;
 
-    // Offered as a print. Says nothing about how it is sold - what is on offer, at which size and at which price, is the print catalogue's business (see GalleryPrintFormat); this only says the photograph is one an admin chose to put on sale
+    // Marks the photograph as offered as a print; sizes and prices belong to the print catalogue
     #[ORM\Column(options: ['default' => false])]
     private bool $printable = false;
 
-    // Size of the limited edition, null for an open one. Carried by the photograph and not by a format, the edition being announced as a number of prints "all sizes and mountings combined": a 30 sold as 30x45 is a 30 that can no longer be sold as 40x60. Once prints have been sold it is frozen - raising an announced edition is a forgery, and GalleryPrintCopy's rows are what proves the announcement was kept
+    // Limited edition size across all formats, null if open, frozen once prints are sold since raising an announced edition is forgery
     #[ORM\Column(nullable: true)]
     #[Assert\Range(min: 1, max: self::EDITION_MAX_SIZE)]
     private ?int $editionSize = null;
 
-    // Whether the site's signature is stamped into this media's derivatives, and in which corner. Not columns, same as keepOriginal above: the signature is laid by the pipeline that stores a file (see UiBundle's VichImageResizeListener), so the question is only ever asked when a file is being stored - by the batch that uploads it, and by the edit form when it is replaced (see GalleryMediaCrudController). Once stamped it lives in the derivatives' own pixels, and a rebuilt thumbnail carries it down with them (see GalleryThumbnailRebuilder), nothing being left for a stored flag to answer
-    // A null corner takes the one set site-wide, so a gallery follows a change of mind about where signatures go
+    // Unmapped watermark choice, asked only when a file is stored since the signature is burned into pixels; a null corner takes the site-wide one
     private bool $watermark = false;
     private ?string $watermarkPosition = null;
 
@@ -201,7 +197,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         $this->createdAt = new \DateTimeImmutable();
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see GalleryTranslator, the only thing that sets it)
+    // Unmapped translation overlay for the rendered language, so Doctrine never writes it over the original text; set only by GalleryTranslator
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -411,7 +407,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return $this;
     }
 
-    // A photograph sold in a numbered edition rather than printed on demand without end - what tells the two checkout paths apart, the limited one having a register to reserve from and a certificate to issue
+    // A limited numbered edition, which takes the checkout path with a register to reserve from and a certificate to issue
     public function isLimitedEdition(): bool
     {
         return null !== $this->editionSize;
@@ -433,8 +429,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return $this->externalUrl;
     }
 
-    // A url one of UiBundle's platforms recognizes is stored as that platform's canonical embed url, which is the privacy-first one: youtube-nocookie rather than youtube.com, Vimeo's "dnt=1". Anything else is kept exactly as pasted - the admin vouched for it, and refusing it is what would put the gallery back behind a list of platforms somebody has to maintain
-    // Http(s) only though: the url is handed to an iframe's src on the front end, so a javascript: one would run in the site's own origin. Dropped here rather than by the form alone, an import writing straight to this setter (see GalleryImportProvider)
+    // Recognized urls are stored as privacy-first embeds, others kept as pasted; non http(s) is dropped here since imports bypass the form
     public function setExternalUrl(?string $externalUrl): self
     {
         $externalUrl = null !== $externalUrl ? trim($externalUrl) : null;
@@ -513,14 +508,13 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return $this->isSelfHostedVideo() ? null : $this->externalUrl;
     }
 
-    // The shape to reserve for the player before it loads, portrait for the platforms built for phones - a video framed from somewhere nobody declared gets the landscape default, there being nothing to know it by
+    // Player shape reserved before loading, portrait for phone platforms, landscape for unknown ones
     public function getAspectRatio(): string
     {
         return VideoPlatform::tryFrom($this->mediaType)?->aspectRatio() ?? '16 / 9';
     }
 
-    // The type is derived rather than asked for, so it can never contradict what the media actually carries - a type with nothing to play, an url left behind by a file that replaced it
-    // The site's own file wins over a pasted url: it is the copy that outlives the platform, and a media carrying both has no reason to send its visitor away
+    // Type is derived so it cannot contradict the content, the site's own file winning over a pasted url
     private function refreshMediaType(): self
     {
         if (null !== $this->videoFilename) {
@@ -572,7 +566,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return self::HIGHRES_WIDTH;
     }
 
-    // Asked for by whoever is putting a file on the media, and never remembered afterwards: a file already stored carries the signature it was given, and a replacement is an upload of its own, answering the question again
+    // Asked when a file is put on the media and not remembered, a replacement being a new upload
     public function wantsWatermark(): bool
     {
         return $this->watermark;
@@ -598,10 +592,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return $this;
     }
 
-    // The stored file is named after the slug the media is reached by, so the file on disk and the page pointing at it read the same - UiMediaNamer appends its own "-{uniqid}.{ext}", which is what keeps two same-titled medias apart and busts the cache when a file is replaced
-    // Reads what is already in memory and nothing else: Vich's prePersist listener runs before the auto-increment id is assigned, hence a slug posed by whoever created the media (see GalleryMediaSlugger) rather than anything derived from the row
-    // Renaming a media afterwards does not rename its file: the slug carried here is the one it had when the file was uploaded, and moving three files (medium, thumbnail, high resolution) would cost the old urls their place in an image index for a signal the alt text already carries
-    // Only ever asked for a file being uploaded: an imported media keeps the name it was exported under instead, so the same gallery answers at the same urls on every site it is synced to (see GalleryImportProvider)
+    // File named after the slug known at upload, without using the id (unassigned at prePersist); renames keep files and imports keep exported names
     public function getVichMediaPath(): string
     {
         $categorySlug = $this->getCategory()?->getSlug() ?? 'uncategorized';
@@ -643,7 +634,7 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return $this;
     }
 
-    // Not derived like the thumbnail and highres ones: those keep the stored file's extension, which UiMediaNamer forces to webp, where the original carries the upload's own (see VichImageResizeListener::keepOriginal)
+    // Not derived like thumbnail and highres, as the original keeps the upload's extension rather than the forced webp
     private function deriveFilename(string $suffix): ?string
     {
         if (null === $this->filename) {
@@ -653,14 +644,14 @@ class GalleryMedia implements TrashableInterface, VichMultiSizeImageInterface, V
         return preg_replace('/(\.[^.\/]+)$/', $suffix . '$1', $this->filename);
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only GalleryTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a language's texts over the row's for this render only; called by GalleryTranslator on the front, forms keep reading the row
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see GalleryTranslator)
+    // The row's own text whatever the rendered language, offered as translation source and telling an untouched field from a written one
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

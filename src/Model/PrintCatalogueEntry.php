@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Model;
 
 use c975L\GalleryBundle\Entity\GalleryPrintFormat;
 
-// One line of a lab's catalogue as the bundle ships it, carrying what the lab decides (the size it prints, the reference it prints it under) and nothing a shop decides, so what the importer writes from it is a row an admin still has to price and publish - the paper's description being a translation id of the gallery domain resolved in the site's locale (see PrintCatalogueImporter), or a plain sentence, which the translator hands back untouched
+// A shipped lab catalogue line with size, reference and paper description, price and publication left to the admin
 readonly class PrintCatalogueEntry
 {
     public function __construct(

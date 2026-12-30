@@ -159,7 +159,7 @@ class GalleryExportProviderTest extends TestCase
         rmdir($projectDir);
     }
 
-    // An archive kept aside before a permanent deletion comes back exactly as it left: the category and each of its medias travel with their trash flag, rather than being republished on the site the import runs on
+    // An archive kept before deletion restores category and medias with their trash flags
     public function testSerializeCarriesTheTrashFlagOfTheCategoryAndOfItsMedias(): void
     {
         $projectDir = sys_get_temp_dir() . '/gallery_export_provider_test_' . bin2hex(random_bytes(4));

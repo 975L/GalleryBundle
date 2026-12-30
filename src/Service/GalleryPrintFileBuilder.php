@@ -21,15 +21,7 @@ use Imagine\Image\Point;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Filesystem\Filesystem;
 
-/**
- * Builds the file a lab actually prints.
- *
- * Never the derivative a browser is served. That one is 2048 pixels wide - seventeen centimetres at 300 dpi - and it
- * carries a signature laid out for a screen: enlarged to a sheet of paper it would come out as a blurred stamp. The
- * print is composed from the untouched original instead, and the signature is laid on it again at that size.
- *
- * Written to disk rather than streamed because a lab fetches it by url, on its own schedule and sometimes twice.
- */
+// Builds the lab print from the untouched original with the signature laid at print size, written to disk for later fetches
 class GalleryPrintFileBuilder
 {
     // Share of the print's width the signature is laid at, matching what UiBundle stamps derivatives with - a signature is recognisable by its proportion to the image, not by a number of pixels
@@ -51,12 +43,7 @@ class GalleryPrintFileBuilder
     ) {
     }
 
-    /**
-     * Composes the print of one copy and returns where it was written, or null when the original it needs is gone.
-     *
-     * Idempotent: a file already built for that copy is handed back as it is. A lab asking twice - and they do, a
-     * retried order being an ordinary event - must be given the same pixels, not a second composition of them.
-     */
+    // Composes one copy's print, or null if the original is gone, returning an existing file as is so retries get same pixels
     public function build(GalleryPrintCopy $copy): ?string
     {
         $media = $copy->getMedia();
@@ -102,7 +89,7 @@ class GalleryPrintFileBuilder
         return $path;
     }
 
-    // Where a copy's print sits, keyed on the copy and not on the photograph: two sizes of the same photograph are two different files, and a numbered copy is not the same print as its neighbour. Its certificate joins the number, which two databases sharing the folder may both have given out
+    // Path keyed on the copy, not the photo, plus the certificate, since two databases sharing the folder may reuse numbers
     public function getPath(GalleryPrintCopy $copy): ?string
     {
         $id = $copy->getId();

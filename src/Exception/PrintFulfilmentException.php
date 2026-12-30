@@ -10,7 +10,7 @@
 
 namespace c975L\GalleryBundle\Exception;
 
-// The lab refused an order or could not be reached. Never fatal to the customer, who has paid and whose order stands: what it interrupts is the sending, which the back-office then shows as pending for a human to retry or to pass by hand
+// Lab refusal or unreachable never fails the paid customer: the order shows pending for a human to retry or send by hand
 class PrintFulfilmentException extends \RuntimeException
 {
 }

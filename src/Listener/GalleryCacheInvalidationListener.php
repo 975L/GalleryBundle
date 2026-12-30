@@ -22,16 +22,14 @@ use Doctrine\ORM\Event\PostUpdateEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Drops the cached renders of this bundle's blocks whenever what they show changes - a gallery renamed or set aside, a photograph added, hidden or moved, and the settings those blocks are drawn from
-// Always once the flush is over, never during it: the tag goes out after the commit, so a rollback never leaves the cache emptied for a change that was undone
+// Drops cached block renders when shown content changes, always after the flush so a rollback never empties the cache for nothing
 #[AsDoctrineListener(event: Events::postPersist)]
 #[AsDoctrineListener(event: Events::postUpdate)]
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postFlush)]
 class GalleryCacheInvalidationListener
 {
-    // The entries the cached blocks are drawn from. The first four feed the automatic galleries: emptying either pair closes the gallery it belongs to (see GalleryLatestProvider and GalleryPrintableProvider), which adds a gallery to the listing or takes one out of it without a single row of this bundle being touched
-    // The last two are read by the blocks' own markup: the prefix opens every url they print (see GalleryRoutePrefix, which owes them a cache to drop for its "no cache to clear" to hold), and the thumbnail setting picks the class each tile is drawn with (see components/Gallery/Category.html.twig and Media.html.twig)
+    // Settings cached blocks depend on: four open or close automatic galleries, then the route prefix and the thumbnail class setting
     private const array CONFIG_SLUGS = [
         'gallery-latest-days',
         'gallery-latest-max',
@@ -41,7 +39,7 @@ class GalleryCacheInvalidationListener
         'gallery-thumbnail-whole',
     ];
 
-    // Nothing drops the tag before the flush is over: a settings group is saved as a batch of rows and a gallery is emptied one photograph at a time, so dropping it on each would do it once per row, inside the transaction a rollback could still undo
+    // The tag is dropped only after flush, not per row, since settings and galleries are saved in batches that may roll back
     private bool $stale = false;
 
     public function __construct(private readonly GalleryBlockCacheInvalidator $invalidator)

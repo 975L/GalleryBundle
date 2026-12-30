@@ -19,12 +19,7 @@ use c975L\GalleryBundle\Repository\GalleryPrintCopyRepository;
 use c975L\GalleryBundle\Repository\GalleryPrintFormatRepository;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-/**
- * What is on sale, and at which sizes.
- *
- * Always registered, and answering false rather than failing when the shop is off, so a template asks it one question -
- * "is this photograph for sale" - without having to know whether prints are configured at all.
- */
+// What is on sale and at which sizes, always registered and answering false when the shop is off
 class GalleryPrintService
 {
     public function __construct(
@@ -37,7 +32,7 @@ class GalleryPrintService
     ) {
     }
 
-    // The shop's master switch. Deliberately not inferred from the presence of an api key: a key is pasted to test in the lab's sandbox long before anything should be on sale, and inferring would turn developing into publishing
+    // Shop master switch, not inferred from an api key, which is pasted to test the sandbox before anything is on sale
     public function isEnabled(): bool
     {
         return true === $this->configService->get('gallery-print-enabled');
@@ -46,8 +41,7 @@ class GalleryPrintService
     // Whether this photograph can be bought as a print at all - which is a question about the photograph, the shop and the file behind it, and the only one a template has to ask
     public function isPrintable(GalleryMedia $media): bool
     {
-        // The gallery filing it answers as well: a masked gallery is off the site whole, and the basket is reached without ever going through the page that would have said so (see GalleryPrintBasketItemProvider)
-        // The trash too, the media's or its gallery's: a photograph withdrawn, often over its rights, is never printed from a line left in a basket or a forged POST
+        // A hidden or trashed media or gallery is never printed, even from a stale basket line or forged POST
         if (!$this->isEnabled() || !$media->isPrintable() || $media->isHidden() || true === $media->getCategory()?->isHidden() || $media->isDeleted() || true === $media->getCategory()?->isDeleted()) {
             return false;
         }
@@ -59,16 +53,8 @@ class GalleryPrintService
         return [] !== $this->getOffers($media);
     }
 
-    /**
-     * The sizes this photograph is actually offered at: those of the catalogue whose proportions it matches and whose
-     * pixels it has.
-     *
-     * Filtered here rather than cropped later on purpose. Offering every size and cutting the difference means selling
-     * a print of something other than the photograph, and deciding for the photographer where the frame falls - the
-     * catalogue proposes, the file disposes.
-     *
-     * @return list<PrintOffer>
-     */
+    // Sizes matching the photo's proportions and pixels, filtered rather than cropped so nothing different is sold
+    /** @return list<PrintOffer> */
     public function getOffers(GalleryMedia $media): array
     {
         $size = $this->getOriginalSize($media);
@@ -90,16 +76,8 @@ class GalleryPrintService
         return $offers;
     }
 
-    /**
-     * Pixels of the kept original, or null when there is none - which is the ordinary state of a gallery whose medias
-     * were uploaded without asking for originals to be kept.
-     *
-     * Read off the file and not off a column because nothing stores it: the derivatives' sizes are known, the
-     * original's is whatever the camera wrote. Cheap enough to ask on a sale page, getimagesize() reading a header
-     * rather than an image.
-     *
-     * @return array{0: int, 1: int}|null
-     */
+    // Pixels of the kept original or null, read from the file header with getimagesize() as nothing stores them
+    /** @return array{0: int, 1: int}|null */
     public function getOriginalSize(GalleryMedia $media): ?array
     {
         $path = $this->getOriginalPath($media);

@@ -17,7 +17,7 @@ use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\UiBundle\Management\BlockDataExporter;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// Serializes GalleryCategories (with their medias, real files bundled in the archive) into the shape ContentExporter/GalleryImportProvider expect - shared by GalleryCategoryCrudController::exportSelection() (a checked subset) and exportAll() below (every GalleryCategory, for the "export sync all" dashboard shortcut, see ConfigBundle's SyncAllExporter)
+// Serializes categories with medias and files for export, shared by exportSelection() and exportAll()
 class GalleryExportProvider implements ExportProviderInterface
 {
     public function __construct(
@@ -50,7 +50,7 @@ class GalleryExportProvider implements ExportProviderInterface
         return ['items' => $items, 'files' => $files];
     }
 
-    // Builds coverMediaIndex against $exportedMedias (not the raw media collection): a media whose file can't be read is dropped from the export entirely, and the index must point at the array GalleryImportProvider will actually see, not the pre-filter position
+    // coverMediaIndex is built from the exported medias, since unreadable files are dropped and the index must match the import array
     private function exportCategoryData(GalleryCategory $category, array &$files): array
     {
         $coverMedia = $category->getCoverMedia();
@@ -77,7 +77,7 @@ class GalleryExportProvider implements ExportProviderInterface
             'uncategorized' => $category->isUncategorized(),
             // The gallery of the last additions carries its flag too, so a site restoring its content gets it back rather than an empty category nobody remembers what it was for
             'automaticKind' => $category->getAutomaticKind(),
-            // The archive is a faithful copy, here as everywhere else in this bundle: a category exported out of the trash comes back to the trash, not onto the site, and a sync mirrors the source rather than publishing what it had taken down
+            // A faithful copy: a category exported from the trash is imported into the trash, a sync mirroring the source
             'isDeleted' => $category->isDeleted(),
             // Same for a masked gallery, exactly as a media's own flag travels below: a gallery an admin took off the site comes back off it
             'hidden' => $category->isHidden(),
@@ -89,7 +89,7 @@ class GalleryExportProvider implements ExportProviderInterface
         ];
     }
 
-    // Registers the media's physical files for the zip archive (&$files: archive-relative path => disk path), returning the metadata entry with references instead of embedding their bytes - same convention as SiteBundle's PageExportProvider. Returns null (filtered out by the caller) when the stored file can't be read, rather than exporting a broken reference
+    // Registers the media's files for the zip and returns metadata with references; null if the stored file is unreadable
     private function exportMediaData(GalleryMedia $media, array &$files): ?array
     {
         $storedFile = $this->registerFile($media->getFilename(), 'public', $files);
@@ -111,35 +111,31 @@ class GalleryExportProvider implements ExportProviderInterface
             'rightsReserved' => $media->isRightsReserved(),
             // Same as the category's: a media in the trash travels as one, files included, so nothing is lost and nothing is republished behind the admin's back
             'isDeleted' => $media->isDeleted(),
-            // For the same reason, a media kept off the public pages comes back kept off them - and one offered as a print comes back offered
-            // Nothing here about the edition: its size means nothing without the rows that were claimed from it (see GalleryPrintCopy), and an archive restoring the number alone would announce an edition nobody could ever buy from
+            // Hidden and printable states are exported, but not the edition, meaningless without its claimed rows
             'hidden' => $media->isHidden(),
             'printable' => $media->isPrintable(),
-            // Nothing here about the watermark, and nothing to say: it is not stored on the media (see GalleryMedia::wantsWatermark), only answered when a file is. What is archived is the stored file, which already carries the signature in its pixels, and an import that asked for one again would lay a second logo on top of the first
-            // Exported for what reads an archive rather than for what imports one: the type is derived from the url on the way back in (see GalleryImportProvider), never read from here
+            // Watermark is not exported as it is already in the pixels, asking again would stamp it twice; type is exported for readers only
             'mediaType' => $media->getMediaType(),
             'externalUrl' => $media->getExternalUrl(),
             'position' => $media->getPosition(),
-            // The name the file is served under, exported beside its bytes so the import can put it back at the very same url instead of letting Vich name it again - a stored name carries a uniqid, so a synced gallery used to answer at different image urls on every site it was carried to (see GalleryImportProvider::archivedFilename)
+            // Exported file name, so import restores the same url instead of Vich generating a new one with a uniqid
             'filename' => $media->getFilename(),
             // Vich no longer stamping the imported media with a date of its own, this is the only thing left to date it by - and what the sitemap reads (see GallerySitemapProvider)
             'updatedAt' => $media->getUpdatedAt()?->format(\DateTimeInterface::ATOM),
             'file' => $storedFile,
         ] + array_filter([
-            // The thumbnail and the high resolution generated beside the stored file (see UiBundle's VichImageResizeListener::processMultiSizeDerivatives), archived rather than left to be recomputed on the way back in: an import re-uploads the stored file, and a high resolution derived from that one comes back at its width instead of its own - half the definition the lightbox was exported with, and one webp re-encoding more at every round-trip
-            // Recomputing them from the kept original is no answer either, the signature being stored nowhere (see below): it lives in these files' own pixels, and an original is copied aside before it is ever laid
+            // Archives thumbnail and highres rather than recomputing them, which would halve resolution and lose the watermark pixels
             'thumbFile' => $this->registerFile($media->getThumbnailFilename(), 'public', $files),
             'highresFile' => $this->registerFile($media->getHighresFilename(), 'public', $files),
-            // The untouched upload kept under private/, archived beside the stored file rather than in its place: it is what lets a media be re-processed later without a re-upload, and it would be lost on a round-trip otherwise
+            // The private original is archived beside the stored file, so a round-trip does not lose it for later re-processing
             'originalFile' => $this->registerFile($media->getOriginalFilename(), GalleryMedia::ORIGINAL_DIRECTORY, $files),
-            // The site's own copy of the video, archived beside the still it is played under - it is the one file of the set nothing could get back from elsewhere, a media framed from a platform still carrying the url that finds it again
+            // The self-hosted video is archived with its still, being the one file that cannot be recovered elsewhere
             'videoFile' => $videoFile,
             'videoFilename' => null !== $videoFile ? $media->getVideoFilename() : null,
         ]);
     }
 
-    // Registers one physical file for the zip archive and returns the reference the metadata carries - null for a name the media doesn't have, and for a file that has since left the disk, the import reading back the key's presence (see GalleryImportProvider::restoreArchivedFiles) so an archive never points at bytes it doesn't hold
-    // The random prefix keeps the same-named files of two medias apart, an archive laying every file of every category in one flat directory
+    // Registers a file for the zip and returns its archive name, prefixed against homonyms, or null when there is none on disk
     private function registerFile(?string $filename, string $root, array &$files): ?string
     {
         if (null === $filename) {

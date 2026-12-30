@@ -14,18 +14,7 @@ use c975L\GalleryBundle\Model\PrintCopySnapshot;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-/**
- * One print, and for a limited edition one number of it. This is the register: what an edition of thirty means is thirty
- * rows, written when the edition is published and claimed one at a time as they sell.
- *
- * Written up front rather than counted on the way out because two baskets can hold the last copy at once. A counter
- * decremented at checkout has no answer for that; thirty rows and a unique constraint do - claiming is an update that
- * either takes an unclaimed row or takes nothing, and the second customer is told the edition is out before anything is
- * charged.
- *
- * An open edition has rows too, created as they sell and carrying no number - so one table answers "what was printed"
- * for both, and the certificate only has something to say about the numbered ones.
- */
+// Edition register: limited editions have rows written upfront and claimed atomically, so two baskets cannot both get the last copy
 #[ORM\Entity(repositoryClass: \c975L\GalleryBundle\Repository\GalleryPrintCopyRepository::class)]
 #[ORM\Table(name: 'gallery_print_copy')]
 #[ORM\UniqueConstraint(name: 'gallery_print_copy_number', columns: ['media_id', 'number'])]
@@ -36,7 +25,7 @@ class GalleryPrintCopy implements \Stringable
     #[ORM\Column]
     private ?int $id = null;
 
-    // Detached rather than kept when the photograph is deleted for good: the sale is whole on this row already (see PrintCopySnapshot), so an admin emptying a trash never meets a foreign key he can only clear from the base, and the register keeps saying what was sold
+    // Detached rather than kept on permanent photo deletion, the row already holding the whole sale, so trash emptying hits no foreign key
     #[ORM\ManyToOne]
     #[ORM\JoinColumn(nullable: true, onDelete: 'SET NULL')]
     private ?GalleryMedia $media = null;
@@ -49,7 +38,7 @@ class GalleryPrintCopy implements \Stringable
     #[ORM\ManyToOne(inversedBy: 'copies')]
     private ?GalleryPrintOrder $order = null;
 
-    // The format key from the print catalogue, and what it cost, both frozen at the sale: the catalogue is an admin's to reprice, and a certificate issued last year has to keep saying what was actually bought
+    // Format key and price frozen at sale, since the catalogue gets repriced but the certificate must say what was bought
     #[ORM\Column(length: 50, nullable: true)]
     #[Assert\Length(max: 50)]
     private ?string $format = null;
@@ -58,8 +47,7 @@ class GalleryPrintCopy implements \Stringable
     #[Assert\PositiveOrZero]
     private ?int $price = null;
 
-    // What the certificate prints, all five read once at the sale and never looked up again (see PrintCopySnapshot). The paper is signed by hand and posted, so from that day the buyer holds the document - retitling the photograph, renaming the format or renaming the site must not make the site's own copy of it say something else
-    // Each as wide as what it copies, never narrower: these are written by the statement that claims a number, which runs once the customer has already paid, and a value too long for its column would fail there of all places
+    // Certificate data frozen at sale so later renames change nothing; columns as wide as their sources, since they are written after payment
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $formatLabel = null;
@@ -80,7 +68,7 @@ class GalleryPrintCopy implements \Stringable
     #[Assert\Length(max: 255)]
     private ?string $issuer = null;
 
-    // What the certificate's public page resolves on and what its QR code carries. Posed at the sale and not at publication, so the certificate of a copy nobody has bought cannot be reached by guessing a number
+    // Public certificate key and QR content, set at sale so an unsold copy's certificate cannot be reached by guessing
     #[ORM\Column(length: 36, unique: true, nullable: true)]
     #[Assert\Length(max: 36)]
     private ?string $certificate = null;
@@ -88,8 +76,7 @@ class GalleryPrintCopy implements \Stringable
     #[ORM\Column(nullable: true)]
     private ?\DateTimeImmutable $soldAt = null;
 
-    // The title and the rank, which is how a copy is named everywhere it is read - the back-office list, the certificate, the letter that announces it
-    // The frozen title once the copy is sold, the live one while the row is still waiting for a buyer and has nothing frozen yet
+    // Title and rank naming the copy, the frozen title once sold and the live one while still unsold
     public function __toString(): string
     {
         $title = $this->workTitle ?? $this->media?->getTitle() ?? '';

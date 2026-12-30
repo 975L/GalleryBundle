@@ -1,14 +1,10 @@
-/* This site's GalleryBundle tokens: every line ships commented out at its default, so what stays active is what the design decides */
-/* Format in c975l/site-bundle's readme ("Themes"), defaults in this bundle's sass/_variables.scss */
-/* One file per bundle - this one is the photo gallery; the shapes it shares with every screen are UiBundle's, in themes/ui.css */
-/* The gallery's colors are admin-editable in the "theme" config group, which is what the "--c975l-color-gallery-*" they read holds; uncommenting one here takes it back from the back-office, this file loading last */
-/* The ground the pages are laid on has no token here: the "gallery-style" config (light, dark) retunes UiBundle's own --background/--text/--primary for the gallery's pages, so a whole page follows. Retune those in themes/ui.css to move the site along with it, or leave the style to do it for the gallery alone */
+/* This site's GalleryBundle tokens, shipped commented out at defaults and loaded last, over the back-office colors; shared tokens live in themes/ui.css, page ground in "gallery-style" */
 :root {
     /* Square side of a thumbnail, in the category grid as in the media grid */
     /* --gallery-thumb-size: 150px; */
     /* --gallery-grid-gap: 1em; */
 
-    /* The row the automatic galleries ("Derniers ajouts", "Tirages d'art") are shown in, above the rest and parted from it by a rule - larger tiles, the index's own entrance. Set the size to var(--gallery-thumb-size) to have them shown like the others */
+    /* Automatic galleries row above the rest with larger tiles; set it to var(--gallery-thumb-size) to match */
     /* --gallery-featured-thumb-size: 220px; */
     /* --gallery-featured-gap: 2.5rem; */
     /* --gallery-featured-rule-height: 1px; */
@@ -26,16 +22,16 @@
     /* Measure of the media page - the stored (medium) file, the only one a page ever shows */
     /* --gallery-media-max-width: 800px; */
 
-    /* The lightbox the high resolution opens in, over the page - a bare <dialog>, so what is set here is its measure and the darkness of the page behind it. The mount around the image is not here, being the passe-partout below, the same one the page's own media is framed with */
+    /* Lightbox as a bare <dialog>, only its size and backdrop set here, the frame being the shared passe-partout */
     /* --gallery-lightbox-max-width: 95vw; */
     /* --gallery-lightbox-max-height: 95vh; */
     /* --gallery-lightbox-backdrop: var(--c975l-color-gallery-backdrop, rgba(0, 0, 0, 0.9)); */
 
-    /* The passe-partout framing a displayed media, a print's own mount - on the page and in the lightbox alike. Its width is what the "gallery-frame" config picks (none, thin, wide), and its color the page's ink rather than its paper: white on a dark gallery and black on a light one, a mount the color of its ground being a mount nobody sees */
+    /* Passe-partout of displayed media and lightbox, width from "gallery-frame", color in page ink to stay visible */
     /* --gallery-media-frame-width: 10px; */
     /* --gallery-media-frame-color: var(--c975l-color-gallery-frame, var(--text)); */
 
-    /* The overlay arrows, sitting on the media itself rather than under it - shaped as buttons, so they stay findable on a media of any tone. Set the background and the shadow to none for bare glyphs overlaying the media instead */
+    /* Overlay arrows as buttons on the media; set background and shadow to none for bare glyphs */
     /* --gallery-nav-size: 3rem; */
     /* --gallery-nav-offset: 10px; */
     /* --gallery-nav-radius: 5px; */
@@ -50,7 +46,7 @@
     /* --gallery-breadcrumb-font-size: 1.1rem; */
     /* --gallery-breadcrumb-color: var(--c975l-color-gallery-breadcrumb, color-mix(in srgb, var(--text) 60%, var(--background))); */
 
-    /* The lead-in a category opens with, above its grid - centered like the breadcrumb above it and the grid below, measured so it stays readable, and toward the background: it introduces the gallery, the h1 is what carries the emphasis. Set the alignment to "left" for a site whose categories are described in several paragraphs, where centered running text stops reading well */
+    /* Category lead-in centred and narrow; set alignment to left for multi-paragraph descriptions */
     /* --gallery-category-description-max-width: 62ch; */
     /* --gallery-category-description-margin: 0 auto 2rem; */
     /* --gallery-category-description-font-size: 1.05rem; */
@@ -116,6 +112,6 @@
     /* How tall a portrait player is allowed to get, written as the width producing that height (9/16 of it) - an aspect-ratio box only takes a width, fixing its height too drops the ratio */
     /* --gallery-video-portrait-max-width: calc(70vh * 9 / 16); */
 
-    /* The same for a video file of the site's own, written as the height it really is - a <video> keeps its own ratio once one side is capped, which is also the only way to cap a shape nothing knows in advance */
+    /* Own video cap written as a height, a <video> keeping its ratio once one side is capped */
     /* --gallery-video-self-hosted-max-height: 70vh; */
 }

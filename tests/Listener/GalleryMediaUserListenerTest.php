@@ -22,7 +22,7 @@ use Doctrine\Persistence\ObjectManager;
 use PHPUnit\Framework\TestCase;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The listener assigns whatever implements c975L\ConfigBundle\Contract\UserInterface, not the application's App\Entity\User directly, so a plain stub of that interface covers the "somebody is logged in" branches without the app being there
+// The listener assigns any c975L UserInterface, so a stub of it covers logged-in branches without the app
 class GalleryMediaUserListenerTest extends TestCase
 {
     private function createPersistArgs(object $entity): PrePersistEventArgs
@@ -112,7 +112,7 @@ class GalleryMediaUserListenerTest extends TestCase
         $this->assertSame($user, $media->getUser());
     }
 
-    // Somebody logged in on an update: the media's user is overwritten (the listener tracks the last editor, not the uploader) and the changeset is recomputed so Doctrine actually includes "user" in the SQL UPDATE, even when it's the only field that changed
+    // On update the user is set to the last editor and the changeset recomputed so "user" is saved
     public function testPreUpdateAssignsTheLoggedInUserAndRecomputesTheChangeSet(): void
     {
         $newUser = $this->createStub(UserInterface::class);

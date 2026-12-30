@@ -21,9 +21,7 @@ use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\HttpFoundation\File\File;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Moves a media from one gallery to another, everything it carries following it: its files into the directory the arrival gallery is stored under, its page's old url into a redirect, and the ranks of the two galleries closing behind it and opening in front of it
-// The single place both ways of moving a media go through - the selection of the category screen (see GalleryCategoryCrudController::moveMedias) and the category field of the media's own edit form (see GalleryMediaCrudController::updateEntity), which used to leave the files behind in the gallery the media had left
-// The files are only touched once the flush has gone through, this being a postFlush listener of its own for exactly that: same deferral as GalleryMediaDerivativeCleanupListener's, a flush that fails leaving every file where the rows still point at it
+// Moves a media to another gallery with its files, a redirect and the ranks of both; the files move after the flush, so a failure moves nothing
 #[AsDoctrineListener(event: Events::postFlush)]
 class GalleryMediaMover
 {
@@ -42,10 +40,8 @@ class GalleryMediaMover
     ) {
     }
 
+    // Moves a selection to another gallery, skipping duplicates and members, renumbering titles only if a root is given
     /**
-     * Moves a whole selection into another gallery - a media already there is simply skipped, as is one the selection holds twice.
-     * The title root is optional: left empty the medias keep the titles they had, filled they are renumbered from where the arrival gallery leaves off, exactly as a batch upload numbers its own (see GalleryMediaFactory::title).
-     *
      * @param iterable<GalleryMedia> $medias
      *
      * @return int how many actually moved, which is what the flash counts
@@ -54,7 +50,7 @@ class GalleryMediaMover
     {
         $titleRoot = trim((string) $titleRoot);
 
-        // Taken in the order the grid shows them rather than the order the collection loads in, that relation carrying no OrderBy of its own: the ranks below, and the numbered titles above all, must follow what the admin arranged and is looking at (see GalleryCategoryCrudController::saveMediasLayout)
+        // Processed in grid order, the relation having no OrderBy, so ranks and numbered titles follow what the admin sees
         $medias = \is_array($medias) ? array_values($medias) : iterator_to_array($medias, false);
         usort($medias, static fn (GalleryMedia $first, GalleryMedia $second): int => $first->getPosition() <=> $second->getPosition());
 
@@ -71,8 +67,7 @@ class GalleryMediaMover
             $slug = $media->getSlug();
             $this->releaseCover($media, $source);
 
-            // Added to the arrival gallery before the slug is asked for: a slug is only unique within its category, and the slugger reads the collection the media now belongs to (see GalleryMediaSlugger::takenSlugs)
-            // The gallery it leaves goes on holding it in its own collection, deliberately: that relation is declared orphanRemoval, so taking the media out of it would have the flush delete the very row being moved
+            // Added to the target before slugging; not removed from the source collection, as orphanRemoval would delete the moved row
             $target->addMedia($media);
 
             // The slug it had is honoured when the arrival gallery leaves it free, and suffixed when it does not - same answer an import gets for a name it carries
@@ -100,8 +95,7 @@ class GalleryMediaMover
         return $moved;
     }
 
-    // A media its own edit form has already moved, the category field being what changed it: the slug and the redirect are settled there (see GalleryMediaCrudController::updateEntity), so only the files, the cover and the two galleries' ranks are left to follow
-    // The rank is left alone when the admin typed one on that very form: they arranged the media themselves, and appending it would silently undo what they asked for
+    // After a form move, only files, cover and ranks remain, a rank typed by the admin being kept
     public function follow(GalleryMedia $media, ?GalleryCategory $source, bool $keepPosition = false): void
     {
         $target = $media->getCategory();
@@ -135,7 +129,7 @@ class GalleryMediaMover
     {
         $moved = $this->mediaUrl($media->getCategory()?->getSlug(), $media->getSlug());
 
-        // A media arriving under a url an earlier permanent deletion left answering 410 would be shadowed by it, ConfigBundle's RedirectSubscriber running before the router (see GalleryCategoryCrudController::restoreMedias, which frees it the same way)
+        // Frees a url left answering 410 by an earlier deletion, else it would shadow the arriving media
         $this->urlRedirector->release($entityManager, $moved);
 
         // A media stored before slugs existed has no old url to preserve - it simply starts being reachable under its new one
@@ -152,8 +146,7 @@ class GalleryMediaMover
         return $this->urlGenerator->generate('gallery_media', ['category' => $category, 'slug' => $slug]);
     }
 
-    // The gap a moved media leaves is closed behind it, the ranks of the gallery it left being renumbered from zero in the order they were in - "moved out" is permanent, where a media put in the trash still holds the rank it had so it can come back to it (see GalleryCategoryCrudController::restoreMedias)
-    // Read off what the gallery still holds rather than off its collection alone, which goes on carrying what has just left it for the orphanRemoval reason stated in move()
+    // Renumbers the source gallery from zero after a move, unlike trashed medias which keep their rank to return to
     private function renumber(GalleryCategory $source): void
     {
         $medias = array_filter(
@@ -169,13 +162,12 @@ class GalleryMediaMover
         }
     }
 
-    // The four files of a media (stored, thumbnail, high resolution, kept original) and the video it may carry, all of them following it into the gallery it now belongs to
-    // Only the directory above them moves: the name itself carries the slug the media had at upload and never changes, which is the decision a rename already stands on (see GalleryMedia::getVichMediaPath)
+    // The media's files all follow it into its new gallery, only their directory changing as a name keeps its upload slug
     private function queueFiles(GalleryMedia $media, GalleryCategory $target): void
     {
         $directory = GalleryMedia::MEDIA_DIRECTORY . '/' . $target->getSlug();
 
-        // A file replaced in the very save that moves the media is left to Vich, which stores it under the gallery the media now belongs to and has the whole old set removed behind it (see GalleryMediaDerivativeCleanupListener) - moving what is about to be deleted would have the two race each other for the same names
+        // A file replaced in the same save is left to Vich, or moving the old set would race with its removal
         if (!$media->getFile() instanceof File) {
             // Both are read off the stored file's own name (see GalleryMedia::getThumbnailFilename), so they are queued before it changes under them
             foreach ([$media->getThumbnailFilename(), $media->getHighresFilename()] as $filename) {
@@ -194,8 +186,7 @@ class GalleryMediaMover
         }
     }
 
-    // Where a file lands once its media has changed gallery, null for a media carrying none - the move is queued and the new name handed back for the row
-    // Only a name under this bundle's own directory is moved at all, like an import, which only honours medias/gallery/ itself (see GalleryImportProvider::archivedFilename): anything else was written by something that is not this bundle, and is left exactly where it is. That directory may sit some folders further down than "medias/", where a namer decorating the site's put it - a sandbox keeping each visitor's files apart: those folders are kept, only the gallery below them changes, and a segment starting with a dot ("..") is never one of them
+    // Queues a file's move and returns its new name, null without one; names outside medias/gallery/ are left alone, a sandbox's parent folders kept
     private function queue(?string $filename, string $root, string $directory): ?string
     {
         $bundleDirectory = substr(GalleryMedia::MEDIA_DIRECTORY, \strlen(self::MEDIAS_ROOT));
@@ -212,7 +203,7 @@ class GalleryMediaMover
         return $moved;
     }
 
-    // Once the rows have actually been written, never before - a rename that fails afterwards leaves a file the health check reports (see GalleryFilesHealthCheckProvider), where a rename made before a failed flush would leave one nothing points at at all
+    // Files are renamed only after the rows are written, since a rename before a failed flush would orphan files
     public function postFlush(PostFlushEventArgs $args): void
     {
         if ([] === $this->pendingRenames) {
@@ -228,7 +219,7 @@ class GalleryMediaMover
             }
         }
 
-        // A gallery emptied of its last media leaves its directory behind on both sides, empty and named after a slug no file hangs under any more - removed only once actually empty, exactly as GalleryMediaDerivativeCleanupListener does it
+        // Removes the directories of a gallery left without medias, only once empty
         foreach ($this->emptyDirectories() as $directory) {
             $filesystem->remove($directory);
         }

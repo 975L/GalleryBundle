@@ -1,5 +1,13 @@
 # ChangeLog
 
+## v1.33.17
+
+License headers and shorter comments
+
+- License header on every source file (30/12/2026)
+- Comments: shortened, one line each, in English (30/12/2026)
+- Tests: repository fixtures moved to their own files (30/12/2026)
+
 ## v1.33.16
 
 CI no longer failing on an outage of Codacy

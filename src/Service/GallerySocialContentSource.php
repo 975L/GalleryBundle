@@ -22,7 +22,7 @@ use c975L\UiBundle\Model\SocialContent;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// Hands SocialBundle's publication the gallery's photographs, one at a time - drawn at random, or oldest first, as "gallery-social-order" says, from the galleries a series picked if any, a video going out by its still - a site without SocialBundle simply never asks. What went out where is SocialBundle's to record, so nothing here nor on GalleryMedia keeps track of it
+// Hands SocialBundle gallery photos one at a time, random or oldest first per "gallery-social-order", SocialBundle tracking posts
 class GallerySocialContentSource implements BrowsableSocialContentSourceInterface, ScopedSocialContentSourceInterface
 {
     // What SocialBundle files a media's posts under, photograph or video

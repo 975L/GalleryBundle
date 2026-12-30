@@ -12,8 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/gallery-upload-limits.js weighed against selections a browser really made
-// This is the one check that has no server-side counterpart to fall back on: past max_file_uploads php drops the extra files in silence and the screen reports a success over part of the batch, and past post_max_size the request arrives empty. By the time php has truncated, what was sent is gone - so either this works before the upload starts, or nothing does. And a selection is a FileList, which nothing but a browser can hand a script
+// Tests gallery-upload-limits.js on real browser selections, since php truncates silently past its limits and nothing can recover afterwards
 #[Group('browser')]
 class GalleryUploadLimitsBehaviourTest extends JsCase
 {

@@ -14,13 +14,7 @@ use c975L\GalleryBundle\Entity\GalleryPrintCopy;
 use Symfony\Component\HttpFoundation\UriSigner;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-/**
- * The url a lab fetches a print from.
- *
- * Signed and expiring rather than secret. A lab pulls the file from its own servers, so it has to be a plain public url
- * - what keeps the untouched original from being downloadable by anyone is that the link only works for a few days and
- * only with the signature this site put on it.
- */
+// Signed, expiring public url for the lab, so the original is not downloadable by anyone else
 class GalleryPrintFileUrlGenerator
 {
     // Long enough for a lab that queues an order over a weekend and retries it on Monday, short enough that a link found in an old log is worthless

@@ -17,8 +17,7 @@ use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Repository\GalleryMediaRepository;
 use Symfony\Contracts\Service\ResetInterface;
 
-// What the automatic gallery of the last additions holds - the medias of the last days that carry an addition, whatever category they landed in (see GalleryMediaRepository::findLatest)
-// Everything a category needs around that list is GalleryAutomaticProvider's, this one answering what it gathers and nothing else
+// Latest additions gallery: medias of the last days with additions from any category, plumbing left to GalleryAutomaticProvider
 class GalleryLatestProvider implements AutomaticGalleryInterface, ResetInterface
 {
     /** @var ?list<GalleryMedia> */
@@ -35,13 +34,13 @@ class GalleryLatestProvider implements AutomaticGalleryInterface, ResetInterface
         return GalleryCategory::AUTOMATIC_LATEST;
     }
 
-    // Always, as soon as the two entries it is drawn from hold a value - a gallery of the last additions is what any gallery has, where the one of the prints only makes sense on a site that sells them. Emptying either entry closes it, rather than quietly drawing it over one day or one media
+    // Available as long as its two settings have values, any gallery having latest additions unlike prints
     public function isAvailable(): bool
     {
         return $this->getDays() > 0 && $this->getMax() > 0;
     }
 
-    // How many days back the gallery reaches, and how many medias it stops at - each straight from its own entry, which ships with its value: nothing is defaulted here, an entry left empty or set below one closing the gallery through isAvailable()
+    // Days back and maximum count from their settings, nothing defaulted, an empty or below-one entry closing the gallery
     public function getDays(): int
     {
         return max(0, (int) $this->configService->get('gallery-latest-days'));
@@ -59,7 +58,7 @@ class GalleryLatestProvider implements AutomaticGalleryInterface, ResetInterface
         return $this->medias ??= $this->galleryMediaRepository->findLatest($this->getDays(), $this->getMax());
     }
 
-    // The same list cut into the days its medias were added on, for the back-office screen alone: what an admin credits or downloads in one go is an upload session, and a heading per day is what tells one from the next
+    // The same list grouped by day of addition for the back office, one heading per upload session
     /** @return list<array{day: \DateTimeImmutable, medias: list<GalleryMedia>}> */
     public function getMediasByDay(): array
     {

@@ -18,13 +18,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\HttpClient\Exception\ExceptionInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-/**
- * Prodigi, printing giclée in the EU and shipping white-label.
- *
- * Everything about this lab lives here and nowhere else: the shape of its payloads, the names of its stages, the header
- * it authenticates on. What the bundle hands over is an order already priced and already numbered, and what it gets
- * back is a reference and a state - a different lab means a different class, not a different checkout.
- */
+// Prodigi (EU giclée, white-label) driver, holding all lab-specific payloads, stages and auth; another lab means another class
 class ProdigiFulfilment implements PrintFulfilmentInterface
 {
     // How the lab's own stages map onto the states an order goes through here. Anything it reports that is not in this list leaves the order where it was rather than moving it somewhere invented
@@ -108,7 +102,7 @@ class ProdigiFulfilment implements PrintFulfilmentInterface
         return $reference;
     }
 
-    // The same on every sending of an order, so the lab answers a second one with the order it already holds rather than printing it twice. The lab keeps its keys for good and per account: the callback url tells two sites on one account apart, the date a database restarted from an id already used
+    // Same idempotency key on every resend so the lab never prints twice; callback url and date keep sites and reset databases apart
     private function idempotencyKey(GalleryPrintOrder $order, string $callbackUrl): string
     {
         return substr(hash('sha256', sprintf('%s|%d|%d', $callbackUrl, (int) $order->getId(), (int) $order->getCreatedAt()?->getTimestamp())), 0, 32);

@@ -17,8 +17,7 @@ use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\GalleryBundle\Repository\GalleryMediaRepository;
 use Symfony\Contracts\Service\ResetInterface;
 
-// The one place the automatic galleries are handled, for the front-office viewer, the blocks and the back-office screen alike: a category flagged with a kind holds no media of its own, so everything showing it has to be handed its list
-// The kinds themselves know nothing of any of this - each answers what it gathers (see AutomaticGalleryInterface), and the plumbing around it is written once here rather than once per kind
+// Single place handling automatic galleries, which hold no medias and must be handed their list for viewer, blocks and back-office
 class GalleryAutomaticProvider implements ResetInterface
 {
     /** @var array<string, AutomaticGalleryInterface> */
@@ -35,8 +34,7 @@ class GalleryAutomaticProvider implements ResetInterface
         }
     }
 
-    // The medias a category shows - its own when it is an ordinary gallery, the list of its kind when it is automatic
-    // Asked by every screen rendering a gallery, so none of them has to know which of the two it holds
+    // A category's shown medias, its own or its automatic kind's list, so screens need not know which
     /** @return list<GalleryMedia> */
     public function getMedias(GalleryCategory $category): array
     {
@@ -45,8 +43,7 @@ class GalleryAutomaticProvider implements ResetInterface
         return $gallery?->getMedias() ?? $this->galleryMediaRepository->findVisibleByCategory($category);
     }
 
-    // The neighbours of a media within the automatic gallery it is being browsed from, null when the media is not among them - which is what sends the page back to its own category's navigation (see GalleryController::media)
-    // Circular like the category's own (see GalleryMediaRepository::findPreviousAndNext), and falling back to the media itself when the list holds it alone
+    // Circular neighbours within an automatic gallery, itself when alone, null if not in it so the page uses its category
     /** @return ?array{previous: GalleryMedia, next: GalleryMedia} */
     public function findPreviousAndNext(GalleryMedia $media, GalleryCategory $category): ?array
     {
@@ -65,9 +62,7 @@ class GalleryAutomaticProvider implements ResetInterface
         ];
     }
 
-    // The automatic gallery of one kind, written the first time it is asked for and read back every time after - nobody creates it, it is a gallery the bundle owns rather than an option carried by one of the site's (see GalleryCategoryRepository::findOrCreateAutomatic)
-    // Null when the site does not want that gallery: a kind whose feature is turned off leaves no row behind, so a site never grows a gallery it did not ask for
-    // Returned even when it sits in the trash, which is where an admin puts it to be rid of it: the callers below leave a trashed one out of what they show, exactly as they leave out any other trashed gallery
+    // Automatic gallery of a kind, created on first request, null if the feature is off, returned even when trashed for callers to filter
     public function ensureCategory(string $kind): ?GalleryCategory
     {
         $gallery = $this->galleries[$kind] ?? null;
@@ -77,7 +72,7 @@ class GalleryAutomaticProvider implements ResetInterface
             : null;
     }
 
-    // The automatic gallery a url names, created on the way as the index does: its link can be opened before the index ever was, and a demo's throwaway copy forgets what the index created. Only the slug a kind is created under gets that far, any other url answering 404 without writing or reading anything more, and a row since renamed no longer answers to it
+    // Automatic gallery named by a url, created on the way since it may be opened before the index; other slugs 404 without writing
     public function findAutomaticBySlug(string $slug): ?GalleryCategory
     {
         foreach (array_keys($this->galleries) as $kind) {
@@ -99,8 +94,7 @@ class GalleryAutomaticProvider implements ResetInterface
         }
     }
 
-    // The listed galleries, the automatic ones among them and each holding the medias it shows - what every screen listing categories hands its own list to (the public index, the categories block, the back-office listing)
-    // A row is only ever looked for when the list doesn't already carry it, which is the very first render and no other: it is a normal category from then on, read and ordered with the rest
+    // Listed galleries with automatic ones and their medias, creating missing rows only on the first render
     /** @param list<GalleryCategory> $categories @return list<GalleryCategory> */
     public function prepare(array $categories): array
     {
@@ -114,7 +108,7 @@ class GalleryAutomaticProvider implements ResetInterface
             if (null === $category) {
                 $category = $this->ensureCategory($kind);
 
-                // A trashed one is left where the admin put it, and so is the list: findAllOrdered() drops the trash, and adding it back here would put on the site the one gallery someone took off it - and a masked one is dropped for exactly the same reason (see GalleryCategory::$hidden)
+                // Trashed or hidden automatic galleries are not added back to the list, or the site would show what was taken off
                 if (null === $category || $category->isDeleted() || $category->isHidden()) {
                     continue;
                 }
@@ -129,19 +123,17 @@ class GalleryAutomaticProvider implements ResetInterface
             $category->setAutomaticMedias($gallery->getMedias());
         }
 
-        // Read back rather than sorted here, on the one render that writes a gallery: the list is ordered alphabetically by the database, whose collation is what every later render is ordered by - a comparator written in PHP would order accented titles its own way, and this very list differently from the next
-        // The rows were flushed on creation (see GalleryCategoryRepository::findOrCreateAutomatic), and the entities come back as the very same objects, the lists just handed to them included
+        // Read back after creating a gallery so ordering follows the database collation, same as later renders, not a PHP comparator
         if ($added) {
             $this->galleryCategoryRepository->reset();
             $categories = $this->galleryCategoryRepository->findAllOrdered();
         }
 
-        // Last of all, the read-back included: the row of an automatic gallery outlives the feature that wrote it, and a site that empties "gallery-latest-days" would otherwise keep for ever a tile holding nothing
+        // Checked last: an automatic gallery row outlives its feature, and an emptied "gallery-latest-days" would keep an empty tile
         return array_values(array_filter($categories, $this->isStillOffered(...)));
     }
 
-    // Whether the site still offers a category: an ordinary gallery always does, an automatic one only for as long as its kind answers yes
-    // A kind no provider is installed for is left alone rather than dropped, being the ordinary gallery it became the day its bundle went (see gallery())
+    // Whether the site still offers a category; an automatic one only while its kind says yes, an uninstalled kind being kept as ordinary
     private function isStillOffered(GalleryCategory $category): bool
     {
         $kind = $category->getAutomaticKind();
@@ -149,7 +141,7 @@ class GalleryAutomaticProvider implements ResetInterface
         return null === $kind || !isset($this->galleries[$kind]) || $this->galleries[$kind]->isAvailable();
     }
 
-    // Hands the automatic categories the lists they show, the others being left alone - for the callers holding entities they did not read themselves (the back-office listing, whose rows EasyAdmin paginates)
+    // Hands automatic categories their lists, for callers with entities they did not read, such as the paginated back-office listing
     /** @param iterable<GalleryCategory> $categories */
     public function hydrate(iterable $categories): void
     {
@@ -166,7 +158,7 @@ class GalleryAutomaticProvider implements ResetInterface
         $this->handCoverCandidates($listed);
     }
 
-    // The gallery answering for a category's kind, null for an ordinary one and for a kind no provider is installed for - a category flagged by a bundle since removed is then rendered as the ordinary gallery it has become, rather than fataling on a public page
+    // Provider of the category's kind, null for ordinary or uninstalled kinds, so removed bundles do not fatal public pages
     private function gallery(GalleryCategory $category): ?AutomaticGalleryInterface
     {
         $kind = $category->getAutomaticKind();
@@ -174,8 +166,7 @@ class GalleryAutomaticProvider implements ResetInterface
         return null === $kind ? null : ($this->galleries[$kind] ?? null);
     }
 
-    // Hands the ordinary categories of a listing or a page their visible count and a media drawn at random, counted by the database in two queries for all of them: neither the index, the blocks, the back-office listing nor a gallery's page ever loads a whole lazy relation
-    // Done here rather than in the repository, which the sitemap and the menu link picker also read: neither of them draws a tile
+    // Visible counts and random media for listed categories in two queries, not in the repository the sitemap and menu picker also use
     /** @param list<GalleryCategory> $categories */
     private function handCoverCandidates(array $categories): void
     {

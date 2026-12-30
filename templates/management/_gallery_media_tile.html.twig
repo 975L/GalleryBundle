@@ -1,8 +1,8 @@
-{# One tile of the medias grid, included by gallery_category_edit.html.twig and by gallery_media_index.html.twig so a thumbnail says the same thing on both screens, rendered without the ambient context, everything it reads being passed in: "sortable" turns the drag handle and the cover radio on, a trashed media being neither arranged nor made a cover, where "selectable" turns the selection box on, posting into the toolbar's form a category's edit screen carries and the contact sheet has not, defaulted to true so a site having copied the category screen does not lose its boxes to a key it never heard of #}
+{# Shared media grid tile, context passed in: "sortable", "selectable" default true so copied screens keep checkboxes #}
 <div class="text-center{{ sortable ? ' ui-sort-grabbable' : '' }}"
     data-media-id="{{ media.id }}"
     {% if sortable %}data-gallery-media-sort-target="item"{% endif %}>
-    {# The grab point a finger gets, the whole tile being reserved to the mouse (see gallery-media-sort.js). Inline svg rather than an icon class: it is the move icon UiBundle draws on a block's own handle, and this bundle knows nothing of the icon set the dashboard ships #}
+    {# Inline move icon as the touch grab point, the tile being mouse only, using no dashboard icon set #}
     {% if sortable %}
         <div class="d-flex align-items-center justify-content-center p-1 border rounded ui-sort-grabbable"
             role="button"
@@ -20,7 +20,7 @@
     {# draggable="false" on the link and its image, which the browser would otherwise drag as a url of their own, its native drag fighting the pointer gesture above #}
     <a href="{{ edit_url|default('') }}" class="management-media-grid__item" draggable="false">
         {% if media.thumbnailFilename %}
-            {# The "--cover" modifier of UiBundle's shared .management-media-grid__thumb, whose base rule stays "contain" for its own generic media_index.html.twig where arbitrary-aspect originals must not be cropped #}
+            {# "--cover" modifier of UiBundle's media grid thumb, whose base stays "contain" for arbitrary originals #}
             <img src="{{ asset(media.thumbnailFilename) }}" alt="{{ media.title }}" width="150" height="150" class="management-media-grid__thumb management-media-grid__thumb--cover" draggable="false">
         {% else %}
             <div class="management-media-grid__placeholder">{{ media.filename }}</div>
@@ -36,7 +36,7 @@
         <p class="text-center small text-muted mb-1">{{ media.category.title }}</p>
     {% endif %}
 
-    {# What a triage pass reads off a thumbnail without opening it - masked or not, on sale and in how many copies, and how many visitors liked it, the likes being handed in rather than counted here, one query answering for the whole grid (see GalleryMediaLikeCounter, asked once per grid by both callers) and 0 on a site that shows no heart at all - and whether a social post holds it, null on a site without SocialBundle and on a category's own grid #}
+    {# Thumbnail badges for masked, on sale, likes (counted once per grid) and social post, null without SocialBundle #}
     {% if media.hidden or media.printable or likes|default(0) > 0 or social|default(null) %}
         <p class="text-center small mb-1">
             {% if media.hidden %}
@@ -60,8 +60,7 @@
         </p>
     {% endif %}
 
-    {# Same labelled bar as the selection one below, the radio group spanning the whole grid: a category is represented by one media, or by a random one #}
-    {# The attribute tells the grid's radios apart from the "random" one up in the toolbar, which shares their name - it is the first of them the guided project points at (see GalleryGuidedProjectProvider) #}
+    {# Cover radio, one for the whole grid, its attribute telling it apart from the toolbar's "random" one and serving the guided project #}
     {% if sortable %}
         <label class="d-flex align-items-center justify-content-center gap-2 p-1 border rounded ui-check-label">
             <input type="radio"

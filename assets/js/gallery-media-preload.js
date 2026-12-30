@@ -7,7 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Warms the browser cache for the previous/next media while the current one is being looked at, so clicking prev/next doesn't show a blank image while it loads - same new Image() technique as UiBundle's slider.js preloadSliderImages(), applied to just the two neighbours instead of a whole slide list
+// Preloads previous and next media with new Image() so navigation shows no blank
 export default class extends Controller {
     connect() {
         this.preload(this.element.dataset.previousUrl);

@@ -20,7 +20,7 @@ use c975L\GalleryBundle\Repository\GalleryPrintFormatRepository;
 use c975L\GalleryBundle\Service\GalleryPrintService;
 use PHPUnit\Framework\TestCase;
 
-// The one question every public page asks - "is this photograph for sale" - and the sizes it is actually offered at. Everything that answers no has to answer no quietly: the shop is closed, the photograph was not marked, its gallery is masked, no original was kept, no format fits it
+// Every "not for sale" reason (shop closed, unmarked, hidden, no original, no format) must answer quietly
 class GalleryPrintServiceTest extends TestCase
 {
     private string $projectDir;

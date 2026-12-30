@@ -16,7 +16,7 @@ use c975L\UiBundle\Repository\RatingRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-// The trash of the galleries and their medias, shared by the back office and the MCP tools: a row put in the trash keeps its files and its likes, a restored one answers again, a purged one leaves its url answering 410 for good and takes its likes with it
+// Shared trash logic for back office and MCP: trashed keep files and likes, purged leave 410 and lose their likes
 class GalleryTrash
 {
     public function __construct(

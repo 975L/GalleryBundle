@@ -219,7 +219,7 @@ class GalleryMediaFactoryTest extends TestCase
         $this->assertNull($dropped[0]->getOriginalDirectory());
     }
 
-    // Both halves of the batch's answer reach every media it creates: whether to sign, and where - the listener that stamps reads them off the entity, not off the batch (see UiBundle's VichWatermarkableInterface)
+    // Both watermark answers, whether and where, reach each batch media since the listener reads them off the entity
     public function testTheWatermarkAskedForByTheBatchReachesEveryMedia(): void
     {
         $factory = $this->createFactory();

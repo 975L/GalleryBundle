@@ -12,16 +12,7 @@ namespace c975L\GalleryBundle\Contract;
 
 use c975L\GalleryBundle\Entity\GalleryMedia;
 
-/**
- * One kind of automatic gallery: a category that holds no media of its own and is handed a list at read time.
- *
- * Only the list is asked for here. Everything a category needs around it - being written the first time it is
- * looked for, taking its place in the index, being handed to a tile, giving a media its neighbours - is the same
- * whatever the kind, and belongs to GalleryAutomaticProvider rather than to each of these.
- *
- * A site gathering its photographs on some rule of its own writes a class implementing this and tags it. It then
- * has a gallery of its own on the index, in the menus and in the sitemap, without a single screen learning of it.
- */
+// One kind of automatic gallery, only providing the list; implement and tag this to add a gallery to the index, menus and sitemap
 interface AutomaticGalleryInterface
 {
     // The kind this gallery answers to, stored on the category it owns (see GalleryCategory::AUTOMATIC_LATEST)

@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// The two controllers a media page mounts of its own - gallery-media-preload and gallery-media-protect, the zoom having moved to UiBundle's ImageZoomBehaviourTest - each about something a browser does rather than about a value: read as text they are one-liners, and the question worth asking, is the neighbour fetched before it is asked for, is only answerable from what the browser actually requested
+// Tests gallery-media-preload and gallery-media-protect by what the browser actually requests and does
 #[Group('browser')]
 class GalleryViewingBehaviourTest extends JsCase
 {

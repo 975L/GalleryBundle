@@ -10,17 +10,7 @@
 
 namespace c975L\GalleryBundle\Model;
 
-/**
- * Everything a certificate states, read once at the sale and written onto the copy.
- *
- * A certificate is signed by hand and posted; from that moment the paper the buyer holds is the document, and anything
- * the site can still redraw has to say the same thing. So none of this is looked up again: the photograph can be
- * retitled, the format renamed or repriced, the site itself renamed, and the copy keeps saying what was sold.
- *
- * Carried as one object rather than as six arguments because both paths that sell a copy - the numbered claim, written
- * in sql, and the open edition, written through the orm - have to freeze exactly the same list, and a list spelled out
- * twice is a list that drifts.
- */
+// Certificate data frozen onto the copy at sale, one object so the sql claim and orm paths cannot drift
 final readonly class PrintCopySnapshot
 {
     public function __construct(
@@ -28,7 +18,7 @@ final readonly class PrintCopySnapshot
         public string $format,
         // The catalogue line as a human reads it ("30 x 40 cm, Hahnemühle Photo Rag"), which is what the certificate prints - the key above means nothing to a buyer
         public string $formatLabel,
-        // The lab's own reference for that size and that paper. Frozen like the rest, and for the sharpest reason of all: repointing a catalogue line at another paper must not change what a lab prints for an order already paid
+        // Lab reference frozen at sale, so repointing a catalogue line never changes what is printed for a paid order
         public ?string $sku,
         public int $price,
         public string $workTitle,

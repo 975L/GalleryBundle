@@ -32,7 +32,7 @@ class GalleryShortcutController extends AbstractController
     ) {
     }
 
-    // Flips 'gallery-print-sandbox', which sends the orders to the lab's rehearsal endpoint instead of its real one - the switch an admin has to reach in one click the day the shop opens, and the one they have to be able to put back the moment an order looks wrong
+    // Flips 'gallery-print-sandbox', sending orders to the lab's test endpoint, reachable in one click both ways
     #[AdminRoute(
         path: '/gallery/print-test-mode-toggle',
         name: 'gallery_print_test_mode_toggle',

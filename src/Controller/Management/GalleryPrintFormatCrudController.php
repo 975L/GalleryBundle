@@ -171,7 +171,7 @@ class GalleryPrintFormatCrudController extends AbstractCrudController
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A file, a slug, a size, a price and the credits are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, only its translatable texts, files, slugs, sizes, prices and credits being shared by all languages
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             yield from $this->translationFields($contentLocale);
@@ -236,7 +236,7 @@ class GalleryPrintFormatCrudController extends AbstractCrudController
         yield BooleanField::new('published', t('label.print_format_published', [], 'gallery'));
     }
 
-    // The language tabs above the edit form (see ContentLocaleCrudTrait), and on the index the sale still closed, with the switch's edit url for an admin - ConfigCrudController denying anything below that role
+    // Language tabs above the edit form, and on the index the closed sale with its switch url for admins, ConfigCrudController denying lower roles
     #[\Override]
     public function configureResponseParameters(KeyValueStore $responseParameters): KeyValueStore
     {

@@ -10,7 +10,7 @@
 
 namespace c975L\GalleryBundle\Model;
 
-// The licences a gallery's photographs are published under: all rights reserved, which is what the law gives an author without a word said, or one of the Creative Commons 4.0 set, whose own deed is the licence a search engine reads
+// The licences offered: all rights reserved or a Creative Commons 4.0 one, with its deed for search engines
 final class GalleryLicense
 {
     public const string RESERVED = 'reserved';

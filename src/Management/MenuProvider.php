@@ -17,7 +17,7 @@ use c975L\GalleryBundle\Controller\Management\GalleryMediaCrudController;
 use c975L\GalleryBundle\Controller\Management\GalleryPrintFormatCrudController;
 use c975L\GalleryBundle\Controller\Management\GalleryPrintOrderCrudController;
 
-// Four entries: the galleries, which is where a gallery is composed and its own medias are arranged (see GalleryCategoryCrudController), the whole library read across them all - the contact sheet a triage pass works from, which no single gallery's screen can be (see GalleryMediaCrudController) - then the print orders and the print catalogue
+// Four entries: galleries, the library contact sheet, print orders and print catalogue
 class MenuProvider implements MenuProviderInterface
 {
     public function __construct(
@@ -59,7 +59,7 @@ class MenuProvider implements MenuProviderInterface
                 // The same bar the galleries entry sits behind, both screens stating it themselves (see GalleryMediaCrudController::roleNeeded)
                 'role' => $this->configService->get('site-role-editor'),
             ],
-            // Listed whether or not the sale is open: the catalogue is written and the orders rehearsed before the shop opens, and the screens say themselves when it is still closed (see _gallery_print_sale_notice.html.twig)
+            // Listed even with the sale closed, to write the catalogue and rehearse orders, the screens saying it is closed
             'gallery_print_order' => [
                 'controller' => GalleryPrintOrderCrudController::class,
                 // Lists what happened rather than what an admin makes: empty, it is no feature left unused (see UnusedFeatureBuilder)

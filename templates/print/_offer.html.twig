@@ -1,9 +1,4 @@
-{# The print offer of one photograph, shown on its page when the shop is open and the file has the pixels (see GalleryPrintService::isPrintable) #}
-{# One button per size rather than a size picker: a select would hide the prices, which is what the visitor came to read #}
-{# Grouped by paper, each under its own heading and the sentence saying what that paper is for: the same three sizes on four papers is twelve lines a visitor reads as one flat list of near-identical rows, and a price that climbs with nothing explaining why is how a shop is left without a sale (see GalleryPrintFormat::$paper) #}
-{# A catalogue whose formats carry no paper falls back to one unnamed group, which draws exactly the flat list it drew before #}
-{# Adds through PaymentBundle's own basket controller, reading the very attributes its buttons read (see PaymentBundle's assets/js/basket.js and its Basket:AddOneButton component): the basket is one basket, whatever bundle filled it #}
-{# Styled by this bundle's own classes and not by utilities: nothing in this ecosystem ships Bootstrap, so a "d-flex" here lays out nothing at all #}
+{# A photograph's print offers grouped by paper, a flat list without one, one button per size so prices show, added through PaymentBundle's basket controller #}
 {% trans_default_domain 'gallery' %}
 
 {# Asked once and as the grouping: the flat list is what the grouping is built from, and asking for both would read the original's pixels off the disk twice on every page #}
@@ -23,7 +18,7 @@
                 {{ 'label.print_remaining'|trans({'%count%': remaining, '%total%': media.editionSize}) }}
             </p>
 
-            {# Said before the price and not in the confirmation email: a numbered print is signed and posted by hand, so the certificate follows in its own envelope - which a buyer has to know he is buying, not discover when the tube arrives without it #}
+            {# Says before the price that a numbered print's signed certificate is posted separately #}
             <p class="gallery-print__edition">{{ 'label.print_certificate_posted'|trans }}</p>
         {% else %}
             <p class="gallery-print__edition">{{ 'label.print_open_edition'|trans }}</p>
@@ -54,7 +49,7 @@
                                     data-item-id="{{ offer.id }}"
                                     data-type="gallery_print"
                                     data-quantity="1"
-                                    {# What the basket controller stops the ordering on: how many were ever offered and how many are gone, which is what disables this button once the edition is spoken for (see PaymentBundle's assets/js/basket.js). An open edition says zero to both #}
+                                    {# Offered and sold counts that let the basket controller disable the button once an edition is gone, zero for open ones #}
                                     data-limited="{{ remaining is null ? 0 : media.editionSize }}"
                                     data-ordered="{{ remaining is null ? 0 : media.editionSize - remaining }}"
                                     data-title="{{ media.title }}"
@@ -71,7 +66,7 @@
             <p class="gallery-print__edition">{{ 'label.print_edition_sold_out'|trans }}</p>
         {% endif %}
 
-        {# What the click answers with, drawn by PaymentBundle: the line saying the print was added - the bar carrying the count, the total and the way to the basket being placed once by UiBundle's layout, a second one here never filled #}
+        {# PaymentBundle's add confirmation line; the basket bar is placed once by UiBundle's layout, so none is added here #}
         <twig:c975LPayment:Basket:Message/>
     </div>
 

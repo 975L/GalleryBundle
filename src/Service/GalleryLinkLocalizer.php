@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\LocalizedUrlGenerator;
 use c975L\GalleryBundle\Routing\GalleryRoutePrefix;
 use c975L\UiBundle\Contract\InternalLinkLocalizerInterface;
 
-// Rewrites this gallery's own links into the language the page around them is being read in - the counterpart of SiteBundle's PageLinkLocalizer, for the three screens this bundle owns. Without it a visitor reading "/en/" is sent back into the writing language at the first click on a tile
+// Rewrites this gallery's links into the page's language, or "/en/" visitors would fall back at the first tile click
 class GalleryLinkLocalizer implements InternalLinkLocalizerInterface
 {
     public function __construct(
@@ -37,7 +37,7 @@ class GalleryLinkLocalizer implements InternalLinkLocalizerInterface
         return $this->localizePath($value);
     }
 
-    // The first segment is an entry an editor writes ("galerie", "fotos"), so the pattern is built at each call rather than written as a constant - a site naming its own has to have its own links rewritten (see GalleryRoutePrefix)
+    // Prefix is editor-defined, so the pattern is built per call, a renamed one needing its links rewritten too
     private function localizePath(string $path): string
     {
         $prefix = $this->routePrefix->get();

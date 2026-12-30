@@ -68,7 +68,7 @@ class GalleryMediasBlockType extends AbstractBlockType
     {
         $categories = $this->categoryRepository->findAllOrdered();
 
-        // Choices are keyed by label, so two categories sharing a title would collapse into one entry and silently drop the other from the list: a duplicated title is disambiguated by the slug, which is unique by definition
+        // Choices are keyed by label, so duplicated category titles get the slug appended to avoid dropping one
         $titleCounts = array_count_values(array_map(static fn (GalleryCategory $category): string => (string) $category->getTitle(), $categories));
 
         $choices = [];

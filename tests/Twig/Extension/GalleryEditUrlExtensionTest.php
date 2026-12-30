@@ -88,7 +88,7 @@ class GalleryEditUrlExtensionTest extends TestCase
         $this->assertNull(new GalleryEditUrlExtension($generator)->getMediaEditUrl(new GalleryMedia()));
     }
 
-    // EasyAdmin reads the dashboard these URLs are mounted under from a cache map only written when the route collection is regenerated, so it can be missing on a perfectly working site (a wiped cache pool, fresh compiled routes) - the button is then simply not offered, where a thrown error would take the public gallery page down for the editor
+    // A missing EasyAdmin route cache only hides the button, rather than breaking the public page for editors
     public function testEditUrlReturnsNothingWhenTheAdminUrlCannotBeGenerated(): void
     {
         $generator = $this->createStub(AdminUrlGeneratorInterface::class);

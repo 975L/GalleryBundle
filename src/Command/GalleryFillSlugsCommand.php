@@ -21,8 +21,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// One-off, for a gallery filled before medias had a slug: their public url is built on it (see GalleryController::media), so a media left without one is unreachable
-// Category by category rather than in one query, the slug only being unique within a category - which is exactly what GalleryMediaSlugger reads off the collection it is handed
+// One-off: gives a slug to medias filled before slugs existed, unreachable without one, category by category as slugs are only unique within a category
 #[AsCommand(
     name: 'c975l:gallery:fill-slugs',
     description: 'Give a slug to every gallery media that has none, built from its title'
@@ -48,7 +47,7 @@ class GalleryFillSlugsCommand extends Command
         $dryRun = (bool) $input->getOption('dry-run');
         $filled = 0;
 
-        // A dry run assigns too, in memory, and simply never flushes: two untitled medias of the same category are told apart by the very slug the first one was just given, so listing without assigning would announce the same slug twice
+        // A dry run assigns in memory without flushing, so two untitled medias of a category do not get announced with the same slug
         foreach ($this->categoryRepository->findAll() as $category) {
             $filled += $this->fillCategory($io, $category);
         }

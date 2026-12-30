@@ -30,7 +30,7 @@ use Symfony\Contracts\Translation\TranslatableInterface;
 
 use function Symfony\Component\Translation\t;
 
-// "The same edit screen, opened on another language" for the gallery's three prose screens, written once and overriding nothing - a class method wins over a trait's, so each screen calls addContentLocaleParameters() and stageContentLocale() from its own methods
+// Language screens for the gallery's three prose entities, each screen calling the trait methods itself since a class method wins over a trait's
 trait ContentLocaleCrudTrait
 {
     abstract protected function adminContextProvider(): AdminContextProviderInterface;
@@ -101,7 +101,7 @@ trait ContentLocaleCrudTrait
         return $fields;
     }
 
-    // Opens the first language screen straight from the list, the way BookBundle's catalog, SiteBundle's pages and ShopBundle's products are translated - the tabs above a row already opened are the only other way in, and a translation screen nobody finds translates nothing. Icon-only, being only ever offered on the list
+    // Opens the first language screen straight from the list, since a translation screen nobody finds translates nothing
     private function translateAction(): Action
     {
         $action = $this->contentLocaleScreen()

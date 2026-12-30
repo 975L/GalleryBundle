@@ -7,7 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Drives the checkboxes under a category's medias (see management/gallery_category_edit.html.twig): the action buttons stay disabled until something is checked. Confirming the deletion is EasyAdmin's own business - its app.js opens the modal its delete actions use and submits the form from there
+// Keeps action buttons disabled until a box is checked, EasyAdmin's modal handling the confirmation
 export default class extends Controller {
     static targets = ["checkbox", "toggle", "submit", "moveTarget", "moveSubmit", "newCategory"];
 
@@ -32,8 +32,7 @@ export default class extends Controller {
         }
     }
 
-    // The move waits on a destination as well as on a selection: nothing is preselected in that list, precisely so a gallery standing first is never taken for a choice the admin made
-    // The last entry creates the gallery instead of naming one that exists, so its title box is revealed and awaited too (see GalleryCategoryCrudController::createMoveTarget)
+    // The move waits for a chosen destination; the "new gallery" entry reveals a title box also required
     updateMove(checked) {
         if (!this.hasMoveTargetTarget) {
             return;
@@ -46,7 +45,7 @@ export default class extends Controller {
         this.moveSubmitTarget.disabled = 0 === checked || "" === target || (creating && "" === this.newCategoryTarget.value.trim());
     }
 
-    // Enter in one of the toolbar's text boxes reaches the button of its own group, never the form's first submit: the credits box and the title root of the move sit side by side, and a browser's implicit submission would apply whichever button comes first
+    // Enter in a toolbar text box triggers its own group's button, not the form's first submit
     submitOwn(event) {
         event.preventDefault();
 

@@ -1,4 +1,4 @@
-{# What the back-office holds on a media, said under it. The licence is its gallery's: a Creative Commons one drawn with its icons and linking its deed, all rights reserved linking the site's terms page when "gallery-license-url" is configured #}
+{# The media's credits and its gallery's licence: a Creative Commons deed with its icons, or the site's terms page when configured #}
 {% set gallery = media.category %}
 {% set deedUrl = gallery ? gallery.licenseUrl : null %}
 {% set termsUrl = deedUrl ? null : config('gallery-license-url') %}

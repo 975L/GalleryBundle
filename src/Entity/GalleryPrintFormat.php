@@ -15,22 +15,16 @@ use Doctrine\ORM\Mapping as ORM;
 use Symfony\Bridge\Doctrine\Validator\Constraints\UniqueEntity;
 use Symfony\Component\Validator\Constraints as Assert;
 
-/**
- * One line of the print catalogue: a size, a paper, a price, and the reference the lab knows it by.
- *
- * An entity and not a block of JSON in the configuration because this is what an admin changes most often - a price
- * rises, a paper is discontinued, a lab renames a product - and editing a JSON array in a text field is how a shop ends
- * up with a catalogue nobody dares touch. It is also the one place a change of lab shows: the same sizes, other skus.
- */
+// One print catalogue line (size, paper, price, lab sku), an entity rather than JSON config since admins change it often
 #[ORM\Entity(repositoryClass: \c975L\GalleryBundle\Repository\GalleryPrintFormatRepository::class)]
 #[ORM\Table(name: 'gallery_print_format')]
 #[UniqueEntity('slug')]
 class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
 {
-    // Below this, an image printed at the size asked for shows its pixels. Overridable per format because a print meant to be read at arm's length and one meant for a wall are not looked at from the same distance
+    // Below this resolution a print shows pixels; overridable per format since viewing distances differ
     public const DEFAULT_DPI = 300;
 
-    // How far a photograph's proportions may be from the format's before it is not offered at that size. A 3:2 sensor and a 30x45 sheet agree exactly; 24x30 and 4:3 are half a percent apart, and refusing that would be refusing arithmetic
+    // Maximum aspect ratio difference between photo and format to still offer that size, tolerating rounding such as 24x30 vs 4:3
     public const RATIO_TOLERANCE = 0.03;
 
     #[ORM\Id]
@@ -69,7 +63,7 @@ class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
     #[Assert\Range(min: 0, max: 100)]
     private float $vat = 20.0;
 
-    // What the print weighs once packed, in grams, whole - as prices are held in cents. Null on a format nobody weighed, which the basket adds up as nothing rather than as zero. Read by PaymentBundle through WeighableBasketItemProviderInterface, the tariff grid and the zones being its business
+    // Packed weight in grams, null if unweighed (counted as nothing), read by PaymentBundle's WeighableBasketItemProviderInterface
     #[ORM\Column(nullable: true)]
     #[Assert\PositiveOrZero]
     private ?int $weight = null;
@@ -79,12 +73,12 @@ class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
     #[Assert\Length(max: 100)]
     private ?string $sku = null;
 
-    // The paper alone, as its own field and not only inside the label: a catalogue of four papers across three sizes is twelve lines a visitor reads as one flat list, where the same three sizes under four headings is a choice he can make
+    // Paper as its own field, so the visitor sees sizes grouped under paper headings instead of one flat list
     #[ORM\Column(length: 100, nullable: true)]
     #[Assert\Length(max: 100)]
     private ?string $paper = null;
 
-    // The sentence under that heading - what this paper is for, written by the import in the site's language and the shop's to rewrite. A visitor asked to pay half again for cotton has to be told what the cotton does
+    // Sentence under the paper heading saying what the paper is for, written by the import and editable by the shop
     #[ORM\Column(length: 255, nullable: true)]
     #[Assert\Length(max: 255)]
     private ?string $paperDescription = null;
@@ -100,7 +94,7 @@ class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
         return $this->label ?? (string) $this->slug;
     }
 
-    // What this row says in the language being rendered, laid over the texts below and stored nowhere on the row: unmapped on purpose, Doctrine computing its changeset from the mapped properties and never from these getters, so a screen rendered in English cannot write English over the text the row was written in (see GalleryTranslator, the only thing that sets it)
+    // Unmapped translation overlay for the rendered language, so Doctrine never writes it over the original text; set only by GalleryTranslator
     /** @var array<string, string|null>|null */
     private ?array $translated = null;
 
@@ -294,14 +288,14 @@ class GalleryPrintFormat implements \Stringable, TranslatedRowInterface
         return $own > 0.0 && abs($ratio - $own) / $own <= self::RATIO_TOLERANCE;
     }
 
-    // Lays what a language says over the texts this row was written with, for the render being built and no longer than that - only GalleryTranslator calls it, and only on the front, a form screen having to go on reading the row
+    // Lays a language's texts over the row's for this render only; called by GalleryTranslator on the front, forms keep reading the row
     /** @param array<string, string|null> $values field => value */
     public function setTranslated(array $values): void
     {
         $this->translated = $values;
     }
 
-    // The text the row itself carries, whatever language is being rendered - what a language screen offers as the thing to translate, and what tells an untouched field from a written one (see GalleryTranslator)
+    // The row's own text whatever the rendered language, offered as translation source and telling an untouched field from a written one
     public function getUntranslated(string $field): ?string
     {
         return match ($field) {

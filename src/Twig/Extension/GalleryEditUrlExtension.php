@@ -18,8 +18,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Twig\Attribute\AsTwigFunction;
 
-// Points the public pages' "edit" button at what is being looked at - the gallery on a category page, the media on its own - as UiBundle's own hover button does for a block (see BlockFocusUrl). The admin url is generated, never written out, the dashboard deciding where the CRUDs are mounted
-// The role deciding who is offered the button is checked by the templates, where it costs no query (see gallery/category.html.twig and gallery/media.html.twig)
+// Points the public edit button at the gallery or media shown, URL generated, role checked in templates
 class GalleryEditUrlExtension
 {
     public function __construct(
@@ -34,15 +33,14 @@ class GalleryEditUrlExtension
         return $this->editUrl(GalleryCategoryCrudController::class, $category->getId());
     }
 
-    // The category is carried along the way every media screen carries it: it is what sends the media CRUD back to the gallery after a save, a delete or a cancel, rather than to the library's contact sheet (see GalleryMediaCrudController::index())
+    // Carries the category so the media CRUD returns to the gallery after save, delete or cancel
     #[AsTwigFunction('gallery_media_edit_url')]
     public function getMediaEditUrl(GalleryMedia $media): ?string
     {
         return $this->editUrl(GalleryMediaCrudController::class, $media->getId(), ['category' => $media->getCategory()?->getId()]);
     }
 
-    // An entity with no id has no screen to point at - an in-memory one, a fixture preview - and a null parameter is left out rather than generated as an empty one
-    // Null too when the URL can't be built at all: EasyAdmin resolves the dashboard it is mounted under through a cache map written only when the route collection is regenerated (see AdminRouteGenerator::saveAdminRoutesInCache()), so that pool being emptied while the compiled routes stay fresh makes every generateUrl() call from a public page throw, and it stays that way until the routes are regenerated. The button is an editor-only convenience - losing it beats taking the page down for the only people able to fix it
+    // Null without id or when EasyAdmin url generation throws due to an emptied route cache, sparing the public page
     private function editUrl(string $crudControllerFqcn, ?int $entityId, array $parameters = []): ?string
     {
         if (null === $entityId) {

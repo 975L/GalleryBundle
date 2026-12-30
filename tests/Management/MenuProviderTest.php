@@ -35,13 +35,13 @@ class MenuProviderTest extends TestCase
         return new MenuProvider($configService);
     }
 
-    // A gallery is content like any other: without the key the entry takes the admin default and goes missing from an editor's sidebar, with the tour step that walks to it (see MenuProviderInterface::getMenus())
+    // Without the key a gallery takes the admin default and vanishes from editors' sidebar and tour
     public function testTheEntryNamesTheEditorBarItsOwnScreenStates(): void
     {
         $this->assertSame('ROLE_EDITOR', $this->createProvider()->getMenus()['gallery']['role']);
     }
 
-    // Its own header rather than the shared "management" one: MenuBuilder groups sections on "domain.label", so the gallery's screens gather under their own caption instead of stretching the section every core bundle already fills
+    // Own "domain.label" header so gallery screens group apart from the shared "management" section
     public function testGetMenuSectionIsTheGallerysOwn(): void
     {
         $provider = $this->createProvider();

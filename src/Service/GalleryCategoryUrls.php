@@ -31,7 +31,7 @@ class GalleryCategoryUrls
         return strtolower($this->slugger->slug($text)->toString());
     }
 
-    // The url a created or restored gallery answers on, and the wildcard covering every media url below it, both freed of the "gone" row an earlier permanent deletion left there, ConfigBundle's RedirectSubscriber running before the router
+    // Frees the url and media wildcard of a "gone" row left by an earlier deletion, RedirectSubscriber running before the router
     public function release(EntityManagerInterface $entityManager, GalleryCategory $category): void
     {
         $url = $this->urlGenerator->generate('gallery_category', ['category' => $category->getSlug()]);
@@ -40,7 +40,7 @@ class GalleryCategoryUrls
         $this->urlRedirector->release($entityManager, $url . '/*');
     }
 
-    // A renamed gallery's old url redirected to the new one, plus a wildcard row sending every media url under the old slug to the gallery rather than leaving each to 404 - both generated rather than concatenated, the first segment being the configured route prefix (see GalleryRoutePrefix)
+    // Redirects a renamed gallery's url and, by wildcard, all its media urls, both generated with the configured prefix
     public function redirectRename(EntityManagerInterface $entityManager, string $oldSlug, string $newSlug): void
     {
         // A new title giving the same slug moves nothing, and its wildcard row would send every live media url to the gallery

@@ -12,32 +12,18 @@ namespace c975L\GalleryBundle\Contract;
 
 use c975L\GalleryBundle\Model\PrintCatalogueEntry;
 
-/**
- * The catalogue a lab is worth starting from - the sizes it prints, on which papers, under which references.
- *
- * Separate from PrintFulfilmentInterface and optional on purpose: sending an order and proposing a catalogue are two
- * different jobs, and a lab whose product range nobody wrote down still has a working driver. A driver implements this
- * only when it has something to propose.
- *
- * What it hands over is a starting point and never a price list: a shop's prices are its own, and the ones here are
- * placeholders an admin is expected to overwrite (see PrintCatalogueImporter, which imports every line unpublished).
- */
+// Optional catalogue a lab proposes as a starting point (sizes, papers, references), its prices being placeholders and every line imported unpublished
 interface PrintCatalogueProviderInterface
 {
     // The driver this catalogue belongs to, matching PrintFulfilmentInterface::getName() - the importer offers the catalogue of the lab the site actually prints at and no other
     public function getName(): string;
 
-    // The catalogue itself, in the order it should be read - a paper's description given as a translation id of the gallery domain, which the importer resolves in the site's language, or as a plain sentence it then writes as is
+    // The catalogue in reading order, a paper's description being a gallery domain translation id or a plain sentence written as is
     /** @return list<PrintCatalogueEntry> */
     public function getEntries(): array;
 
+    // Given references the lab does not know: an empty list means all checked out, null means nothing could be checked (no API key, lab unreachable)
     /**
-     * The references, among those given, that the lab does not know - so a catalogue that has drifted since the bundle
-     * was released is reported rather than imported as dead rows.
-     *
-     * An empty list means everything checked out; null means nothing could be checked at all (no API key, lab
-     * unreachable), which is not the same answer and is not reported as if it were.
-     *
      * @param list<string> $skus
      *
      * @return list<string>|null

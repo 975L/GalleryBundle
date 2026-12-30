@@ -53,7 +53,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         return 'gallery_print';
     }
 
-    // Where the basket sends a customer back to on a site running the gallery without a shop - the prefix is fed to the generator by GalleryRoutePrefixListener, so nothing has to be passed here (see CatalogueBasketItemProviderInterface)
+    // Basket return url for a shopless gallery, the prefix being filled by GalleryRoutePrefixListener
     public function getCatalogueUrl(): ?string
     {
         return $this->urlGenerator->generate('gallery_index');
@@ -139,7 +139,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         $media = $item->media;
         $format = $item->format;
         $total = $quantity * (int) $format->getPrice();
-        // What is left of the edition, said as the pair the basket brides its buttons with: how many were ever offered, and how many are already gone (see PaymentBundle's Basket:AddOneButton). An open edition offers none of either, which is what "0" means there
+        // Remaining edition as offered and sold counts for the basket buttons, 0 meaning open edition
         $remaining = $this->printService->getRemaining($media);
         $editionSize = (int) $media->getEditionSize();
 
@@ -150,7 +150,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
                 'mediaId' => $media->getId(),
                 'title' => $media->getTitle(),
                 'slug' => $media->getSlug(),
-                // The picture and the sentence a basket row is drawn with (see PaymentBundle's Basket:Item): the size and its paper, without which two sizes of the same photograph are two identical rows - and both are frozen into the order, so the invoice and the emails say what was sold
+                // Basket row picture and label with size and paper, to tell two sizes apart, frozen into the order
                 'media' => $media->getThumbnailFilename(),
                 'description' => $format->getLabel(),
                 // Frozen here rather than read back from the catalogue: what an order says it sold has to keep saying it after a price rise or a change of paper
@@ -172,7 +172,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
                 'title' => $media->getCategory()?->getTitle(),
                 'slug' => $media->getCategory()?->getSlug(),
                 'image' => $media->getThumbnailFilename(),
-                // The page this was bought on, written here rather than left to the "<kind>_display" convention a basket row falls back on: a photograph is reached under its gallery and its own slug, which no single slug names. Absolute, the row being sent in the order emails as it is
+                // Product page url given explicitly, as no single slug names a photograph, and absolute since order emails use it
                 'url' => null === $media->getCategory() ? null : $this->urlGenerator->generate('gallery_media', [
                     'category' => $media->getCategory()->getSlug(),
                     'slug' => $media->getSlug(),
@@ -212,8 +212,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         return [];
     }
 
-    // Writes every print of the order, numbered where the edition demands it, and answers the error that keeps it from leaving (an edition sold out on the way, a print withdrawn since the checkout) and whether a numbered copy was claimed
-    // Counted here rather than asked of the order afterwards: a number is claimed by an UPDATE (see GalleryPrintCopyRepository::claimNumber) and an open copy only sets its owning side, so the order's own collection stays empty until it is read back from the base
+    // Writes and numbers every print, returning the blocking error and whether a number was claimed, without reading the order back
     /**
      * @return array{0: ?string, 1: bool}
      */
@@ -243,8 +242,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         return [$error, $hasLimitedEdition];
     }
 
-    // One print added to the order, answering true for a numbered copy actually claimed, false for an edition that ran out between the checkout and the payment, and null for an open print, which nothing can exhaust
-    // validateCheckout() weighed the edition minutes ago, so the false is the race it cannot close: two checkouts settling at once. The customer has paid and is owed a print, so the order is kept and flagged for a human rather than being lost
+    // Adds one print: true if a number was claimed, false if the edition ran out after checkout (order flagged), null for open
     private function addCopy(PrintOffer $offer, GalleryPrintOrder $order, PrintCopySnapshot $snapshot): ?bool
     {
         if ($offer->media->isLimitedEdition()) {
@@ -262,7 +260,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         return null;
     }
 
-    // Writes what was sold and numbers it where the edition demands it, then queues it for the lab once the payment is committed (see GalleryPrintOrderSender). Reached from the webhook as well as from the customer's return, and run once only, which is what lets it claim numbers
+    // Writes and numbers the sale, then queues the lab order after commit, run once only so numbers are claimed once
     public function onBasketPaid(Basket $basket, array $itemsOfThisKind, array $checkoutData): void
     {
         if ([] === $itemsOfThisKind) {
@@ -303,7 +301,7 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         }
     }
 
-    // A full refund takes the prints back where nothing has left yet: an order still waiting is cancelled and its numbers handed back to the edition, one the lab already holds is flagged and logged for a cancellation by hand. A test basket produced nothing to take back
+    // Full refund cancels waiting orders and releases numbers; lab-held ones are flagged for manual cancellation
     public function onBasketRefunded(Basket $basket, array $itemsOfThisKind): void
     {
         if ($basket->isTestMode()) {
@@ -338,19 +336,8 @@ class GalleryPrintBasketItemProvider implements BasketItemProviderInterface, Cat
         ;
     }
 
-    /**
-     * Reads what the certificate will state, once, at the sale.
-     *
-     * Taken from the basket's own line wherever it holds it: that line was written when the visitor clicked, and its
-     * title, format and price are what they were shown and agreed to - a catalogue repriced between the click and the
-     * payment must not change what is certified. The catalogue is only fallen back on for a basket written before the
-     * line carried the value.
-     *
-     * The credits and the issuer are read here instead, the basket having no reason to carry either: neither is shown
-     * at checkout, and the sale is the moment that counts for both.
-     *
-     * @param array<string, mixed> $itemData
-     */
+    // Certificate values come from the basket line the visitor agreed to, catalogue only as fallback; credits and issuer read at sale
+    /** @param array<string, mixed> $itemData */
     private function snapshot(PrintOffer $offer, array $itemData): PrintCopySnapshot
     {
         return new PrintCopySnapshot(

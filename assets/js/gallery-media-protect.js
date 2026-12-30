@@ -7,7 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Blocks the two gestures a photo leaves the page by - the context menu's "save image as", and dragging the file out. A deterrent, deliberately nothing more: the file is still in the browser cache and the developer tools still show its url, and a photographer's real protection remains what is served (see the medium/high resolution split) rather than what is forbidden
+// Blocks context menu save and drag as a deterrent only, real protection being what resolution is served
 export default class extends Controller {
     // Declared on the container, so a whole grid is covered by one controller
     block(event) {

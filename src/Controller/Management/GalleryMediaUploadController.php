@@ -117,7 +117,7 @@ class GalleryMediaUploadController extends AbstractController
         foreach ($medias as $media) {
             $this->entityManager->persist($media);
 
-            // A slug freed by an earlier deletion is still answering 410 Gone (see GalleryMediaCrudController::deleteEntity), and RedirectSubscriber runs before the router: the page would exist while its url kept saying it doesn't
+            // A slug freed by deletion still answers 410 before routing, so its redirect is removed or the new page would not answer
             if (\is_string($category->getSlug()) && \is_string($media->getSlug())) {
                 $this->urlRedirector->release($this->entityManager, $this->generateUrl('gallery_media', [
                     'category' => $category->getSlug(),

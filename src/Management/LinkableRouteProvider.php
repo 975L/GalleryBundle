@@ -16,8 +16,7 @@ use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\GalleryBundle\Service\GalleryBlockCacheInvalidator;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Exposes the public viewer as SiteBundle Menu targets (navbar/footer): the index listing every gallery, and one entry per category - the categories being the site's galleries, a menu item usually points straight at one of them
-// Nothing is stored but the target itself: the url is generated at render time (see MenuExtension), so renaming the route prefix in the dashboard or a category's slug in the CRUD leaves no menu item behind
+// Offers the index and each category as SiteBundle Menu targets, urls generated at render so renames break nothing
 class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableRouteCacheTagsInterface
 {
     // What a category entry is keyed on, its id following - the menu item stores it as "route:gallery_category.12"
@@ -40,8 +39,7 @@ class LinkableRouteProvider implements LinkableRouteProviderInterface, LinkableR
 
         $gallery = $this->translator->trans('label.gallery', [], 'gallery');
 
-        // Every category the index itself lists, in the order an admin arranged them (the picker sorts them alphabetically among the pages anyway)
-        // Keyed by id rather than by slug: a renamed category keeps the menu item pointing at it, its slug and its title both being read here again at each render
+        // Every category listed by the index, keyed by id so a renamed one keeps its menu item
         foreach ($this->categoryRepository->findAllOrdered() as $category) {
             $routes[self::CATEGORY_PREFIX . $category->getId()] = [
                 // The title is the admin's own, not a key to translate - shown as it is in the rendered menu, where "Galerie - " would only take room in a navbar

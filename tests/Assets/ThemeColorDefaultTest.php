@@ -12,9 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// Every "theme-color-gallery-*" config is read from the stylesheet as "var(--c975l-color-gallery-x, fallback)", so an empty entry paints the fallback and nobody in the back office is told which color that is
-// A fallback written as a fixed color is therefore spelled twice - in sass/_variables.scss and as the entry's own value in config/configs.json - and this is what keeps the two in step: retuning one alone would have the back office announce a color the site does not paint
-// A fallback that is an expression instead ("var(--white)", a color-mix on the theme) has no fixed color to declare: such an entry stays empty on purpose, its value following the light or dark ground the page is laid on, and this checks it was left that way
+// Checks each "theme-color-gallery-*" default matches its fixed sass fallback, and that expression fallbacks stay empty
 class ThemeColorDefaultTest extends TestCase
 {
     private const string CONFIG_PREFIX = 'theme-';
@@ -59,7 +57,7 @@ class ThemeColorDefaultTest extends TestCase
         return $values;
     }
 
-    // What every "var(--c975l-x, fallback)" of the stylesheet falls back on, keyed by the config slug the token is named after - the same mechanical mapping ThemeVariablesCssListener writes the compiled site-theme.css with
+    // Fallbacks of each "var(--c975l-x, ...)" in the stylesheet, keyed by config slug as ThemeVariablesCssListener maps them
     /**
      * @return array<string, string>
      */
@@ -78,7 +76,7 @@ class ThemeColorDefaultTest extends TestCase
         return $fallbacks;
     }
 
-    // The fallback itself, read from the comma to the "var(" it closes - scanned rather than matched, a "rgba(0, 0, 0, 0.9)" or a nested color-mix() holding parentheses of its own that no regular expression pairs
+    // Scans the fallback up to the closing "var(" instead of matching, as nested parentheses defeat regular expressions
     private function argument(string $sass, int $start): string
     {
         $depth = 1;

@@ -454,8 +454,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame('/management/gallery-categories', $response->getTargetUrl());
     }
 
-    // Only the checked medias go to the trash, and only those of the category the url carries - an id from another category is posted here and must be ignored
-    // Nothing is removed at all: the whole point of the trash is that the rows and their files stay until deleteMediasPermanently() is asked for
+    // Only checked medias of the url's category are trashed, foreign ids ignored, rows and files kept until permanent deletion
     public function testDeleteMediasTrashesOnlyTheCheckedMediasOfTheCategory(): void
     {
         $category = $this->createCategoryWithMedias(7, 8, 9);
@@ -601,7 +600,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame([], $this->ratingsDeletedFor);
     }
 
-    // The normal grid and the trash share one token, so the selection is kept to the medias of the screen the action belongs to - a post forged from the normal grid would otherwise skip the trash the two-step deletion is built on
+    // The shared token restricts the selection to the action's screen, or a forged post from the normal grid would skip the trash
     public function testDeleteMediasPermanentlyLeavesMediasThatAreNotInTheTrash(): void
     {
         $category = $this->createCategoryWithMedias(7, 8);
@@ -1671,7 +1670,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertNull($category->getCoverMedia());
     }
 
-    // The trash screen renders neither the drag handles nor the cover radios, but a post reaching here anyway must not renumber trashed medias over the positions of the ones still online, nor make one of them the cover
+    // A post on the trash must not renumber trashed medias over online ones or make one the cover
     public function testSaveMediasLayoutIgnoresTrashedMedias(): void
     {
         $category = $this->createCategoryWithMedias(7, 8);
@@ -1746,7 +1745,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame('action.move_to_trash', $label->getMessage());
     }
 
-    // In the trash a category is off the site and takes no upload, so the actions assuming the opposite go away and the two that only mean anything there appear - "exportSelection" deliberately stays, a category being carried elsewhere or kept aside before it is dropped for good
+    // In the trash, upload-related actions disappear and trash actions appear, "exportSelection" staying
     public function testConfigureActionsAddsTheTrashActionsOnTheTrashView(): void
     {
         $controller = $this->createController(requestStack: new RequestStack([new Request(query: ['trash' => 1])]));
@@ -1869,7 +1868,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertFalse($uploadMedias->getLabel());
     }
 
-    // The public page of a category, one click from the row and from its own screen - the same action a Page carries in SiteBundle. Icon-only on the index, labelled on the edit screen, and opening in a new tab in both
+    // Public category page from row and edit screen, icon-only on index, labelled on edit, opening in a new tab
     public function testConfigureActionsOpensTheCategoryOnTheSite(): void
     {
         $controller = $this->createController();
@@ -1909,7 +1908,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertArrayHasKey('title', $translate->getHtmlAttributes());
     }
 
-    // The edit screen's toolbar sits above the blocks collection, so an upload button there left "Add a UiBlock" as the one under the hand of an admin meaning to add a media - it is rendered down with the medias instead (see gallery_category_edit.html.twig)
+    // The upload button is rendered with the medias, not above the blocks where "Add a UiBlock" would be taken for it
     public function testConfigureActionsAddsNoUploadMediasActionOnTheEditScreen(): void
     {
         $controller = $this->createController();
@@ -1967,7 +1966,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertFalse($mediasCount->isSortable());
     }
 
-    // The thumbnail and the count are named after no property of a category: EasyAdmin reading them while it builds the rows would load each category's medias, one query apiece, before the summary is handed over
+    // Thumbnail and count are named after no property, or EasyAdmin would load each category's medias, one query each
     public function testTheIndexColumnsReadNoPropertyOfTheCategory(): void
     {
         $properties = array_map(static fn ($field): string => $field->getAsDto()->getProperty(), iterator_to_array($this->createController()->configureFields(Crud::PAGE_INDEX)));
@@ -1995,7 +1994,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame('gallery', $placeholder->getDomain());
     }
 
-    // The editor every other rich-text field of the ecosystem uses, not EasyAdmin's own: its widget is where the rephrase button is wired, and a different form block would leave this field the only one without it
+    // Uses the ecosystem's rich text editor, whose widget carries the rephrase button EasyAdmin's own would lack
     public function testConfigureFieldsEditsTheSummaryWithTheEcosystemRichTextEditor(): void
     {
         $summary = $this->findFieldDto($this->createController()->configureFields(Crud::PAGE_EDIT), 'summarySocialNetwork');
@@ -2342,7 +2341,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
 
     // --- slug normalization --------------------------------------------------------------------------------
 
-    // A slug already taken is now reported by the entity's unique constraint instead of being silently suffixed, which requires the submitted slug to be normalized before validation runs - hence PRE_SUBMIT rather than persistEntity
+    // The unique constraint reports a taken slug, so it is normalized in PRE_SUBMIT, before validation
     public function testTheSubmittedSlugIsSlugifiedBeforeValidation(): void
     {
         $event = new FormEvent($this->createStub(FormInterface::class), ['slug' => 'Été 2024 !', 'title' => 'Été 2024']);
@@ -2359,7 +2358,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame(['title' => 'Été 2024'], $event->getData());
     }
 
-    // EasyAdmin's SlugField stops following its target field once the slug holds a value, so an edit form would otherwise keep the old slug for a renamed category - which is exactly what the "title-confirm" warning announces will change
+    // SlugField stops following its target once filled, so a renamed category's slug must be rebuilt as "title-confirm" announces
     public function testTheSlugOfARenamedCategoryFollowsItsNewTitle(): void
     {
         $event = new FormEvent($this->createFormHolding($this->createCategoryWithMedias()), ['slug' => 'voyages', 'title' => 'Voyages d\'été']);
@@ -2645,7 +2644,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertSame([], array_values(array_filter($persisted, static fn (object $entity): bool => $entity instanceof Redirect)));
     }
 
-    // A batch reaches "Non classé" from the list, where its row button is hidden, or from the trash should an import have flagged it - the fallback of every upload stays on the site either way, and the admin is told why
+    // A batch can reach "Non classé" from list or trash, which stays on the site, with the admin told why
     public function testDeleteEntityLeavesTheUncategorizedCategoryOnTheSite(): void
     {
         foreach ([false, true] as $trash) {
@@ -2696,7 +2695,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertFalse($category->isDeleted());
     }
 
-    // The batch action of the trash removes it for good: its urls left answering 410, its medias' likes dropped with it - the message for the whole selection is TrashBatchDeleteTrait's, said once rather than per row
+    // Batch trash deletion leaves urls at 410 and drops likes, the single message coming from TrashBatchDeleteTrait
     public function testDeleteEntityRemovesATrashedCategoryForGood(): void
     {
         $category = $this->createCategoryWithMedias(7, 8);
@@ -2752,7 +2751,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $controller->deleteEntity($entityManager, $category);
     }
 
-    // Refused before the first row is touched by TrashBatchDeleteTrait, which reads the screen from the request the batch posts - rather than on the first trashed one, which would leave the selection half applied
+    // TrashBatchDeleteTrait refuses before touching any row, reading the screen from the request, to avoid a half applied batch
     public function testBatchDeleteDeniesTheTrashBelowTheAdminRole(): void
     {
         $request = new Request(query: ['trash' => 1]);
@@ -2771,7 +2770,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
 
     // --- deletePermanently -------------------------------------------------------------------------------
 
-    // The category page and every media page under it are declared in the sitemap (see GallerySitemapProvider), so the urls are left answering 410 - the medias through a single wildcard row rather than one row each
+    // Category and media urls are declared in the sitemap, so they answer 410, medias through one wildcard row
     public function testDeletePermanentlyLeavesTheCategoryAndEverythingUnderItAnsweringGone(): void
     {
         $category = new GalleryCategory()->setTitle('Voyages')->setSlug('voyages');
@@ -2938,8 +2937,7 @@ class GalleryCategoryCrudControllerTest extends TestCase
         $this->assertTrue($category->isDeleted());
     }
 
-    // The public urls the redirect is built from are generated, the first segment being the configured route prefix (see GalleryRoutePrefix) - here the default one
-    // A media route carries a slug below the category, so the two are told apart by the parameters they are given rather than by the route name a stub does not resolve
+    // Redirect urls are generated with the configured prefix, media and category routes told apart by their parameters
     private function createRouter(): RouterInterface
     {
         $router = $this->createStub(RouterInterface::class);

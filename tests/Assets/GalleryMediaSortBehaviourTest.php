@@ -12,9 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/gallery-media-sort.js dragged with a real pointer over a grid the browser really lays out
-// Where a dragged tile lands is computed from the pointer against getBoundingClientRect, on a grid that wraps - which is exactly what no emulated DOM can answer, every tile sitting at the same nowhere. The gesture underneath is UiBundle's own (pointer-sort.js), reached here by the bare specifier the importmap resolves, so this also says that borrowing still works
-// The failure path is deliberately left out: it reloads the page, which would take the document this suite shares out from under it
+// Tests gallery-media-sort.js with a real pointer on a wrapping grid, also checking UiBundle's pointer-sort.js resolves; reload path excluded
 #[Group('browser')]
 class GalleryMediaSortBehaviourTest extends JsCase
 {

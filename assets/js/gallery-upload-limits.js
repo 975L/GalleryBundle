@@ -7,7 +7,7 @@
  */
 import { Controller } from "@hotwired/stimulus";
 
-// Weighs a selection against the server's own ceilings the moment it is made, rather than letting php enforce them the way it does: past max_file_uploads the extra files are dropped in silence and the screen reports a success over part of the batch, and past post_max_size the request arrives empty. Both are unrecoverable server-side - by the time php has truncated, what was sent is gone - so the check belongs here, before the upload starts
+// Checks a selection against server limits before upload, php truncating silently and unrecoverably
 export default class extends Controller {
     static targets = ["input", "message", "submit"];
 

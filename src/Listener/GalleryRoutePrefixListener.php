@@ -17,7 +17,7 @@ use Symfony\Component\HttpKernel\Event\RequestEvent;
 use Symfony\Component\HttpKernel\KernelEvents;
 use Symfony\Component\Routing\RouterInterface;
 
-// Matching a gallery url is the routes' condition business (see GalleryRoutePrefix); generating one is this listener's: the generator fills a route parameter it wasn't given from the request context, which is where the configured prefix is put here, so path('gallery_category', {category: ...}) keeps taking the category alone. Runs before ConfigBundle's RedirectSubscriber, as the error page a "gone" row leads to still renders links
+// Sets the configured prefix in the request context so path() needs only the category, running before RedirectSubscriber whose error page renders links
 #[AsEventListener(event: KernelEvents::REQUEST, priority: RedirectSubscriber::PRIORITY + 1)]
 class GalleryRoutePrefixListener
 {

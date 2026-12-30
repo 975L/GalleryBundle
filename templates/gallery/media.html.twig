@@ -2,20 +2,19 @@
 
 {# Defines specific variables #}
 {% set title = 'label.gallery_media'|trans({}, 'gallery') ~ ' - ' ~ (media.title is not empty ? media.title : category.title) %}
-{# The meta description and the og:description of the page: the caption an admin wrote when there is one, nobody summarising a photo better than whoever filed it. Without one it is composed rather than left empty - the site it lives on, the gallery it belongs to, its own title, who took it, a photo's sentence being these four said in order. Empty parts are dropped rather than left as an empty slot between two separators, and a credit naming the site itself is dropped too: a photographer's own site would otherwise open and close every one of its descriptions with the same name #}
+{# Meta description is the caption, else composed from site, gallery, title and credit, skipping empty parts and site name #}
 {% set siteName = config('site-name') %}
 {% set composedSummary = [siteName, category.title, media.title, media.credits == siteName ? null : media.credits]|filter(v => v is not empty)|join(' - ') %}
-{# Four short names often make less than a description is expected to hold (ConfigBundle's ContentQualityAnalyzer::DESCRIPTION_MIN_LENGTH, 50): they are then said inside a sentence naming the media, its gallery and the site #}
+{# If the composed parts fall under 50 chars, they are put in a sentence naming media, gallery and site #}
 {% set summarySocialNetwork = media.description is not empty
     ? media.description
     : (composedSummary|length >= 50 ? composedSummary : 'text.meta_media'|trans({'%media%': media.title is not empty ? media.title : category.title, '%category%': category.title, '%site%': siteName}, 'gallery')) %}
-{# The photo is what the page is for, so it is what a share of it shows - stated here, the layout's own chain (the url's row, then the site's default og-image, then the logo) is only ever reached by a media carrying no file #}
-{# The stored (medium) file, 1024px wide: the thumbnail is capped at 600 and cropped by the grid, and the high resolution weighs megabytes for a card nobody views at 2048px. A video entry shares its still, which is the image it has #}
+{# Share image is the 1024px medium file, the thumbnail being too small and the highres too heavy, the layout chain only applying to media without a file #}
 {% if media.filename is not null %}
     {% set ogImage = absolute_url(asset(media.filename)) %}
 {% endif %}
 
-{# Text and data mining reserved in a machine-readable way (the TDMRep protocol, article L. 122-5-3 of the French Intellectual Property Code asking an opt-out to be one a machine reads), where the gallery keeps all rights reserved - read off the gallery the photograph is filed in rather than the one being walked through, an automatic gallery showing photographs of others. A Creative Commons licence already says what may be done, mining included #}
+{# Machine-readable text and data mining opt-out (TDMRep, article L. 122-5-3 CPI), read from the gallery the photograph is filed in #}
 {% block meta %}
     {{ parent() }}
     {% if media.category is not null and media.category.licenseUrl is null %}
@@ -23,14 +22,14 @@
     {% endif %}
 {% endblock %}
 
-{# The classes the whole page is painted from (see sass/_gallery.scss), the same ones the index and the categories carry - a media is where a ground of its own matters most, the photo being what the page is for #}
+{# Same page classes as index and categories, the ground mattering most on a media page #}
 {% block bodyClass %}{{ gallery_body_class() }}{% endblock %}
 
-{# Editor-only: the hover button UiBundle already draws over an editable block, reused here as is - its "blockEditOverlay" controller is registered on sight of the attribute (see UiBundle's controllers.js) and the button itself is appended to <body>, so the media protection below never sees it #}
+{# Editor hover button from UiBundle's blockEditOverlay, appended to <body> so media protection never sees it #}
 {% set editUrl = is_granted(config('site-role-editor')) ? gallery_media_edit_url(media) : null %}
 
 {% block content %}
-    {# The gallery the visitor is walking through rather than the one filing the photo, when the two differ - the trail leads back where he came from, which is the only way out he is looking for (see GalleryController::media) #}
+    {# Trail leads back to the gallery the visitor walks through, when it differs from the filing one #}
     {% set browsedFrom = browsedFrom|default(null) %}
     {% set from = browsedFrom ? browsedFrom.slug : null %}
     <twig:c975LGallery:Gallery:Navigation category="{{ browsedFrom ?? category }}" categoriesCount="{{ categoriesCount }}" current="{{ (media.video ? 'label.gallery_video' : 'label.gallery_media')|trans({}, 'gallery') }}"/>
@@ -55,20 +54,17 @@
         <p class="gallery-media-description">{{ media.description|nl2br }}</p>
     {% endif %}
     <twig:c975LGallery:Gallery:Credits media="{{ media }}"/>
-    {# A single heart and no scale: a photo is liked or it is not, and what a visitor reads under it is how many others did, not the average of a column of ones. Both are stated here rather than left to the site's own rating settings, which serve the scales elsewhere. It follows the credit, before any price: what visitors made of the photo is read with what it is, and never after what it costs. On unless the site turned it off #}
+    {# A single heart with a count, stated here rather than in site rating settings, after credit and before price, on by default #}
     {% if config('gallery-rating')|to_bool %}
         <twig:c975LUi:Rating:Rating ownerType="gallery_media" ownerId="{{ media.id }}" scale="1" icon="heart"/>
     {% endif %}
-    {# Last of the page, where a price belongs: what is being sold has to be read after what it is and after what others thought of it, never before #}
-    {# Read once into a variable: the graph below names the licence page only where this very offer is printed, and asking the shop a second time would answer something else than what the visitor is looking at #}
+    {# The price comes last, after the work and its likes; read once so the graph below names the licence page only when this offer is displayed #}
     {% set printAvailable = gallery_print_available(media) %}
     {% if printAvailable %}
         {{ include('@c975LGallery/print/_offer.html.twig') }}
     {% endif %}
 
-    {# The photograph's structured data, built by GallerySnippetBuilder; "raw" as a {% set %} drops the function's is_safe marking, the builder escaping what could close the tag #}
-    {# A video names its own file and keeps the still as its thumbnail, where a photograph names the stored file and the thumbnail the grid is drawn with #}
-    {# A video framed from a platform has no file of the site's own: it names the player instead (see GalleryMedia::getEmbedUrl()), which is what schema.org reads of a video it cannot fetch #}
+    {# Structured data from GallerySnippetBuilder, which escapes it, "raw" as {% set %} drops is_safe; a video names its file or player, a photo its stored file #}
     {% set contentFile = media.video ? media.videoFilename : media.filename %}
     {% set thumbnailFile = media.video ? media.filename : media.thumbnailFilename %}
     {% set jsonLd %}{{ gallery_media_json_ld(

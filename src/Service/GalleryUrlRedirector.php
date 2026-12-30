@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Entity\Redirect;
 use c975L\ConfigBundle\Repository\RedirectRepository;
 use Doctrine\ORM\EntityManagerInterface;
 
-// Keeps a renamed page's old url reachable, and a deleted one answering 410 Gone, through ConfigBundle's own Redirect (served by its RedirectSubscriber) - shared by the screens that move or remove a public url: a renamed or deleted category, and a retitled, moved or deleted media
+// Keeps renamed urls reachable and deleted ones answering 410 through ConfigBundle's Redirect, for categories and medias
 class GalleryUrlRedirector
 {
     public function __construct(
@@ -29,7 +29,7 @@ class GalleryUrlRedirector
             return;
         }
 
-        // Something renamed and then renamed back would otherwise leave two rows pointing at each other, the browser looping between them - the wildcard row written alongside a renamed category is dropped too, a surviving one prefix-matching every url below the slug that has just been freed
+        // A rename back would make two rows loop, and a surviving wildcard would capture every url below the freed slug
         foreach ([$toUrl, $toUrl . '/*'] as $reversePath) {
             $reverseRedirect = $this->redirectRepository->findOneByFromPath($reversePath);
             if (null !== $reverseRedirect) {
@@ -39,15 +39,14 @@ class GalleryUrlRedirector
 
         $redirect = $this->redirectRepository->findOneByFromPath($fromPath) ?? new Redirect()->setFromPath($fromPath);
 
-        // The 410 a previous deletion may have left on that very row is lifted: a row carrying both a destination and the gone flag is a state Redirect's own validation refuses, and one RedirectSubscriber would settle in favour of the 410
+        // Lifts a previous 410 on the row, as destination plus gone flag fails validation and would resolve to 410
         $entityManager->persist($redirect->setToUrl($toUrl)->setPermanent(true)->setGone(false));
     }
 
-    // A url that no longer exists and has nowhere to send anyone - every media page and every category being declared in the sitemap (see GallerySitemapProvider), a 410 is what drops it from an index, where the plain 404 the route would otherwise return is retried for months
-    // Same row per url as record(), so a media deleted after a rename reuses the one that rename left behind
+    // A deleted url gets 410 so it leaves indexes quickly, reusing the same row per url as record()
     public function recordGone(EntityManagerInterface $entityManager, string $path): void
     {
-        // The rows that redirected to this url now point at a 410 - one hop a crawler has no reason to make, and a chain the health check flags (see ConfigBundle's RedirectChainHealthCheckProvider). They answer the same 410 directly instead
+        // Rows redirecting to this url are turned into the same 410, avoiding a chain the health check flags
         foreach ($this->redirectRepository->findByToUrl($path) as $redirect) {
             $entityManager->persist($redirect->setToUrl(null)->setGone(true));
         }
@@ -57,13 +56,12 @@ class GalleryUrlRedirector
         $entityManager->persist($redirect->setToUrl(null)->setGone(true));
     }
 
-    // A whole removed url tree: the path itself, plus everything below it in a single wildcard row (ConfigBundle's own convention, see RedirectSubscriber::resolve) rather than one row per media, which is what would turn a deleted category into a hundred of them
+    // Removes a url tree with the path and one wildcard row instead of one per media
     public function recordGoneTree(EntityManagerInterface $entityManager, string $path): void
     {
         $wildcard = $path . '/*';
 
-        // The rows earlier renames left below that path, each pointing at a url the wildcard now covers - an exact fromPath wins over it, so they would keep answering 301 towards a 410 instead of letting it apply
-        // A row whose destination lies outside the tree is left alone: a media moved to another category still has a live url to send anyone to, and the wildcard would answer 410 for it
+        // Drops earlier rename rows under the path that would still redirect to a 410, keeping those pointing outside the tree
         foreach ($this->redirectRepository->findByFromPathPrefix($path . '/') as $redirect) {
             $toUrl = $redirect->getToUrl();
 
@@ -76,8 +74,7 @@ class GalleryUrlRedirector
         $this->recordGone($entityManager, $wildcard);
     }
 
-    // Frees a url that is being created again under a slug an earlier deletion left answering 410 - nothing else ever lifts one, and the page would exist while RedirectSubscriber, which runs before the router, kept returning Gone
-    // Only a gone row is dropped: a row redirecting elsewhere is deliberate, and record() is what rewrites those
+    // Lifts a gone row when its url is created again, leaving deliberate redirects for record() to rewrite
     public function release(EntityManagerInterface $entityManager, string $path): void
     {
         $redirect = $this->redirectRepository->findOneByFromPath($path);

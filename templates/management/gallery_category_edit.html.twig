@@ -1,6 +1,6 @@
 {% extends '@EasyAdmin/crud/edit.html.twig' %}
 
-{# The two downloads, identical in the grid and in the trash: a file is read the same way whether the photo is online or waiting to be dropped, and the trash is where wanting the originals back is most likely - the action url comes in, a macro seeing no ambient context #}
+{# Both downloads, identical in grid and trash since originals are most wanted there, the url passed to the macro #}
 {% macro download_buttons(action_url) %}
     {# The attribute is what the guided project points at, the pair of buttons having no other stable hook (see GalleryGuidedProjectProvider) #}
     <div class="d-flex flex-wrap gap-2 align-items-center" data-gallery-download-medias>
@@ -24,7 +24,7 @@
 
 {% import _self as macros %}
 
-{# EasyAdmin renders every action of the page here, "move to trash" included - and that button sat one row above the photographs an admin was checking, so a click meant for the selection took the whole gallery off the site. It is left out here and rendered at the foot of the page instead (see the end of "main"), where nothing else is clicked #}
+{# "Move to trash" is rendered at the page foot, as above the checked photos it was clicked by mistake #}
 {% block page_actions %}
     {% for item in entity.actions|reverse %}
         {% if item.name != 'delete' %}
@@ -43,8 +43,7 @@
 
     <p>{{ ('label.info_gallery_category'|trans({}, 'gallery')) }}</p>
 
-    {# The cover is picked further down this very screen, and a category with none is shared with one of its photos at random - the two cases where a preview already cached is the wrong one #}
-    {# The route takes the slug alone, its prefix being filled from the request context (see GalleryRoutePrefixListener) #}
+    {# Refreshes shared previews when the cover changed or is random, the route prefix being filled from the request context #}
     {{ include('@c975LConfig/management/_sharing_debugger.html.twig', {url: path('gallery_category', {category: entity.instance.slug})}) }}
 
     {# The same address as a code to scan, drawn the way SiteBundle draws a page's (see GalleryCategoryCrudController::qrcode) - what goes on a card, a flyer or the wall a visitor is standing in front of #}
@@ -55,9 +54,9 @@
 
     {{ parent() }}
 
-    {# The category's own medias, each opening its edit form (media_edit_urls comes from GalleryCategoryCrudController::configureResponseParameters) - same grid as UiBundle's media_index, on the "-thumb" derivative and reusing its CSS #}
+    {# Category medias in a grid like UiBundle's media_index, on "-thumb" files, each opening its edit form #}
     {% set category = entity.instance %}
-    {# "medias", "medias_trash" and "medias_automatic" come from the same configureResponseParameters: the grid never reads category.medias, which holds the trashed ones too - and on the automatic gallery holds none of what is shown #}
+    {# Lists come from the controller since category.medias includes trashed ones and is empty on automatic galleries #}
     {% set medias_trash = medias_trash|default(false) %}
     {# The gallery of the last additions: its medias belong to other categories, so it takes no upload, keeps no trash and arranges nothing - what is left is exactly what acts on a selection #}
     {% set automatic = medias_automatic|default(false) %}
@@ -66,7 +65,7 @@
     <h2 class="mt-4">
         {{ ((medias_trash ? 'action.trash' : 'label.gallery_medias')|trans({}, 'gallery')) }}
 
-        {# The way in and out of the photo trash, next to the heading it changes rather than among the selection buttons, which act on what the grid is showing. Hidden when the trash is empty and we are not in it: a button leading to an empty screen says nothing #}
+        {# Trash toggle next to the heading, hidden when the trash is empty and not open #}
         {% if medias_trash %}
             <twig:ea:Button htmlElement="a" href="{{ ea_url().setAction('edit').unset('mediasTrash') }}" size="sm" class="align-middle ms-2" icon="fa fa-images">{{ ('label.gallery_medias'|trans({}, 'gallery')) }}</twig:ea:Button>
         {% elseif not automatic and medias_trash_count|default(0) > 0 %}
@@ -74,7 +73,7 @@
         {% endif %}
     </h2>
 
-    {# Rendered here rather than as an edit action, which put it up in the toolbar above the blocks collection - "Ajouter un UiBlock" was then the button under the hand of an admin meaning to add a media (media_upload_url comes from the same configureResponseParameters) #}
+    {# Upload button rendered here, not in the toolbar where "Ajouter un UiBlock" would be clicked instead #}
     {% set upload_medias_button %}
         {# The attribute is what the guided project points at, this button having no other stable hook (see GalleryGuidedProjectProvider) #}
         <twig:ea:Button htmlElement="a" href="{{ media_upload_url|default('') }}" data-gallery-upload-medias icon="fas fa-upload">{{ ('label.gallery_upload_medias'|trans({}, 'gallery')) }}</twig:ea:Button>
@@ -87,7 +86,7 @@
             <p>{{ ((medias_trash ? 'label.info_gallery_category_medias_trash' : 'label.info_gallery_category_medias')|trans({}, 'gallery')) }}</p>
         {% endif %}
 
-        {# The checked medias are posted to GalleryCategoryCrudController::deleteMedias() - to deleteMediasPermanently() in the trash, its confirmed button carrying no formaction as EasyAdmin would post it through its hidden form without the selection or its token - or elsewhere by the buttons carrying their own "formaction". A form of its own, after the edit form parent() has already closed above: an html form never nests in another. It carries the sort controller too, the cover's "random" radio sitting in the toolbar and the medias in the grid, except in the trash where a drag would renumber a trashed photo over the positions of the ones still online #}
+        {# Separate form posting checked medias to delete or other actions, also carrying the sort controller except in trash #}
         <form method="post"
             action="{{ ea_url().setAction(medias_trash ? 'deleteMediasPermanently' : 'deleteMedias') }}"
             data-controller="gallery-media-selection{{ sortable ? ' gallery-media-sort' : '' }}"
@@ -133,8 +132,7 @@
                     {{ macros.download_buttons(ea_url().setAction('downloadMedias')) }}
                 {% else %}
 
-                {# The way back to a random cover once one has been picked - no media checked is exactly what the public components fall back on #}
-                {# Left out of the automatic gallery, which shows its newest photo rather than a cover (see GalleryCategory::getCoverOrRandomMedia) #}
+                {# Back to a random cover once one was picked, left out of the automatic gallery, which shows its newest photo #}
                 {% if sortable %}
                 <label class="d-flex align-items-center gap-2 p-1 ui-check-label">
                     <input type="radio"
@@ -158,7 +156,7 @@
                         aria-label="{{ ('label.credits'|trans({}, 'gallery')) }}"
                         data-action="keydown.enter->gallery-media-selection#submitOwn">
 
-                    {# Enter in the box above reaches this very button rather than the form's first one, the toolbar now holding a second text box (see gallery-media-selection#submitOwn) - the deletion further down must never be what a keystroke triggers #}
+                    {# Enter in the box above triggers this button, so a keystroke never triggers the deletion #}
                     <twig:ea:Button
                         name="field"
                         value="credits"
@@ -206,7 +204,7 @@
                         icon="fa fa-eye-slash">{{ ('action.apply_hidden'|trans({}, 'gallery')) }}</twig:ea:Button>
                 </div>
 
-                {# Puts a hundred photographs on sale in one click. Which sizes each is actually offered is worked out from its own original, so this only ever says "this one is for sale" (see GalleryPrintService::getOffers). Offered while the sale is still closed too, a catalogue being marked before the shop opens #}
+                {# Puts selected photos on sale in one click, sizes following from each original, even before the shop opens #}
                 <div class="d-flex flex-wrap gap-2 align-items-center">
                     <label class="d-flex align-items-center gap-2 p-1 ui-check-label">
                         <input type="checkbox"
@@ -225,10 +223,7 @@
                         icon="fa fa-print">{{ ('action.apply_printable'|trans({}, 'gallery')) }}</twig:ea:Button>
                 </div>
 
-                {# Moves the checked medias into another gallery, their files following them there and the ranks of both galleries renumbered behind and in front (see GalleryCategoryCrudController::moveMedias) #}
-                {# The title root works exactly as the upload screen's: left empty the medias keep the titles they had, filled they are renumbered from where the arrival gallery leaves off - no public url moves either way, a slug never following a title in this bundle #}
-                {# Nothing is preselected and the button waits on a destination being picked: the first gallery of the list standing there ready to receive read as a choice already made, and a selection went where it was never sent. The last entry creates the gallery on the spot instead (see GalleryCategoryCrudController::createMoveTarget), which is why the group is rendered whether or not another one exists #}
-                {# The attribute is what a guided project points at, the group having no other stable hook (see GalleryGuidedProjectProvider) #}
+                {# Moves the checked medias, renumbering titles only if a root is given; no destination is preselected, and the attribute is the guided project's target #}
                 <div class="d-flex flex-wrap gap-2 align-items-center" data-gallery-move-medias>
                     <select name="targetCategory"
                         class="form-select w-auto"
@@ -268,7 +263,7 @@
 
                 {{ macros.download_buttons(ea_url().setAction('downloadMedias')) }}
 
-                {# Disabled until something is checked, the controller above enabling it on the first box ticked. The confirmation is EasyAdmin's own modal, the one its delete actions open: app.js submits this form once confirmed (its "standalone button inside a form" case), so nothing here has to ask on its own - which only holds for a button carrying no formaction: one that does is posted through EasyAdmin's own hidden form, without the selection or its token #}
+                {# Disabled until something is checked; EasyAdmin's modal submits, only for buttons without formaction #}
                 <twig:ea:Modal:Trigger type="submit"
                     color="danger"
                     disabled

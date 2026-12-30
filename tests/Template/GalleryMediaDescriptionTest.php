@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// The caption an admin wrote is read in two places on the media page - under the photograph, and in the metas a share of it carries. Nothing renders the template here, so the contract is read where it is written
+// The caption appears under the photo and in share metas, checked in the source since nothing renders the template
 class GalleryMediaDescriptionTest extends TestCase
 {
     private const string MEDIA_PAGE = 'templates/gallery/media.html.twig';
@@ -48,7 +48,7 @@ class GalleryMediaDescriptionTest extends TestCase
         );
     }
 
-    // Without one, the sentence composed from the site, the gallery, the title and the credits still stands - minus a credit naming the site itself, which a photographer's own site would otherwise repeat in every one of them
+    // Without a caption, the composed sentence stands, dropping a credit that names the site itself
     public function testAMediaWithoutACaptionFallsBackOnTheComposedSentence(): void
     {
         $this->assertStringContainsString(

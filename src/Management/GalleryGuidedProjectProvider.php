@@ -21,7 +21,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
-// This bundle's guided projects, running the 5000 block GuidedProjectProviderInterface reserves them - the same docblock stating every other bundle's, so a range is read there rather than recopied here. Only the opening step of each carries an url: from there the parcours walks the screen the user has been sent to, highlighting the button or the field they are meant to use next - one they click themselves, which brings the panel back on that very step (see ConfigBundle's assets/js/guided-project.js)
+// Guided projects in the 5000 block, only the first step carrying a url, the user's own clicks then walking the screens
 class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
 {
     protected const string TRANSLATION_DOMAIN = 'gallery';
@@ -80,7 +80,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
     {
         return self::project('gallery_medias_arrangement', 5020, $this->roleNeeded(), [
             ['key' => 'open', 'url' => $this->indexUrl()],
-            // The gallery that can be filled and not simply the first row: the automatic one carries neither the upload zone nor the handles the next steps point at, and is told apart by the very action it does not offer (see GalleryCategoryCrudController's "uploadMedias")
+            // Picks a fillable gallery rather than the first row, automatic ones lacking the upload zone, told apart by "uploadMedias"
             ['key' => 'edit', 'highlight' => 'tr:has(.action-uploadMedias) .action-edit'],
             ['key' => 'upload', 'highlight' => '[data-gallery-upload-medias]'],
             ['key' => 'sort', 'highlight' => '[data-gallery-media-sort-handle]'],
@@ -123,7 +123,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // A gallery is translated once it is composed: the parcours opens its first language screen from the list, the tabs moving between the others - a photograph being translated from its own screen the same way (see ContentLocaleCrudTrait)
+    // Translation parcours opens the first language screen from the list, tabs moving between languages
     private function translationProject(): array
     {
         return self::project('gallery_translation', 5035, $this->roleNeeded(), [
@@ -140,7 +140,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // Nothing is lost in one click any more: a gallery put aside stays whole, and the way back is on the same screen - the parcours stops before the permanent deletion, which is held one role higher and would highlight a button an editor never sees
+    // Stops before permanent deletion, which needs a higher role an editor never sees
     private function trashProject(): array
     {
         return self::project('gallery_trash', 5040, $this->roleNeeded(), [
@@ -204,7 +204,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // What an admin actually does with an order, the rest being written by the checkout and by the lab: the screen offers neither creation nor edition (see GalleryPrintOrderCrudController::configureActions), so the parcours walks the two actions carried by a row
+    // Orders allow neither creation nor edition, so the parcours walks the two row actions
     private function printOrderProject(): array
     {
         return self::project('gallery_print_order', 5075, $this->roleNeeded(), [
@@ -241,7 +241,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
         ]);
     }
 
-    // The role every gallery management screen sits behind, the same ConfigBundle entry its controllers read (see GalleryCategoryCrudController) - a parcours walking screens the user can't open reads as a broken one
+    // Same ConfigBundle role entry the controllers read, so the parcours never walks screens the user cannot open
     private function roleNeeded(): string
     {
         return (string) $this->configService->get('site-role-editor');
@@ -253,7 +253,7 @@ class GalleryGuidedProjectProvider extends AbstractGuidedProjectProvider
         return $this->crudIndexUrl(GalleryCategoryCrudController::class);
     }
 
-    // The contact sheet of the whole library, the one screen reading across the galleries - carrying no category, which is what tells it apart from a gallery's own listing (see GalleryMediaCrudController::index)
+    // Library contact sheet across galleries, told apart from a gallery listing by carrying no category
     private function mediaIndexUrl(): string
     {
         return $this->crudIndexUrl(GalleryMediaCrudController::class);

@@ -21,15 +21,7 @@ use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-/**
- * Asks each lab where the orders it is holding now stand.
- *
- * The callbacks are what usually move an order along, and this is what makes them optional: a callback posted while the
- * site was down, a lab that posts none, a printer with no api at all. Without it, one lost request leaves a customer's
- * order reading "sent" for ever and their shipping notice never leaves.
- *
- * Writes nothing itself - the states go through GalleryPrintOrderTracker, exactly as a callback's do.
- */
+// Asks each lab where its held orders stand, so a lost or missing callback cannot leave an order "sent" forever; writes go through GalleryPrintOrderTracker
 #[AsCommand(
     name: 'c975l:gallery:print:sync',
     description: 'Ask the labs about the print orders they are holding, and move the ones that have shipped'

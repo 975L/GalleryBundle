@@ -94,19 +94,19 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-// The gallery feature's first EasyAdmin menu entry (see this bundle's own MenuProvider), the library's contact sheet sitting next to it, mounted on /gallery rather than the /gallery-category the class name would give: a site's galleries are its categories, so this screen is the gallery, and it lists the categories alone, a category's medias being shown on its edit screen (see GalleryMediaCrudController, whose own index reads the library across every gallery instead)
+// First EasyAdmin menu entry of the gallery, mounted on /gallery as a site's galleries are its categories, listing categories only
 #[AdminRoute(path: '/gallery', name: 'gallery')]
 class GalleryCategoryCrudController extends AbstractCrudController
 {
     use ContentLocaleCrudTrait;
     use TrashBatchDeleteTrait;
 
-    // Also the token ids the edit template renders in its selection form (see gallery_category_edit.html.twig), which posts to deleteMedias(), editMedias() or saveMediasLayout() depending on the button pressed - one token each, an html form holding a single "_token" field that they would otherwise share
+    // Token ids the edit template renders in its selection form, one per action since an html form holds a single "_token"
     public const DELETE_MEDIAS_CSRF_TOKEN = 'gallery_media_delete_selection';
     public const EDIT_MEDIAS_CSRF_TOKEN = 'gallery_media_edit_selection';
     public const MEDIAS_LAYOUT_CSRF_TOKEN = 'gallery_medias_layout';
 
-    // The two actions of the trash are reached by a GET, so their token travels in the url the row buttons carry (see restoreAction() and deletePermanentlyAction()) - a confirmation modal only holds a click back, never a request forged elsewhere
+    // Both trash actions are GET requests, so the token travels in the row button url, a confirmation modal not preventing a forged request
     public const RESTORE_CSRF_TOKEN = 'gallery_category_restore';
     public const DELETE_PERMANENTLY_CSRF_TOKEN = 'gallery_category_delete_permanently';
 
@@ -144,13 +144,13 @@ class GalleryCategoryCrudController extends AbstractCrudController
     ) {
     }
 
-    // Whether the index is currently showing the trash rather than the galleries - read from the query string, the same switch SiteBundle's PageCrudController uses, so one screen serves both lists instead of a second controller mirroring this one
+    // Whether the index shows the trash, read from the query string with the same switch as SiteBundle's PageCrudController
     private function isTrash(): bool
     {
         return (bool) $this->requestStack->getCurrentRequest()?->query->get('trash');
     }
 
-    // The medias' own trash, on a category's edit screen, under a parameter of its own: it shares the controller with the index above, and one name for the two would have the edit screen's trash strip the index of its actions
+    // The medias' trash on a category's edit screen, under its own parameter so it does not strip the index of its actions
     private function isMediasTrash(): bool
     {
         return (bool) $this->requestStack->getCurrentRequest()?->query->get('mediasTrash');
@@ -161,7 +161,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return GalleryCategory::class;
     }
 
-    // The role every gallery management screen sits behind, ConfigBundle's own entry rather than a constant - a site decides who edits its galleries, and it is the same role the public pages offer their edit button to (see gallery/media.html.twig)
+    // Role guarding every gallery management screen, a ConfigBundle entry so the site decides who edits, also used by the public edit button
     private function roleNeeded(): string
     {
         return (string) $this->configService->get('site-role-editor');
@@ -195,7 +195,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             ->linkToCrudAction('exportSelection'));
         $actions->setPermission('exportSelection', $this->roleNeeded());
 
-        // Medias are only ever added from the category they belong to (NEW is disabled on GalleryMediaCrudController, whose contact sheet reads the library and never feeds it), so this link carries the category and the upload screen shows it unchangeable; icon-only among the index's row buttons and rendered down with the medias on the edit screen rather than in the toolbar, where it would sit above the blocks collection (see configureResponseParameters and gallery_category_edit.html.twig); never on the automatic gallery, which displays medias it doesn't hold
+        // Medias are only added from their category, so this link carries it; never offered on the automatic gallery, which holds no medias
         $uploadMediasAction = Action::new('uploadMedias', t('label.gallery_upload_medias', [], 'gallery'), 'fas fa-upload')
             ->linkToUrl(fn (GalleryCategory $category): string => $this->uploadMediasUrl($category))
             ->displayIf(static fn (GalleryCategory $category): bool => !$category->isAutomatic());
@@ -205,8 +205,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         ));
         $actions->setPermission('uploadMedias', $this->roleNeeded());
 
-        // Opens the category on the public site, in a new tab - the same action a Page carries in SiteBundle, a category being what a gallery url points at. No preview twin: a category has nothing to publish, it is online the moment it exists
-        // The route takes the slug alone, its prefix being filled from the request context (see GalleryRoutePrefixListener)
+        // Opens the category on the public site in a new tab, with no preview since a category is online as soon as it exists
         $viewOnSiteAction = Action::new('viewOnSite', t('action.view_on_site', [], 'gallery'), 'fa fa-external-link-alt')
             ->linkToUrl(fn (GalleryCategory $category): string => $this->generateUrl('gallery_category', ['category' => $category->getSlug()]))
             ->setHtmlAttributes(['target' => '_blank']);
@@ -216,7 +215,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         $cancelAction = Action::new('cancel', $this->translator->trans('action.cancel', [], 'EasyAdminBundle'), 'fa fa-times')
             ->linkToCrudAction(Action::INDEX);
 
-        // In the trash a category is off the site and takes no upload, so the two actions that assume the opposite go away and the two that only make sense there appear. "exportSelection" deliberately stays: exporting a category out of the trash, files and all, is how it is carried to another site or kept aside before it is dropped for good
+        // In the trash, upload and view actions give way to restore and delete, while "exportSelection" stays to keep or move a category before deletion
         if ($this->isTrash()) {
             $actions
                 ->add(Crud::PAGE_INDEX, $this->restoreAction())
@@ -224,7 +223,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ->setPermission('restore', $this->roleNeeded())
                 // The only irreversible action of the screen, held one role higher than the rest of the gallery - same split as SiteBundle's own deletePermanently()
                 ->setPermission('deletePermanently', (string) $this->configService->get('site-role-admin'))
-                // The batch "Delete" of the trash removes the selection for good (see deleteEntity), so it is held at the same role - shown to the admin alone, the row "Delete" being hidden on trashed rows below. DELETE itself is not disabled: EasyAdmin would take the batch action down with it, and the trash could only be emptied one row at a time
+                // Batch delete removes trashed items for good, so admin only; DELETE stays enabled since disabling it would also remove the batch action
                 ->setPermission(Action::BATCH_DELETE, (string) $this->configService->get('site-role-admin'))
                 ->disable(Action::NEW, 'uploadMedias', 'viewOnSite')
             ;
@@ -241,7 +240,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             ->add(Crud::PAGE_INDEX, $this->translateAction())
             ->add(Crud::PAGE_NEW, $cancelAction)
             ->add(Crud::PAGE_EDIT, $cancelAction)
-            // A gallery is dropped from its own screen as a media is from its (see GalleryMediaCrudController), rather than only from the row button one screen above - deleting it takes its medias and its heading blocks along, the association cascading
+            // A gallery is also deletable from its own screen, its medias and heading blocks going with it through the cascade
             ->add(Crud::PAGE_EDIT, Action::DELETE)
             ->update(Crud::PAGE_EDIT, Action::DELETE, fn (Action $action) => $action
                 // "delete" now only moves the category to the trash, so it says so - and the confirmation says what survives, which is everything
@@ -256,7 +255,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 $action,
                 $this->translator->trans('action.view_on_site', [], 'gallery'),
             ))
-            // The catch-all "Non classé" category must always exist as a fallback for medias uploaded without a real one picked (see GalleryCategoryRepository::findOrCreateUncategorized), and a trashed one is dropped by "Delete permanently" instead
+            // "Non classé" must always exist as the upload fallback, and a trashed category is removed by "Delete permanently" instead
             ->update(Crud::PAGE_INDEX, Action::DELETE, fn (Action $action) => EasyAdminActionHelper::toIconOnly(
                 $action
                     ->setLabel(t('action.move_to_trash', [], 'config'))
@@ -268,7 +267,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             ->disable(Action::DETAIL)
         ;
 
-        // The batch "Delete" runs deleteEntity() below, which trashes from the galleries and removes for good from the trash - worded for each, EasyAdmin's own "Delete" saying neither, and posted from the trash with "trash=1" so deleteEntity() still knows which screen asked
+        // Batch delete trashes from the galleries and removes for good from the trash, so each is worded accordingly and the trash posts "trash=1"
         return EasyAdminActionHelper::trashBatchDelete($actions, $this->isTrash(), $this->adminUrlGenerator);
     }
 
@@ -293,8 +292,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             ->createAsGlobalAction();
     }
 
-    // Puts a category back on the site, its medias and files never having moved - only shown once already in the trash
-    // Built as a url rather than linked to the crud action, so the csrf token the action checks travels with it
+    // Restores a trashed category, medias and files never having moved, through a built url so the checked csrf token travels with it
     private function restoreAction(): Action
     {
         return EasyAdminActionHelper::toIconOnly(
@@ -355,7 +353,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         FieldCollection $fields,
         FilterCollection $filters,
     ): QueryBuilder {
-        // The automatic galleries are written here, before the listing reads its rows, so an admin opening his galleries simply finds them among the others - nobody creates them, and nothing else on this screen has to know they are special (see GalleryAutomaticProvider)
+        // Automatic galleries are written before the listing reads its rows, so admins find them without creating them
         $this->automaticProvider->ensureCategories();
 
         return parent::createIndexQueryBuilder($searchDto, $entityDto, $fields, $filters)
@@ -364,19 +362,19 @@ class GalleryCategoryCrudController extends AbstractCrudController
         ;
     }
 
-    // Move to trash: flags the category and nothing else. Its medias keep their own flag untouched, so restoring it gives back exactly the ones that were showing, and the cascade on GalleryCategory::$medias is never reached - which is what leaves every file on disk. From the trash, the batch "Delete" removes it for good instead
+    // Flags only the category as trashed, medias untouched so restore is exact and no cascade removes files; from the trash, batch delete is definitive
     #[\Override]
     public function deleteEntity(EntityManagerInterface $entityManager, mixed $entityInstance): void
     {
         if ($entityInstance instanceof GalleryCategory) {
-            // "Non classé" is the fallback of every upload and stays on the site whatever reaches it - a batch of the list, where its row button is hidden, or one of the trash should an import have flagged it - and the admin is told why
+            // "Non classé" is the upload fallback and stays on the site whatever reaches it, the admin being told why
             if ($entityInstance->isUncategorized()) {
                 $this->addFlash('warning', $this->translator->trans('flash.gallery_category_uncategorized_kept', [], 'gallery'));
 
                 return;
             }
 
-            // The screen says which of the two was asked, the category's own flag only guarding against a stale view: a batch posted twice from the galleries must never reach the removal for good, nor one restored meanwhile
+            // The screen says which deletion was asked, the category flag only guarding against a stale view such as a batch posted twice
             if ($this->isTrash()) {
                 if (!$entityInstance->isDeleted()) {
                     return;
@@ -454,7 +452,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         );
     }
 
-    // The creation form carries files (see configureFields), so it meets post_max_size just as the upload screen does - php having dropped the request, the category wouldn't be created and the screen would redisplay itself blank and silent (see UploadLimits::isTruncatedRequest)
+    // The creation form carries files, so past post_max_size php drops the request and the screen would redisplay blank without this check
     #[\Override]
     public function new(AdminContext $context): KeyValueStore | Response
     {
@@ -475,8 +473,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->addMediaBatch($this->addSlugNormalizer(parent::createNewFormBuilder($entityDto, $formOptions, $context)));
     }
 
-    // The files picked on the creation form become the category's medias right away, saved with it by the cascade on GalleryCategory::$medias - a category is created to hold medias, and saving an empty one only to reach the upload screen afterwards is a step for nothing
-    // Nothing is persisted here: an invalid form is redisplayed and the medias built go no further than the instance it holds, EasyAdmin only ever saving a form it found valid
+    // Files picked at creation become the category's medias, saved by cascade and not persisted here, so an invalid form leaves nothing
     private function addMediaBatch(FormBuilderInterface $formBuilder): FormBuilderInterface
     {
         $formBuilder->addEventListener(FormEvents::POST_SUBMIT, function (FormEvent $event): void {
@@ -503,8 +500,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $formBuilder;
     }
 
-    // Normalizes the submitted slug before validation instead of at persist time, so the unique check (see GalleryCategory) sees the exact value that would be stored - an admin typing "Photos !" must be told the slug is taken, not hit the database unique constraint
-    // A renamed category also gets its slug rebuilt from its new title, which is what the "title-confirm" warning announces (see configureFields) and what updateEntity() then redirects the old url to - EasyAdmin's SlugField only follows its target field client-side while the slug is still empty (see its field-slug.js), so on an edit form nothing ever resyncs it
+    // Normalizes the slug before validation so the unique check sees the stored value, and rebuilds it on rename since EasyAdmin never resyncs a filled slug
     private function addSlugNormalizer(FormBuilderInterface $formBuilder): FormBuilderInterface
     {
         $formBuilder->addEventListener(FormEvents::PRE_SUBMIT, function (FormEvent $event): void {
@@ -530,7 +526,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $formBuilder;
     }
 
-    // Removing the very last block leaves nothing submitted at all for "blocks" (an HTML form can't represent an empty array, only an absent key), which has to be normalized to [] here or Symfony skips add/remove handling entirely for the whole field - same listener as SiteBundle's PageCrudController, minus its max_input_vars guard: a category holds a heading, not a whole page's worth of blocks
+    // Removing the last block submits no "blocks" key at all, so it is normalized to [] or Symfony would skip add/remove handling
     #[\Override]
     public function createEditFormBuilder(EntityDto $entityDto, KeyValueStore $formOptions, AdminContext $context): FormBuilderInterface
     {
@@ -568,8 +564,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $formBuilder;
     }
 
-    // Created category - a slug freed by an earlier deletion is still answering 410 Gone (see deleteEntity), and RedirectSubscriber runs before the router: the page would exist while its url kept saying it doesn't
-    // Its wildcard goes too, that row covering every media url below the slug, and so does the url of each media the creation form brought along (see addMediaBatch)
+    // A slug freed by deletion still answers 410 before routing, so the redirect rows of the new category and its medias are removed
     #[\Override]
     public function persistEntity(EntityManagerInterface $entityManager, object $entityInstance): void
     {
@@ -589,7 +584,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         parent::persistEntity($entityManager, $entityInstance);
     }
 
-    // Updated category - a rename moves its public url (see addSlugNormalizer), so the old one is redirected to the new one rather than left to 404 on every link and search result already pointing at it, exactly as SiteBundle's PageCrudController does for a page
+    // A rename moves the public url, so the old one is redirected to the new one, as SiteBundle does for a page
     #[\Override]
     public function updateEntity(EntityManagerInterface $entityManager, object $entityInstance): void
     {
@@ -602,7 +597,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         parent::updateEntity($entityManager, $entityInstance);
     }
 
-    // What this site adds to a gallery and no other site has, rendered from the form type it declares - a site declaring none gets no field at all (see c975L\GalleryBundle\Contract\GalleryCustomizationProviderInterface)
+    // The site's own gallery fields, rendered from its declared form type, none if it declares none
     /** @return list<GalleryDataField> */
     private function dataFields(): array
     {
@@ -622,7 +617,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
     #[\Override]
     public function configureFields(string $pageName): iterable
     {
-        // The very same edit screen, opened on another language: what that language says of this row, and nothing else. A file, a slug, a size, a price and the credits are the same in every language and are written on the screen the row was written on (see ContentLocaleScreen)
+        // Same edit screen in another language, only its translatable texts, files, slugs, sizes, prices and credits being shared by all languages
         $contentLocale = Crud::PAGE_EDIT === $pageName ? $this->contentLocale() : null;
         if (null !== $contentLocale) {
             return $this->translationFields($contentLocale);
@@ -663,8 +658,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ->onlyOnIndex()
                 ->setTemplatePath('@c975LGallery/management/_gallery_category_thumbnail.html.twig'),
 
-            // Renaming a category rebuilds its slug (see addSlugNormalizer), so its public url changes - the admin is asked to confirm before the field takes a single keystroke, through UiBundle's "title-confirm" controller
-            // Left out of the creation form: the modal it reuses is only rendered on the edit/index/detail pages, and a category being created has no url to preserve yet
+            // Renaming changes the public url, so "title-confirm" asks before the field can be typed, except on creation where no modal or url exists
             TextField::new('title')
                 ->setLabel(t('label.title', [], 'gallery'))
                 ->setRequired(true)
@@ -674,7 +668,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                     'data-title-confirm-message-value' => $this->translator->trans('confirm.title_change', [], 'gallery'),
                 ]),
 
-            // Read at render time from GalleryCategory::getMediasCount(), once configureResponseParameters() has handed each category its summary, so there is no column to sort on; named after no property, or EasyAdmin reading it while building the rows would load every category's medias, one query each
+            // Read at render from getMediasCount(), named after no property or EasyAdmin would load every category's medias, one query each
             Field::new('mediasTotal')
                 ->setLabel(t('label.gallery_medias', [], 'gallery'))
                 ->setSortable(false)
@@ -687,16 +681,14 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ->setRequired(true)
                 ->setHelp(t('label.slug_help', [], 'gallery')),
 
-            // TrixEditorType rather than EasyAdmin's own TextEditorField: it is the editor every other rich-text field of the ecosystem uses (see UiBundle's block form types), and its widget is where the rephrase button is wired - EasyAdmin's own renders through a different form block, which would leave this field the only one without it
-            // Labelled from ConfigBundle's own 'config' domain, the very key SiteBundle's PageCrudController reads: the field plays the same role on a category as on a page, and an admin meets it under one name across the back office
+            // TrixEditorType like other rich text fields, since the rephrase button is wired to its widget, labelled from the 'config' domain like pages
             TextareaField::new('summarySocialNetwork')
                 ->setLabel(t('label.summary_social_network', [], 'config'))
                 ->setHelp(t('label.gallery_summary_social_network_help', [], 'gallery'))
                 ->setFormType(TrixEditorType::class)
                 ->hideOnIndex(),
 
-            // Kept on the index, where EasyAdmin draws it as a switch saving on the spot: taking a gallery off the site is an answer to something happening now, and reading the listing is where an admin sees which ones are masked
-            // Offered at creation too, a gallery being filled long before it is shown - the medias uploaded into it are then public the day the switch is turned back, with nothing to go through one by one
+            // Kept on the index as an instant switch to mask a gallery, and offered at creation so it can be filled before being shown
             BooleanField::new('hidden')
                 ->setLabel(t('label.gallery_category_hidden', [], 'gallery'))
                 ->setHelp(t('help.gallery_category_hidden', [], 'gallery')),
@@ -715,8 +707,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
     private function batchFields(): array
     {
         return [
-            // The same batch as the upload screen's, offered at creation time so a category can be filled in one go (see createNewFormBuilder for where the files become medias, and GalleryMediaBatchUploadType for the screen that adds them to a category that already exists)
-            // Unmapped: a category has no files of its own, and the medias they become are built from them afterwards
+            // Unmapped batch of files offered at creation, turned into medias in createNewFormBuilder, as a category has no files of its own
             Field::new('files')
                 ->setLabel(t('label.gallery_files', [], 'gallery'))
                 ->setHelp($this->translator->trans('label.gallery_batch_files_help', [
@@ -738,7 +729,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ])
                 ->onlyWhenCreating(),
 
-            // Seeds the title of every media of the batch, numbered from where the category leaves off (see GalleryMediaFactory) - same field as the upload screen's, a category being filled the same way whichever screen does it
+            // Seeds the title of every batch media, numbered from where the category leaves off, as on the upload screen
             Field::new('titleRoot')
                 ->setLabel(t('label.gallery_title_root', [], 'gallery'))
                 ->setHelp(t('label.gallery_batch_title_root_help', [], 'gallery'))
@@ -801,7 +792,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 ->setFormTypeOptions([
                     'mapped' => false,
                     'required' => false,
-                    // t() rather than the key alone: "choice_translation_domain" only covers the choices, the placeholder being translated in the form's own domain - EasyAdmin's here, where the key does not exist. A TranslatableMessage carries the domain with it, whatever the form is rendered in
+                    // t() so the placeholder carries its domain: "choice_translation_domain" covers only choices, and the key does not exist in EasyAdmin's domain
                     'placeholder' => t('label.gallery_watermark_position_default', [], 'gallery'),
                     'choice_translation_domain' => 'gallery',
                     'choices' => [
@@ -815,8 +806,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         ];
     }
 
-    // The category's medias are listed under its edit form (see gallery_category_edit.html.twig), each thumbnail opening the media edit screen - the urls are built here rather than in the template, which would otherwise have to name the media CRUD controller by its fqcn
-    // Each carries its category, which is what sends the admin back to this very screen once the media is saved or deleted (see GalleryMediaCrudController::index())
+    // Edit urls of the category's medias are built here, carrying the category so saving or deleting returns to this screen
     #[\Override]
     public function configureResponseParameters(KeyValueStore $responseParameters): KeyValueStore
     {
@@ -859,7 +849,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             // The automatic gallery takes no upload, holds no trash and arranges nothing: its medias belong to other categories, which is where each of them is added, trashed and ordered
             if ($category->isAutomatic()) {
                 $responseParameters->set('medias_automatic', true);
-                // Cut into the days it was read as, for the gallery of the last additions alone: what an admin credits or downloads in one go is an upload session, and a heading per day is what tells one from the next. The prints are not an upload session, and are listed as one grid
+                // The last additions gallery alone is grouped by day, one heading per upload session, the prints being listed as one grid
                 $responseParameters->set('medias_by_day', GalleryCategory::AUTOMATIC_LATEST === $category->getAutomaticKind()
                     ? $this->latestProvider->getMediasByDay()
                     : []);
@@ -878,7 +868,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
 
             $responseParameters->set('medias', $medias);
 
-            // The likes drawn under each thumbnail, counted once for the whole grid by the very service the library's contact sheet asks (see GalleryMediaLikeCounter and GalleryMediaCrudController) - a photograph says the same thing on both screens
+            // Likes under each thumbnail, counted once for the whole grid by the same service as the library contact sheet
             $responseParameters->set('media_likes', $this->likeCounter->count($medias));
 
             // The galleries the medias toolbar offers to move a selection into - the same list the media's own edit form offers (see moveTarget), minus the one being looked at, which is where they already are
@@ -887,7 +877,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 static fn (GalleryCategory $target): bool => !$target->isAutomatic() && $target !== $category
             )));
 
-            // Built off the list the screen shows rather than off the category's own collection: on the automatic gallery the medias are other categories' - each is edited from here and comes back here once saved, the category the url carries being where the media CRUD sends the admin back to
+            // Built from the shown list, not the category's collection, as automatic gallery medias belong to others yet must return here once saved
             foreach ($medias as $media) {
                 $mediaEditUrls[$media->getId()] = $this->adminUrlGenerator
                     ->setController(GalleryMediaCrudController::class)
@@ -904,8 +894,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $responseParameters;
     }
 
-    // What a category's edit screen lists: the medias it holds, those of them in the trash, or the list it gathers when it is an automatic one
-    // The grid is handed its list rather than reading category.medias itself, that collection holding the trash too - and the three selection actions read the very same list back, so what is acted on is always what was shown (see selectedMedias)
+    // What the edit screen lists (held, trashed or automatic list), the selection actions reading the same list so they act on what was shown
     /** @return list<GalleryMedia> */
     private function mediasShown(GalleryCategory $category): array
     {
@@ -923,7 +912,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->galleryMediaRepository->findByCategory($category);
     }
 
-    // Moves the medias checked under the category's edit form (see gallery_category_edit.html.twig) to the trash - the media CRUD only ever handles one at a time, which is a screen per media for a batch an admin wants off the grid in one go. Only medias of the category the url carries are ever touched, whatever ids are posted, and none of their files is touched at all - they wait in the trash view of this very screen, which restores them or drops them for good. Their likes stay where they are: the trash is reversible, and a photo coming back has to find them (only GalleryTrash::purgeCategory() and purgeMedias() drop them)
+    // Moves checked medias of this category to the trash, files and likes kept since the trash is reversible
     #[AdminRoute('/{entityId}/delete-medias', options: ['methods' => ['POST']])]
     public function deleteMedias(AdminContext $context, Request $request, EntityManagerInterface $entityManager): Response
     {
@@ -971,7 +960,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->redirect($url);
     }
 
-    // Drops the checked medias for good, files included - the only path in this bundle that removes a media, GalleryMediaDerivativeCleanupListener running off the remove() below. Held at the admin role, the rest of the gallery sitting at the editor's
+    // Permanently removes the checked medias and files, the only path in this bundle doing so, held at the admin role
     #[AdminRoute('/{entityId}/delete-medias-permanently', options: ['methods' => ['POST']])]
     public function deleteMediasPermanently(AdminContext $context, Request $request, EntityManagerInterface $entityManager): Response
     {
@@ -1013,9 +1002,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return [$category, $trash ? $url->set('mediasTrash', 1)->generateUrl() : $url->generateUrl()];
     }
 
-    // Applies one field to every media checked under the category's edit form (see gallery_category_edit.html.twig) - the same credits line, or the same "rights reserved" state, typed once instead of opened media by media
-    // The field applied is the one the button pressed names, a submit button posting its own name/value alone: the controls of the other buttons travel with it and are simply left unread
-    // Only medias of the category the url carries are ever touched, whatever ids are posted, exactly as deleteMedias() does
+    // Applies the field named by the pressed button to all checked medias of this category, the other toolbar controls being ignored
     #[AdminRoute('/{entityId}/edit-medias', options: ['methods' => ['POST']])]
     public function editMedias(AdminContext $context, Request $request, EntityManagerInterface $entityManager): Response
     {
@@ -1038,7 +1025,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             return $this->redirect($url);
         }
 
-        // An empty credits box clears the credits rather than being ignored, as an unchecked box unsets the rights - the field is applied as the toolbar shows it, which is also the only way to blank it on a whole selection
+        // An empty credits box clears the credits and an unchecked box unsets the rights, the only way to blank them on a whole selection
         $credits = $request->request->getString('credits') ?: null;
         if (!$this->fitsColumn($credits, 255)) {
             return $this->redirect($url);
@@ -1050,7 +1037,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
                 'credits' => $media->setCredits($credits),
                 'rightsReserved' => $media->setRightsReserved($request->request->getBoolean('rightsReserved')),
                 'hidden' => $media->setHidden($request->request->getBoolean('hidden')),
-                // Marks a whole selection as sellable, which is how a hundred photographs are put on sale without opening each one - the sizes each is actually offered are worked out from its own file (see GalleryPrintService::getOffers)
+                // Marks a whole selection as sellable, offered sizes being worked out from each file (GalleryPrintService::getOffers)
                 default => $media->setPrintable($request->request->getBoolean('printable')),
             };
         }
@@ -1063,9 +1050,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->redirect($url);
     }
 
-    // Moves the checked medias into another gallery, everything they carry following them (see GalleryMediaMover): the files into the directory that gallery is stored under, the old media pages into redirects, and the ranks of both galleries closing behind and opening in front
-    // The title root is optional and works exactly as the upload screen's: left empty the medias keep the titles they had, filled they are renumbered from where the arrival gallery leaves off - "Voitures 12" becoming "Volvo 3" without a single url moving, a slug never following a title in this bundle
-    // Only medias of the category the url carries are ever touched, whatever ids are posted, exactly as deleteMedias() does - the gallery each of them actually belongs to being the one renumbered, so the automatic gallery files a photo into the right place from the list of the last additions
+    // Moves the checked medias of this category into another gallery (see GalleryMediaMover), renumbering the titles only when a title root is given
     #[AdminRoute('/{entityId}/move-medias', options: ['methods' => ['POST']])]
     public function moveMedias(AdminContext $context, Request $request, EntityManagerInterface $entityManager): Response
     {
@@ -1107,8 +1092,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $this->redirect($url);
     }
 
-    // The gallery a selection may be moved into: an existing one, or one created on the spot under the title the toolbar's box carries, the select's "new gallery" entry being what asks for it
-    // Nothing is preselected in that select, so an empty value is the admin not having chosen yet rather than a malformed request, and both meet the same refusal - the flash is raised here and by createMoveTarget(), so the caller has only the redirect left to do
+    // Destination gallery, existing or created from the toolbar title; nothing is preselected, so an empty choice is refused with a flash
     private function moveTarget(EntityManagerInterface $entityManager, Request $request): ?GalleryCategory
     {
         $posted = $request->request->getString('targetCategory');
@@ -1124,7 +1108,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $target;
     }
 
-    // One that actually holds medias of its own, and not one in the trash - the very filter the media's own edit form offers on its category field (see GalleryMediaCrudController::configureFields), a media moved to either would disappear from every grid
+    // Only categories holding their own medias and not trashed, as a media moved elsewhere would vanish from every grid
     private function existingMoveTarget(int $id): ?GalleryCategory
     {
         $target = $id > 0 ? $this->galleryCategoryRepository->find($id) : null;
@@ -1132,9 +1116,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $target instanceof GalleryCategory && !$target->isAutomatic() && !$target->isDeleted() ? $target : null;
     }
 
-    // The gallery created on the spot, so filing photographs somewhere new doesn't mean leaving the screen, creating a category and coming back to a selection that is gone
-    // The slug is built from the title exactly as the category form builds it (see addSlugNormalizer), and a collision is refused rather than suffixed: a category's slug is its natural key (see GalleryCategory), and the admin is told the name is taken
-    // Persisted here and left to the caller's own flush, which is the one that writes the moved medias too - a creation going through while the move fails would leave an empty gallery behind
+    // Creates the destination gallery, refusing a slug collision since the slug is its natural key, and persists it for the caller's flush
     private function createMoveTarget(EntityManagerInterface $entityManager, string $title): ?GalleryCategory
     {
         $title = trim($title);
@@ -1179,9 +1161,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return false;
     }
 
-    // Hands the files of the checked medias back as one zip - their high resolution version, or the untouched originals kept at upload, the button pressed naming which (see GalleryMediaArchiver)
-    // The one way to get those files back without an ssh session: the highres is public but linked nowhere as a file, and the original sits outside public/ altogether. Both are read-only here, which is why this sits at the editor's role like the rest of the screen rather than at the admin's
-    // Only medias of the category the url carries are ever read, whatever ids are posted, exactly as deleteMedias() does - offered from the grid and from the trash alike, which is why it is the one selection action not filtering on the trash state
+    // Zips the checked medias' highres or originals, read only, hence editor role, and offered from both grid and trash
     #[AdminRoute('/{entityId}/download-medias', options: ['methods' => ['POST']])]
     public function downloadMedias(AdminContext $context, Request $request): Response
     {
@@ -1194,13 +1174,13 @@ class GalleryCategoryCrudController extends AbstractCrudController
             return $this->redirect($url);
         }
 
-        // The trash state is left out of the filter here, unlike everywhere else on this screen: it is what keeps a selection posted from the grid away from the permanent deletion, where reading a file is the same act whether the photo is online or waiting to be dropped - and getting the originals back is most wanted precisely before dropping them
+        // No trash filter here: reading files is harmless either way, and originals are most wanted before dropping them
         $medias = $this->selectedMedias($category, $request);
         if ($medias->isEmpty()) {
             return $this->redirect($url);
         }
 
-        // Weighed before a single byte is written: a whole gallery of originals is tens of gigabytes, which no browser download and no temporary directory should be asked to carry - refused with its own size stated, never handed over truncated
+        // Weighed before writing anything: a too large selection is refused with its size, never truncated
         $weight = $this->galleryMediaArchiver->weigh($medias, $variant);
         if ($weight > GalleryMediaArchiver::MAX_TOTAL_BYTES) {
             $this->addFlash('danger', $this->translator->trans('label.gallery_medias_download_too_large', [
@@ -1211,7 +1191,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             return $this->redirect($url);
         }
 
-        // The archive is refused rather than truncated, so a temporary directory that would not take it, or a disk that filled up mid write, says so on its own flash - an admin reading "nothing to download" would go looking at the wrong place
+        // A write failure (full disk) gets its own message rather than "nothing to download"
         try {
             $archive = $this->galleryMediaArchiver->archive($medias, $variant, (string) $category->getSlug());
         } catch (\RuntimeException) {
@@ -1236,13 +1216,12 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return (int) round($bytes / 1048576);
     }
 
-    // The checked medias, kept to those the category actually holds - a posted id belonging to another category is simply dropped
-    // The trash state is part of the filter, the normal grid and the trash sharing one token: without it a selection posted from the normal screen would reach the permanent deletion, which the two-step trash exists to prevent
+    // Keeps only ids the category holds and matching the trash state, so the normal grid cannot reach permanent deletion with the shared token
     private function selectedMedias(GalleryCategory $category, Request $request, ?bool $deleted = null): Collection
     {
         $ids = array_map(static fn (mixed $id): int => \is_scalar($id) ? (int) $id : 0, $request->request->all('mediaIds'));
 
-        // An automatic gallery holds none of the medias it shows, so the selection is kept to the very list its screen listed - a media that has since left that list is simply dropped, exactly as an id belonging to another category is below
+        // An automatic gallery holds no medias, so the selection is restricted to the listed ones, others being dropped
         $medias = $category->isAutomatic()
             ? new ArrayCollection($this->automaticProvider->getMedias($category))
             : $category->getMedias();
@@ -1251,9 +1230,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             && (null === $deleted || $media->isDeleted() === $deleted));
     }
 
-    // Saves what the medias' grid lets an admin arrange, as it is arranged: their order, set by dragging the thumbnails around, and which of them the category is represented by - no cover picked means a random one, as the public components have always fallen back to (see components/Gallery/Category.html.twig)
-    // Called by gallery-media-sort.js rather than by a button of its own: the grid is not part of the edit form (an html form never nests in another), and nothing on the screen could have told an admin that the Save button above ignores it
-    // Only medias of the category the url carries are ever touched, whatever ids are posted, and an id belonging to another category simply leaves the cover on random rather than pointing the category at a media it doesn't hold
+    // Saves drag order and cover from the grid via gallery-media-sort.js, only for this category's medias, a foreign cover id leaving it random
     #[AdminRoute('/{entityId}/medias-layout', options: ['methods' => ['POST']])]
     public function saveMediasLayout(AdminContext $context, Request $request, EntityManagerInterface $entityManager): JsonResponse
     {
@@ -1277,7 +1254,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
             }
         }
 
-        // Renumbered from 0 following the order posted, rather than the values each media's own edit screen holds - the grid is what the admin arranged, and gaps left by a deleted media would otherwise never close
+        // Renumbers from 0 in posted order, so gaps left by deleted medias get closed
         $position = 0;
         foreach ($request->request->all('mediaOrder') as $id) {
             $media = $medias[\is_scalar($id) ? (int) $id : 0] ?? null;
@@ -1306,7 +1283,7 @@ class GalleryCategoryCrudController extends AbstractCrudController
         return $qrCodeGenerator->response($qrCodeGenerator->generate($url, new QrCodeOptions(size: 250, margin: 10)), $context->getRequest());
     }
 
-    // Exports the checked categories (with their gallery and medias, real files bundled in the archive) as a downloadable zip, meant to be re-uploaded elsewhere via ConfigBundle's ContentImportController (see GalleryImportProvider) - restricted to ROLE_ADMIN, see configureActions()
+    // Zips checked categories with medias and files for re-upload via ConfigBundle's ContentImportController, ROLE_ADMIN only
     #[AdminRoute]
     public function exportSelection(AdminContext $context, BatchActionDto $batchActionDto): Response
     {

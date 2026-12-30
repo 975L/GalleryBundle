@@ -17,7 +17,7 @@ use c975L\GalleryBundle\Model\PrintOffer;
 use c975L\PaymentBundle\Service\OfferSnippetBuilder;
 use c975L\UiBundle\Service\JsonLdBuilder;
 
-// Builds the schema.org graph a photograph's, a gallery's and the index's page publish as JSON-LD, out of the fields they already show: a photograph is an ImageObject (a video a VideoObject) carrying the four properties Google's "Licensable" badge is drawn from, and its prints a Product of their own (see buildPrint()).
+// Builds JSON-LD for photo, gallery and index pages: ImageObject or VideoObject with "Licensable" badge fields, prints as Product
 class GallerySnippetBuilder
 {
     // Shipping, returns and brand are PaymentBundle's settings, which the checkout of a print applies
@@ -27,7 +27,7 @@ class GallerySnippetBuilder
     ) {
     }
 
-    // The urls ($contentUrl, $thumbnailUrl, $url, $licenseUrl from config "gallery-license-url") come absolute from the caller. $printAvailable is the offer the page itself prints (see gallery_print_available()), handed over rather than asked again so the graph answers what the visitor is looking at
+    // Urls come absolute from the caller, and $printAvailable is the page's own offer, so the graph matches what is displayed
     public function buildMedia(GalleryMedia $media, ?string $contentUrl = null, ?string $thumbnailUrl = null, ?string $url = null, bool $printAvailable = false, ?string $embedUrl = null, ?string $licenseUrl = null): array
     {
         $contentUrl = trim((string) $contentUrl);
@@ -69,11 +69,8 @@ class GallerySnippetBuilder
         ]);
     }
 
-    /**
-     * The galleries a visitor picks from, as the list the index prints - the same shape a shop's catalogue page publishes.
-     *
-     * @param list<array{name: string, url: string}> $items
-     */
+    // The galleries a visitor picks from, as the list the index prints - the same shape a shop's catalogue page publishes.
+    /** @param list<array{name: string, url: string}> $items */
     public function buildIndex(array $items = []): array
     {
         $list = $this->itemList($items);
@@ -150,7 +147,7 @@ class GallerySnippetBuilder
             'creator' => $this->creator($media),
             'creditText' => trim((string) $media->getCredits()),
             'copyrightNotice' => $this->copyrightNotice($media),
-            // The licence of the gallery the photograph is filed in (a Creative Commons deed, or the site's page when all rights are reserved), and where more is acquired: this very page when a print is ordered on it (see print/_offer.html.twig), the site's page otherwise
+            // The gallery's licence, and where to acquire more: this page when a print can be ordered, else the site's page
             'license' => GalleryLicense::deedUrl($media->getCategory()?->getLicense() ?? GalleryLicense::RESERVED) ?? $licenseUrl,
             'acquireLicensePage' => $printAvailable ? trim((string) $url) : $licenseUrl,
         ];

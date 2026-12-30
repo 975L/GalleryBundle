@@ -19,8 +19,7 @@ use c975L\GalleryBundle\Repository\GalleryMediaRepository;
 use c975L\GalleryBundle\Routing\GalleryRoutePrefix;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Declares the gallery index, its categories and every media page (public/sitemap-gallery.xml) - GalleryBundle's contribution to the site's sitemap-index.xml, written by ConfigBundle's SitemapWriter (c975l:sitemaps:create) with no command of its own to run
-// Monthly: these urls are health-checked too (ConfigBundle's DeclaredUrlsHealthCheckPass registers one provider per sitemap), and one declared url per media makes it by far the longest run - nothing like the handful of pages the weekly entry covers. A stale media page is also nothing like a product page going down
+// Declares index, categories and media pages in sitemap-gallery.xml, monthly since these urls are health checked and numerous
 #[AsHealthCheck(frequency: AsHealthCheck::FREQUENCY_MONTHLY)]
 class GallerySitemapProvider implements SitemapProviderInterface
 {
@@ -29,7 +28,7 @@ class GallerySitemapProvider implements SitemapProviderInterface
         private readonly GalleryCategoryRepository $galleryCategoryRepository,
         private readonly GalleryMediaRepository $galleryMediaRepository,
         private readonly TranslatorInterface $translator,
-        // The very service the routes match on, rather than a second hard-coded "/gallery" that a site renaming its prefix would leave behind in the sitemap. Built here instead of through the router: the command runs in cli, where there is no request to carry the prefix into the generator (see GalleryRoutePrefixListener)
+        // Uses the routes' prefix service, built without the router since in cli no request carries the prefix
         private readonly GalleryRoutePrefix $routePrefix,
     ) {
     }
@@ -48,7 +47,7 @@ class GallerySitemapProvider implements SitemapProviderInterface
             return [];
         }
 
-        // "title" is what ConfigBundle's SeoFilesWriter builds public/llms.txt from, the sitemap itself ignoring it. Only the index and the categories carry one: an untitled url is skipped there, and listing one line per media would turn llms.txt into a Markdown sitemap, which the format isn't
+        // "title" feeds llms.txt, only index and categories having one so it does not become a sitemap
         $urls = [[
             'loc' => $urlRoot . '/' . $this->routePrefix->get(),
             'lastmod' => date('Y-m-d'),
@@ -64,7 +63,7 @@ class GallerySitemapProvider implements SitemapProviderInterface
         return $urls;
     }
 
-    // A category and the medias it holds - a media has a page of its own (/{prefix}/{category}/{slug}), which is what an image search actually lands on, so each is declared rather than left to be discovered from its category page alone
+    // A category and its medias are each declared, image search landing on the media pages
     private function getCategoryUrls(string $urlRoot, GalleryCategory $category): array
     {
         $categoryUrl = $urlRoot . '/' . $this->routePrefix->get() . '/' . $category->getSlug();

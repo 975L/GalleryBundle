@@ -3,7 +3,7 @@
 {% block main %}
     <p>{{ ('label.info_gallery_category'|trans({}, 'gallery')) }}</p>
 
-    {# Wraps the form rather than being carried by it: the alert the check writes into has to sit within the controller's scope, and EasyAdmin renders the form as a whole (see the "files" field in GalleryCategoryCrudController for the input it watches) #}
+    {# Wraps the whole form so the alert the check writes sits within the controller's scope #}
     <div data-controller="gallery-upload-limits"
         data-gallery-upload-limits-max-files-value="{{ upload_limits.maxFiles }}"
         data-gallery-upload-limits-max-file-size-value="{{ upload_limits.maxFileSize }}"

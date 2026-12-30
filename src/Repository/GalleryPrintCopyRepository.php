@@ -40,7 +40,7 @@ class GalleryPrintCopyRepository extends ServiceEntityRepository
         ;
     }
 
-    // Claims the lowest unsold number of an edition for an order in one UPDATE, or returns null when none is left: the database decides between two payments settling at once, and the snapshot travels in the same statement, which runs inside the caller's transaction (see PaymentBundle's BasketService::deliver)
+    // Atomically claims the lowest unsold edition number with its snapshot in one UPDATE, in the caller's transaction, or null
     public function claimNumber(GalleryMedia $media, GalleryPrintOrder $order, PrintCopySnapshot $snapshot): ?GalleryPrintCopy
     {
         // Drawn before the statement, so the row it wins can be read back by it
@@ -77,7 +77,7 @@ class GalleryPrintCopyRepository extends ServiceEntityRepository
         return $copy;
     }
 
-    // Hands the numbers of an order back to its edition, blank again as they were before the sale, and answers how many were freed - an order refunded before it ever reached the lab (see GalleryPrintBasketItemProvider::onBasketRefunded)
+    // Releases an order's numbers back to the edition and returns the count, for refunds before the order reached the lab
     public function releaseNumbers(GalleryPrintOrder $order): int
     {
         return $this->getEntityManager()->getConnection()->executeStatement(
@@ -86,14 +86,8 @@ class GalleryPrintCopyRepository extends ServiceEntityRepository
         );
     }
 
-    /**
-     * Writes the rows of an edition, one per number, so there is something to claim from.
-     *
-     * Called when an admin turns a photograph into a limited edition. Never called twice for the same media: raising an
-     * announced edition is a forgery, and the unique constraint on (media, number) is what says so out loud.
-     *
-     * @return list<GalleryPrintCopy> the rows created, unflushed
-     */
+    // Writes one row per edition number when a photo becomes limited, never twice, the unique (media, number) constraint enforcing it
+    /** @return list<GalleryPrintCopy> the rows created, unflushed */
     public function openEdition(GalleryMedia $media, int $size): array
     {
         $manager = $this->getEntityManager();

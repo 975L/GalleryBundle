@@ -12,15 +12,13 @@ namespace c975L\GalleryBundle\Service;
 
 use Symfony\Component\HttpFoundation\Request;
 
-// What a bulk upload is actually allowed to carry. Three of the four ceilings are php's own, and php enforces them by truncating: past max_file_uploads the extra files are dropped without a word, past post_max_size the request arrives with nothing in it at all. Reading them here is what lets the upload screen state them up front and refuse a batch before sending it, rather than reporting a success over a third of the medias
-// The ini values are constructor arguments so a test can state them: left null, each reads the running php's own
+// Upload limits, as php silently truncates past them, stated up front; ini values injectable for tests
 class UploadLimits
 {
-    // This bundle's own ceiling per file, the one the validator enforces (see GalleryMediaBatchUploadType). Well above what a photograph weighs, php's upload_max_filesize being the limit that really bites
-    // In bytes rather than as "20M": Symfony's File constraint reads that shorthand as decimal (20,000,000) where php.ini reads it as binary (20,971,520), and the screen would then advertise a megabyte the validator refuses
+    // Per-file validator ceiling, in bytes since Symfony reads "20M" as decimal and php.ini as binary
     public const MAX_FILE_SIZE = 20 * 1024 ** 2;
 
-    // A ceiling of this bundle's own on the count too, php's max_file_uploads being generous on some hosts and silent on what a batch really costs: every media is decoded, resized three times and written back within the one request, so a hundred at a time is what stays under a shared host's time and memory limits. More than that is several uploads, which the category takes just as well
+    // Bundle cap on files per batch, as each is decoded and resized three times in one request on shared hosting
     public const MAX_FILES = 100;
 
     public function __construct(
@@ -45,13 +43,13 @@ class UploadLimits
         );
     }
 
-    // A video is not a photograph: MAX_FILE_SIZE is what keeps a batch of stills from taking a shared host down, and it would refuse any video worth uploading. What is left is php's own per-file ceiling, the one limit nothing here can raise - on a managed host it is what the hosting sets, and a video over it has to be uploaded some other way
+    // Videos skip MAX_FILE_SIZE, only php's per-file limit applying, which managed hosting sets
     public function getMaxVideoFileSize(): int
     {
         return $this->toBytes((string) ($this->uploadMaxFilesize ?? \ini_get('upload_max_filesize')));
     }
 
-    // What the whole batch may weigh together. php's post_max_size caps the request, but a full batch of files at the per-file ceiling caps it just as surely - the effective limit is whichever comes first, which also leaves a finite number to state when post_max_size carries none
+    // Effective total batch limit, the smaller of post_max_size and count times per-file ceiling
     public function getMaxBatchSize(): int
     {
         return min(
@@ -60,7 +58,7 @@ class UploadLimits
         );
     }
 
-    // post_max_size exceeded: php drops $_POST and $_FILES wholesale, csrf token included, so the form is never "submitted" and the screen would redisplay itself blank and silent. The browser having sent the bytes, only Content-Length is left to tell this apart from a genuinely empty request - the check in gallery-upload-limits.js is what normally prevents it, this catches the batch that got past it
+    // Past post_max_size php drops everything, so only Content-Length tells a truncated request from an empty one
     public function isTruncatedRequest(Request $request): bool
     {
         return $request->isMethod('POST')
@@ -76,7 +74,7 @@ class UploadLimits
         return max(1, intdiv($bytes, 1024 ** 2));
     }
 
-    // "20M" as a count of bytes. A php.ini size is written with a K/M/G shorthand, or as a plain byte count; "0" (or an empty setting) means no limit, which is returned as PHP_INT_MAX so a comparison against it never fails
+    // Converts a php.ini size like "20M" to bytes, "0" or empty meaning unlimited as PHP_INT_MAX
     private function toBytes(string $value): int
     {
         $value = trim($value);

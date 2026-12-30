@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 use Twig\Environment;
 use Twig\Loader\FilesystemLoader;
 
-// What the detail screen shows of the payload a site declared (see c975L\GalleryBundle\Field\GalleryDataField). Rendered for real rather than read as a string: the point of this template is what it does with a value whose shape it does not know
+// The detail screen template is rendered for real, its point being how it shows values of unknown shape
 class GalleryDataFieldTemplateTest extends TestCase
 {
     // The ordinary case, a flat payload printed key by key

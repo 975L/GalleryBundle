@@ -22,7 +22,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// The galleries, their medias and their prints on the site's MCP endpoint: an editor lists, adds hidden and writes, an administrator shows, hides, deletes and sells, one role above the back office where an editor does it all but the purge; uploading stays on the back office
+// MCP gallery tools: editors list, add hidden and write; admins show, hide, delete and sell; uploads stay in the back office
 class GalleryMcpProvider implements McpToolProviderInterface
 {
     // Galleries or medias a list gives at most

@@ -197,7 +197,7 @@ class GalleryBlockExtensionTest extends TestCase
         return new GalleryBlockExtension($this->createAutomaticProvider($medias), $categoryRepository, $this->createStub(GalleryTranslator::class));
     }
 
-    // The list every screen listing categories is handed back: the coordinator hands it over as it got it, the automatic galleries being already in it here - and it answers the medias of every category, automatic or not (see GalleryAutomaticProvider::getMedias)
+    // Listing screens get the coordinator's list with automatic galleries and medias of every category
     private function createAutomaticProvider(array $medias = []): GalleryAutomaticProvider
     {
         $automaticProvider = $this->createStub(GalleryAutomaticProvider::class);

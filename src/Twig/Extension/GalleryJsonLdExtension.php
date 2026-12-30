@@ -18,7 +18,7 @@ use c975L\GalleryBundle\Service\GallerySnippetBuilder;
 use Symfony\Component\HttpFoundation\UrlHelper;
 use Twig\Attribute\AsTwigFunction;
 
-// A Twig function rather than a template of the bundle, on the model of BookBundle's book_json_ld(): the markup belongs to the bundle, the theme to the site, and a site overriding gallery/media.html.twig keeps its structured data by calling the same function
+// Twig function so the bundle owns the structured data markup even when a site overrides media.html.twig
 class GalleryJsonLdExtension
 {
     public function __construct(
@@ -35,22 +35,16 @@ class GalleryJsonLdExtension
         return $this->snippetBuilder->buildJson($this->snippetBuilder->buildMedia($media, $contentUrl, $thumbnailUrl, $url, $printAvailable, $embedUrl, $this->licenseUrl()));
     }
 
-    /**
-     * Same for a gallery's page, whose graph lists the photographs it shows.
-     *
-     * @param list<array{name: string, url: string}> $items
-     */
+    // Same for a gallery's page, whose graph lists the photographs it shows.
+    /** @param list<array{name: string, url: string}> $items */
     #[AsTwigFunction('gallery_json_ld', isSafe: ['html'])]
     public function galleryJsonLd(GalleryCategory $category, array $items = [], ?string $url = null, int $offset = 0): string
     {
         return $this->snippetBuilder->buildJson($this->snippetBuilder->buildGallery($category, $items, $url, $offset));
     }
 
-    /**
-     * Same for the index, which lists the galleries themselves.
-     *
-     * @param list<array{name: string, url: string}> $items
-     */
+    // Same for the index, which lists the galleries themselves.
+    /** @param list<array{name: string, url: string}> $items */
     #[AsTwigFunction('gallery_index_json_ld', isSafe: ['html'])]
     public function indexJsonLd(array $items = []): string
     {

@@ -19,8 +19,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// One-off, for a gallery filled while thumbnails were cropped square: their files are the only ones the change to UiBundle's VichImageResizeListener leaves behind, an upload generating its own the new way
-// Nothing is read from the database and nothing is written to it - only the "-thumb.webp" files are, from the highres derivative each media already carries
+// One-off: regenerates the "-thumb.webp" files of galleries filled with square cropped thumbnails, from the highres derivative, without touching the database
 #[AsCommand(
     name: 'c975l:gallery:rebuild-thumbnails',
     description: 'Rebuild every gallery thumbnail so it holds the whole photo instead of a square crop'

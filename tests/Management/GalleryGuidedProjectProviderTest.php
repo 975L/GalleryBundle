@@ -129,7 +129,7 @@ class GalleryGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Every parcours about a gallery opens on the categories - the sorting one on the contact sheet of the whole library, which no gallery's screen can stand for, and the print ones on the formats and on the orders, which is where a shop is written and where it is run, and the social one on the settings
+    // Each gallery parcours opens on the categories, the others on the library, print formats, orders or social settings
     public function testEveryProjectOpensOnTheScreenItWalks(): void
     {
         $controllers = [];
@@ -161,7 +161,7 @@ class GalleryGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Every action a step points at is one the editor role opens - the permanent deletion sits at the admin's, so a step highlighting it would show nothing to the very users the parcours is offered to (see GalleryCategoryCrudController::configureActions)
+    // Steps only point at editor actions, permanent deletion being admin only and invisible to editors
     public function testNoStepHighlightsAnActionHeldAboveTheEditorRole(): void
     {
         $highlights = [];
@@ -195,7 +195,7 @@ class GalleryGuidedProjectProviderTest extends TestCase
         }
     }
 
-    // Two steps of the library parcours point at EasyAdmin's own chrome rather than at markup this bundle writes, and renamed at a version bump they would highlight nothing - selectors of the "action-<crudActionName>" shape are left out, EasyAdmin building those from the action names the controllers declare
+    // Guards the two EasyAdmin chrome selectors, "action-<crudActionName>" ones being excluded as built from controller names
     public function testEveryClassHighlightedExistsInTheBundleOrEasyAdminTemplates(): void
     {
         $classes = [];

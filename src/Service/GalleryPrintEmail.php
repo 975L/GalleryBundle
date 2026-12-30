@@ -16,7 +16,7 @@ use c975L\GalleryBundle\Entity\GalleryPrintCopy;
 use c975L\GalleryBundle\Entity\GalleryPrintOrder;
 use c975L\PaymentBundle\Email\BasketEmailSender;
 
-// Sends through PaymentBundle's own sender rather than a mailer of its own, so a print letter carries the shop's header, footer, language and layout exactly as an order confirmation does - and so its sentences are rewritten in the same back-office screen as the others (see GalleryEmailTemplateProvider)
+// Sends through PaymentBundle's sender so print letters share the shop's layout, language and back-office editing
 class GalleryPrintEmail implements GalleryPrintEmailInterface
 {
     public function __construct(

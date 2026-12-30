@@ -1,5 +1,4 @@
-{# The certificate of authenticity, drawn on demand by GalleryCertificateService::renderMany() - one page per numbered copy, meant to be printed, signed by hand and posted #}
-{# A print document and not a page: no script, no link a finger can follow, nothing that means anything once it is on paper. The verification address is carried twice, as a code to scan and written out in full - the code is what anybody actually uses, the line under it is what still works when the sheet is scuffed or the reader has only a keyboard #}
+{# Certificate of authenticity, one page per numbered copy to sign and post, without script or links, its verification address as a code and written out #}
 {% trans_default_domain 'gallery' %}
 <meta charset="utf-8">
 <title>{{ 'label.print_certificate'|trans }}</title>
@@ -21,7 +20,7 @@
     .sign { border-top: .3mm solid #000; width: 70mm; padding-top: 2mm; font-size: 9pt; text-transform: uppercase; letter-spacing: .6pt; }
 </style>
 
-{# Everything below is read off the copy's own row, frozen at the sale (see PrintCopySnapshot) - never off the photograph, the catalogue or the configuration, which are all an admin's to change after the sheet has been signed and posted. The edition's size is the one exception: it cannot be changed once announced (see GalleryMediaCrudController::settleEdition) #}
+{# All values come from the frozen copy row, never later editable data, except the edition size which cannot change #}
 {% for certificate in certificates %}
     {% set copy = certificate.copy %}
     <div class="sheet">

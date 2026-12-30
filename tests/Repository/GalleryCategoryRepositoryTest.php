@@ -11,7 +11,6 @@
 namespace c975L\GalleryBundle\Tests\Repository;
 
 use c975L\GalleryBundle\Entity\GalleryCategory;
-use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use Doctrine\ORM\EntityManagerInterface;
 use Doctrine\ORM\EntityRepository;
 use PHPUnit\Framework\Attributes\DataProvider;
@@ -54,7 +53,7 @@ class GalleryCategoryRepositoryTest extends TestCase
         $this->assertSame($existing, $repository->findOrCreateUncategorized());
     }
 
-    // The catch-all is where an upload lands when no real category is picked, so it can never be a category the site does not show - flagged some other way (a fixture, an import, a hand-written query), it is lifted back out on the way through
+    // The catch-all must always show, so one flagged some other way (fixture, import, query) is lifted out of the trash
     public function testFindOrCreateUncategorizedLiftsTheExistingOneOutOfTheTrash(): void
     {
         $existing = new GalleryCategory()->setUncategorized(true);
@@ -178,7 +177,7 @@ class GalleryCategoryRepositoryTest extends TestCase
         $this->assertSame('prints-2', $repository->findOrCreateAutomatic(GalleryCategory::AUTOMATIC_PRINTABLE)->getSlug());
     }
 
-    // The slug is a constant on a column held unique: a site that already named a gallery "latest" and filled it would meet a UniqueConstraintViolationException on every page listing its galleries, so the taken one is suffixed until it is free
+    // A taken constant slug is suffixed until free, to avoid UniqueConstraintViolationException on every listing
     public function testFindOrCreateAutomaticSuffixesASlugAlreadyTaken(): void
     {
         $entityManager = $this->createEntityManager(1);
@@ -262,62 +261,5 @@ class GalleryCategoryRepositoryTest extends TestCase
         $repository->findAllOrdered();
 
         $this->assertSame(2, $repository->reads);
-    }
-}
-
-// orderedCategories() reads the table through Doctrine's own QueryBuilder, which has no in-memory equivalent to stub without a real EntityManager - counted here instead, parent constructor never invoked, so findAllOrdered()'s memoization and reset() are exercised for real
-class GalleryCategoryRepositoryOrderedFixture extends GalleryCategoryRepository
-{
-    public int $reads = 0;
-
-    /** @param list<GalleryCategory> $categories */
-    public function __construct(private readonly array $categories)
-    {
-    }
-
-    /** @return list<GalleryCategory> */
-    #[\Override]
-    protected function orderedCategories(): array
-    {
-        ++$this->reads;
-
-        return $this->categories;
-    }
-}
-
-// findOneBy() is resolved by Doctrine's real EntityRepository internals - overriding it directly (a real, non-magic, declared method here) plus getEntityManager() instead, parent constructor never invoked, mirrors ConfigRepositoryFindOneBySlugFixture in ConfigBundle/SiteBundle. GalleryCategoryRepository's own $translator (used by the inherited, un-overridden findOrCreateUncategorized()) is private to that class and typed non-nullable - reflection initializes it directly since the skipped constructor never gets the chance to
-class GalleryCategoryRepositoryFindOneByFixture extends GalleryCategoryRepository
-{
-    public function __construct(
-        private readonly ?GalleryCategory $existingCategory,
-        private readonly EntityManagerInterface $entityManager,
-        TranslatorInterface $translator,
-        /** @var list<string> */
-        private readonly array $takenSlugs = [],
-        // What sits under a taken slug, an ordinary gallery unless a test needs another one
-        private readonly ?\Closure $takenFactory = null,
-    ) {
-        new \ReflectionProperty(GalleryCategoryRepository::class, 'translator')->setValue($this, $translator);
-    }
-
-    // The slug lookup freeSlug() makes is answered from the taken list, everything else - the automatic and uncategorized flags - by the single category the fixture was given
-    #[\Override]
-    public function findOneBy(array $criteria, ?array $orderBy = null): ?object
-    {
-        if (isset($criteria['slug'])) {
-            if (!\in_array($criteria['slug'], $this->takenSlugs, true)) {
-                return null;
-            }
-
-            return null !== $this->takenFactory ? ($this->takenFactory)($criteria['slug']) : new GalleryCategory()->setSlug($criteria['slug']);
-        }
-
-        return $this->existingCategory;
-    }
-
-    #[\Override]
-    protected function getEntityManager(): EntityManagerInterface
-    {
-        return $this->entityManager;
     }
 }

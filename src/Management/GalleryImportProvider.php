@@ -30,7 +30,7 @@ use Symfony\Component\HttpFoundation\Session\FlashBagAwareSessionInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Vich\UploaderBundle\FileAbstraction\ReplacingFile;
 
-// Imports a "gallery_category" content export (see GalleryCategoryCrudController::exportSelection/ContentExporter) - the export unit is the GalleryCategory with its Medias, which is the granularity the admin actually checks boxes for. Matches the category by slug; Medias have no natural key of their own, so the category's whole media collection is replaced, same principle as PageImportProvider replacing a Page's Blocks
+// Imports a "gallery_category" export, matching the category by slug and replacing all its medias, which have no natural key
 class GalleryImportProvider implements ImportProviderInterface
 {
     public const KIND = 'gallery_category';
@@ -66,10 +66,10 @@ class GalleryImportProvider implements ImportProviderInterface
         $updated = 0;
         $archived = [];
 
-        // The ids of the medias this import replaces, read while they still have one: their likes hang off "gallery_media" + id rather than off a relation (see c975L\UiBundle\Entity\Rating), so the orphanRemoval below takes the rows and leaves the likes
+        // Ids of replaced medias read while they exist, since likes hang off "gallery_media" + id and orphanRemoval would leave them
         $droppedMediaIds = [];
 
-        // Read once per kind, then carried through the loop: import() only flushes at the end, so asking the database inside it would have every item of the same archive see it still empty and keep the kind (see below)
+        // Read once per kind before the loop, since import() flushes only at the end and each item would otherwise keep the kind
         $automatic = [];
         foreach (GalleryCategory::automaticKinds() as $kind) {
             $automatic[$kind] = $this->categoryRepository->findOneBy(['automaticKind' => $kind]);
@@ -122,9 +122,9 @@ class GalleryImportProvider implements ImportProviderInterface
         $category
             ->setSlug($item['slug'])
             ->setTitle($item['title'])
-            // "description" is what an archive exported before the rename carries: read as a fallback rather than importing a category stripped of its lead-in. Both optional, an archive predating the field altogether staying importable - and read as "no lead-in", which is what such an archive describes
+            // Reads "description" as fallback for pre-rename archives, both optional and meaning no lead-in when absent
             ->setSummarySocialNetwork($item['summarySocialNetwork'] ?? $item['description'] ?? null)
-            // An archive exported while galleries were arranged by hand carries a "position" - read by nothing now, the index being ordered alphabetically (see GalleryCategoryRepository::findAllOrdered), and dropped rather than stored
+            // A "position" from hand-ordered galleries is dropped, the index now being alphabetical
             ->setUncategorized($item['uncategorized'] ?? false)
             // What the site added to this gallery of its own, put back whole - an archive predating it, or one from a site declaring no fields, importing a gallery carrying none
             ->setData($item['data'] ?? null)
@@ -134,7 +134,7 @@ class GalleryImportProvider implements ImportProviderInterface
         $this->fillCategoryPublication($category, $item);
     }
 
-    // Where the gallery stands rather than what it holds, read back for the reason they are exported (see GalleryExportProvider): a round-trip must not put back on the site a gallery an admin had taken off it
+    // Hidden and trash states are read back so a round-trip does not republish a gallery taken off the site
     private function fillCategoryPublication(GalleryCategory $category, array $item): void
     {
         $category
@@ -145,9 +145,7 @@ class GalleryImportProvider implements ImportProviderInterface
             ->setLicense($item['license'] ?? null);
     }
 
-    // The automatic kind this category walks away with, or null for an ordinary gallery
-    // Only taken when the site holds no gallery of that kind at all, or when this very category is it: the site writes its own (see GalleryCategoryRepository::findOrCreateAutomatic), and a second one would show the same medias under a second url
-    // The first item marked wins it, the ones after are imported as normal categories
+    // Automatic kind taken only if the site has none or this category is it, the first marked item winning, others imported as normal
     /**
      * @param array<string, GalleryCategory|null> $automatic the gallery already holding each automatic kind, updated as this import hands one out
      */
@@ -192,8 +190,7 @@ class GalleryImportProvider implements ImportProviderInterface
         }
     }
 
-    // Empties the category of the medias it held, and answers the ids they were stored under
-    // Existing Medias have no natural key to match the imported ones against, so the whole collection is replaced - orphanRemoval on GalleryCategory::$medias deletes the orphaned rows on flush
+    // Deletes the category's medias (orphanRemoval, no natural key to match) and returns their ids
     /**
      * @return list<int>
      */
@@ -226,7 +223,7 @@ class GalleryImportProvider implements ImportProviderInterface
             $this->em->persist($media);
             $category->addMedia($media);
 
-            // Once the media has joined its category, the slug being unique within it - the exported one is honoured when it is still free, and the media's imported file is named after whatever it ends up being (see GalleryMedia::getVichMediaPath)
+            // Run once the media is in its category: the exported slug is kept if free, and the file is named after the final slug
             $this->mediaSlugger->assign($media, $mediaData['slug'] ?? null);
 
             // Held back rather than laid down right away: every archived file is named after the stored one, which is only named by the flush in import() (see restoreArchivedFiles)
@@ -255,7 +252,7 @@ class GalleryImportProvider implements ImportProviderInterface
         }
     }
 
-    // Existing Blocks have no natural key to match the imported ones against, so the whole collection is replaced - BlockRemovalListener removes the orphaned rows (and their Medias) on flush, same as PageImportProvider
+    // Blocks have no natural key, so the collection is replaced, BlockRemovalListener removing orphans on flush
     private function replaceBlocks(GalleryCategory $category, array $blocksData, ?string $filesDir): void
     {
         foreach ($category->getBlocks()->toArray() as $existingBlock) {
@@ -267,9 +264,7 @@ class GalleryImportProvider implements ImportProviderInterface
         }
     }
 
-    // Puts every archived file back exactly as it was exported, each under the name the stored one carries - which is why it can only run after the first flush, that name being the media's own when the archive carried it, and Vich's when it didn't
-    // For a media that kept its name nothing has written anything yet, and these copies are the whole storage. For one Vich named, what the upload pipeline recomputed is overwritten rather than kept: it derived the thumbnail and the high resolution from the re-uploaded stored file, so the largest of the three came back at that file's own width, and it re-encoded the webp it was handed once more (see UiBundle's VichImageResizeListener)
-    // The kept original is deliberately not left to that listener's own keepOriginal() either: what an import re-uploads is the already-processed file, so it would keep a webp copy of that instead of the untouched upload the archive actually carries
+    // Restores archived files as exported, after the first flush, overwriting Vich's recomputed versions, without its keepOriginal()
     /**
      * @param list<array{0: GalleryMedia, 1: array<string, mixed>}> $archived
      */
@@ -296,7 +291,7 @@ class GalleryImportProvider implements ImportProviderInterface
 
         $storedPath = $this->restoreFile($filesDir, $mediaData['file'] ?? null, $filename, 'public');
         if (null !== $storedPath) {
-            // The two columns describe the file actually served: nothing has written them when the media kept its exported name, Vich never having seen a file, and the pipeline had set them from its own re-encoding otherwise
+            // The two columns describe the served file, unwritten for kept names and set from Vich's re-encoding otherwise
             $media
                 ->setSize(filesize($storedPath) ?: null)
                 ->setMimeType(mime_content_type($storedPath) ?: null);
@@ -307,7 +302,7 @@ class GalleryImportProvider implements ImportProviderInterface
         $this->restoreOriginal($filesDir, $mediaData['originalFile'] ?? null, $media, $filename);
         $this->restoreVideo($media, $mediaData, $filesDir);
 
-        // A media Vich stored carries a plain File on the property by now (see its FileInjector), which is exactly what GalleryMediaDerivativeCleanupListener::preUpdate() reads as "a new file is being uploaded" - left in place, it would take the flush for a file replacement and erase the very files that were just restored
+        // Clears the File Vich left on the property, or preUpdate would treat the flush as a replacement and erase the restored files
         $media->setFile(null);
     }
 
@@ -324,8 +319,7 @@ class GalleryImportProvider implements ImportProviderInterface
             ->setVideoMimeType(mime_content_type($videoPath) ?: null);
     }
 
-    // Copies one archived file over what the pipeline wrote in its place, and answers where it landed. Nothing is done for a key the archive doesn't carry - an archive exported before the derivatives travelled keeps the recomputed ones, which is the best it can describe
-    // Only when the two carry the same extension though: an archive from before the stored files were converted holds a jpeg, where the name it would be restored under says webp - that would serve a file as something it is not, where the recomputed one is merely softer
+    // Copies an archived file over the pipeline's, only when extensions match, so an old jpeg is never served under a webp name
     private function restoreFile(string $filesDir, ?string $archiveEntry, ?string $targetFilename, string $root): ?string
     {
         // Only a file inside the extracted archive, never a path a manifest walks out of it with (see ArchivePath)
@@ -340,7 +334,7 @@ class GalleryImportProvider implements ImportProviderInterface
         return $target;
     }
 
-    // Named apart from the three above: the original is the one file whose name is not the stored one's, it carries the upload's own extension where the others carry the forced webp one - hence no extension to match, and a name to build rather than to derive
+    // The original is named apart, keeping the upload's extension rather than the forced webp one
     private function restoreOriginal(string $filesDir, ?string $archiveEntry, GalleryMedia $media, string $filename): void
     {
         $archivedPath = ArchivePath::resolve($filesDir, $archiveEntry);
@@ -365,7 +359,7 @@ class GalleryImportProvider implements ImportProviderInterface
             $this->attachFiles($media, $mediaData, $filesDir);
         }
 
-        // Last, so it stands whichever way the files were attached: setFile() stamps a media with the moment it was handed a file, which for an import is the moment of the import. What the media is dated by is when it was actually touched, and the sitemap reads it (see GallerySitemapProvider)
+        // Set last, since setFile() stamps the import time while the sitemap needs when the media was really touched
         if (isset($mediaData['updatedAt'])) {
             $media->setUpdatedAt(new \DateTimeImmutable($mediaData['updatedAt']));
         }
@@ -394,14 +388,13 @@ class GalleryImportProvider implements ImportProviderInterface
             ->setRightsReserved($mediaData['rightsReserved'] ?? false);
     }
 
-    // The type is derived from the url rather than imported alongside it (see GalleryMedia::setExternalUrl), so an archive can never carry the two out of step
-    // "externalId" is what an archive exported before the url rework carries: an id next to a platform name, rebuilt into the url that platform gives it - an archive from a platform nobody declares anymore has nothing to rebuild, and imports as the image it already was
+    // Type is derived from the url; legacy "externalId" plus platform is rebuilt into a url, else the media stays an image
     private function externalUrl(array $mediaData): ?string
     {
         return $mediaData['externalUrl'] ?? $this->legacyEmbedUrl($mediaData);
     }
 
-    // Where the media stands rather than what it holds, all four read back for the reason they are exported (see GalleryExportProvider::exportMediaData): a round-trip must not republish what an admin had taken off the public pages, nor put on sale what he had taken off sale
+    // Read back so a round-trip neither republishes hidden media nor relists what was taken off sale
     private function fillMediaPublication(GalleryMedia $media, array $mediaData): void
     {
         $media
@@ -415,7 +408,7 @@ class GalleryImportProvider implements ImportProviderInterface
     // The two ways of putting a media's files back, decided by whether the archive says what they were called
     private function attachFiles(GalleryMedia $media, array $mediaData, string $filesDir): void
     {
-        // Named: the files are laid straight back under those names (see restoreArchivedFiles) and Vich never sees one at all, which is what keeps a gallery answering at the same image urls on every site it is synced to - and what spares an import the resizing of every photo it carries
+        // Named files are restored directly without Vich, keeping the same urls across sites and avoiding resizing on import
         $filename = $this->archivedFilename($mediaData['filename'] ?? null);
         if (null !== $filename) {
             $media->setFilename($filename);
@@ -428,8 +421,7 @@ class GalleryImportProvider implements ImportProviderInterface
             return;
         }
 
-        // Unnamed: Vich stores and names the files anew, on the same ReplacingFile technique as PageImportProvider/FontImportProvider - see PageCrudController::cloneMedia() for why a plain File won't do
-        // Both files are left on disk once stored, never moved: the still is copied back over what the pipeline made of it (see restoreArchivedFiles), and ContentImportController removes the whole extraction directory in a finally
+        // Vich stores the files anew through ReplacingFile; both are left on disk, as the still is copied back and the caller deletes the directory
         $file = $this->archivedEntry($filesDir, $mediaData['file']);
         if (null === $file) {
             return;
@@ -451,8 +443,7 @@ class GalleryImportProvider implements ImportProviderInterface
         return null !== $path && \in_array(strtolower(pathinfo($path, \PATHINFO_EXTENSION)), self::ALLOWED_EXTENSIONS, true) ? $path : null;
     }
 
-    // The name an archive says a file was served under, or null for anything this bundle would refuse to write - an extension a media is never stored under included, a ".php" or ".svg" being served from the site's own origin. What comes out of an archive is a path an admin uploaded, so it is only honoured under this bundle's own media directory, and only as a plain relative name: a "../" or an absolute path would have an import lay files anywhere the process can write, and a null byte would have PHP stop reading the name where C does
-    // Null falls the caller back on Vich naming the file itself, which is also what an archive exported before the names travelled gets
+    // Accepts only a plain relative name under this bundle's media directory with a storable extension, null otherwise, letting Vich name the file
     private function archivedFilename(?string $filename): ?string
     {
         if (null === $filename || !str_starts_with($filename, GalleryMedia::MEDIA_DIRECTORY . '/') || !\in_array(strtolower(pathinfo($filename, \PATHINFO_EXTENSION)), self::ALLOWED_EXTENSIONS, true)) {

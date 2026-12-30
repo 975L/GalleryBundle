@@ -55,7 +55,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         ;
     }
 
-    // What a tile is drawn from, for several categories at once: how many medias each shows and one of them drawn at random, keyed by category id - two queries whatever the size of the library, a category showing nothing being absent
+    // Visible media count and one random media per category, in two queries whatever the library size, empty categories absent
     /**
      * @param list<GalleryCategory> $categories
      *
@@ -144,8 +144,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         ;
     }
 
-    // Rows naming a file, for the check that then looks for each one on disk (see GalleryFilesHealthCheckProvider) - a media can name two, its image and its self-hosted video
-    // The trash is left out: a media an admin took off the site is served nowhere, and its files are its category's to keep or to drop, never a defect to report
+    // Rows naming a file (image or self-hosted video) for the disk health check, the trash being excluded
     /** @return GalleryMedia[] */
     public function findWithFilename(): array
     {
@@ -160,10 +159,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         ;
     }
 
-    // The medias added over the last days, whatever category they landed in - what the automatic gallery shows, and what its back-office screen lets an admin credit, download or trash in one go (see GalleryLatestProvider)
-    // A rolling window of calendar days, today included: "what has arrived lately" is what a visitor reads under that title, and a date is what he counts it in
-    // It falls back on the last day that carries an addition when that window holds nothing: a site publishing once a month would otherwise show an empty gallery for three weeks out of four, and its tile would simply vanish from the index (see components/Gallery/Category.html.twig, which draws nothing without a media)
-    // The ceiling is what keeps the day a whole library came in at once - a migration, an import - from being served whole, and it is also what bounds each query below
+    // Medias of the last calendar days, falling back to the last day with additions so the tile never vanishes, capped against bulk imports
     /** @return list<GalleryMedia> */
     public function findLatest(int $days, int $max): array
     {
@@ -193,8 +189,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         return $this->latestMedias(null, $limit);
     }
 
-    // The most recently added medias, from a date on or from the whole table, most recent first
-    // A trashed category's medias are left out as its own trashed medias are: they are off the site, and an addition is only an addition to something that shows. A masked category's are left out for the same reason (see GalleryCategory::$hidden), a gallery taken off the site taking its photographs with it. So are the medias of the automatic category itself, which a category flagged after it was filled would otherwise feed itself with
+    // Latest medias, excluding trashed, hidden-category and automatic-category ones, so nothing off the site shows or feeds itself
     /** @return list<GalleryMedia> */
     protected function latestMedias(?\DateTimeImmutable $since, int $limit): array
     {
@@ -272,7 +267,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
             ->getOneOrNullResult();
     }
 
-    // What may go on the social networks, minus the ids already posted and within the given categories if any: left out for the reasons latestMedias() leaves them out, plus what carries no image file to post. A video or an embed goes out by its still, the post linking to the page that plays it
+    // Medias eligible for social posting, excluding already posted ones and those without image, a video going out by its still
     /**
      * @param list<string> $excludedIds
      * @param list<string> $categoryIds
@@ -301,7 +296,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         return $qb;
     }
 
-    // What another bundle may pick (see GalleryPickableMediaProvider): the photographs and the uploaded videos visitors see, the latest first, their title, their slug or their category's title containing the search when one is given
+    // Photographs and uploaded videos pickable by another bundle, latest first, searched by title, slug or category title
     /** @return list<GalleryMedia> */
     public function findPickable(string $search, int $limit): array
     {
@@ -327,8 +322,7 @@ class GalleryMediaRepository extends ServiceEntityRepository
         return $qb->getQuery()->getResult();
     }
 
-    // The photographs on sale as prints, whatever category they landed in - what the automatic gallery of the prints shows (see GalleryPrintableProvider)
-    // Read off the flag alone and never off GalleryPrintService::isPrintable(): that one opens the file to count its pixels, which on a page listing the galleries would be one getimagesize() per photograph. A flagged photograph whose file is too small for any format shows here and is simply not offered for sale on its own page, which is the answer a visitor can act on
+    // Printable photographs read from the flag only, since isPrintable() would open every file; too-small ones are just not offered on their page
     /** @return list<GalleryMedia> */
     public function findPrintable(int $max): array
     {
@@ -356,14 +350,13 @@ class GalleryMediaRepository extends ServiceEntityRepository
         ;
     }
 
-    // What the public media page resolves on - the category is part of the match, a slug only being unique within it (see GalleryMediaSlugger)
-    // Unfiltered on purpose, like GalleryCategoryRepository::findOneBySlug(): the page answers 410 for a trashed media, which it can only do holding the row. The same goes for a hidden one, which the controller answers 404 for
+    // Public media lookup by category and slug, unfiltered so trashed answers 410 and hidden 404 in the controller
     public function findOneBySlugInCategory(GalleryCategory $category, string $slug): ?GalleryMedia
     {
         return $this->findOneBy(['category' => $category, 'slug' => $slug]);
     }
 
-    // Previous/next neighbours within the same category, for the media detail page's navigation - two indexed queries (rather than hydrating and array_search()-ing the whole category) so a category with hundreds of medias stays cheap; wraps around to the category's other edge when the media is first/last, and falls back to itself in a single-media category, same as the previous array-based logic
+    // Previous and next within the category by two indexed queries, wrapping around and falling back to itself when alone
     public function findPreviousAndNext(GalleryMedia $media): array
     {
         $category = $media->getCategory();

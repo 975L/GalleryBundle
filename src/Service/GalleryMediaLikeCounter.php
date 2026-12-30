@@ -14,7 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\UiBundle\Repository\RatingRepository;
 
-// How many visitors liked each of the photographs a back-office grid draws - the badge under the thumbnail, on a category's own grid and on the whole library's contact sheet alike (see _gallery_media_tile.html.twig), asked in one query for the whole grid and from one place, both grids asking the same question and never answering it twice differently
+// Like counts for a back-office grid in one query, shared by category grid and library sheet so they never differ
 class GalleryMediaLikeCounter
 {
     // What UiBundle's ratings file a media's likes under

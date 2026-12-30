@@ -12,17 +12,10 @@ namespace c975L\GalleryBundle\Service;
 
 use c975L\GalleryBundle\Entity\GalleryPrintOrder;
 
-/**
- * The letters a print order sends that a basket cannot.
- *
- * PaymentBundle already tells the customer what they bought and what it cost. What it knows nothing of is the edition:
- * which numbers were claimed, where the certificate can be verified, and that somebody has to sign one before it ships.
- * The shipping notice is here for a different reason: PaymentBundle sends one, but only for the item kinds its own
- * back-office marks as shipped, and a print leaves without anybody clicking anything - the lab says so itself.
- */
+// Print letters PaymentBundle cannot send: edition numbers, certificate verification, signing, and the lab-triggered shipping notice
 interface GalleryPrintEmailInterface
 {
-    // Tells the buyer of a limited edition which copies are theirs and where each certificate can be checked. Only ever sent for numbered copies - there is nothing to say about an open edition that the order confirmation has not said
+    // Tells the buyer of a limited edition their numbers and where to verify certificates, only for numbered copies
     public function editionSold(GalleryPrintOrder $order): void;
 
     // Tells the shop an art edition is waiting: a certificate to sign, a copy to number, and the order to release to the lab once it is done
@@ -31,6 +24,6 @@ interface GalleryPrintEmailInterface
     // Tells the buyer their prints have left the lab, whether the lab said so through a callback or when the nightly command asked (see GalleryPrintOrderTracker)
     public function shipped(GalleryPrintOrder $order): void;
 
-    // Tells the shop a lab cancelled an order it had accepted: the customer has paid and will receive nothing, and what happens next - a refund, or the same prints ordered elsewhere - is a decision nobody but the shopkeeper makes
+    // Tells the shop a lab cancelled an accepted order, the customer having paid and the next step being a human decision
     public function cancelled(GalleryPrintOrder $order): void;
 }

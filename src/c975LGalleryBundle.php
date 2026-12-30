@@ -25,7 +25,7 @@ class c975LGalleryBundle extends AbstractBundle
     {
         $containerConfigurator->import('../config/services.yaml');
 
-        // Where built prints wait for the lab (see GalleryPrintFileBuilder) - an app running a second context against its own database (a demo) sets its own, or that context's prints land among the site's under the same copy numbers. An app parameter wins over this one
+        // Where built prints wait for the lab; a second context with its own database sets its own path to avoid clashing copy numbers, app parameter wins
         $containerBuilder->setParameter('c975l_gallery.print_dir', '%kernel.project_dir%/var/gallery-print');
     }
 

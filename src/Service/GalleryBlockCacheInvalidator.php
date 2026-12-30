@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Service;
 
 use Symfony\Contracts\Cache\TagAwareCacheInterface;
 
-// The tag every cached block of this bundle carries, and the one place it is dropped from. UiBundle's BlockCacheInvalidationListener only ever invalidates the changed Block itself, and knows nothing of the galleries those blocks query at render time - the same gap ShopBundle and BookBundle close for their own kinds
+// Cache tag of all this bundle's blocks, dropped here, since UiBundle's listener only invalidates the changed Block
 class GalleryBlockCacheInvalidator
 {
     // One tag for both kinds: a photograph added shows in its gallery and changes the thumbnail the listing of galleries draws it with, so no change of one leaves the other as it was

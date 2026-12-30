@@ -15,7 +15,7 @@ use c975L\GalleryBundle\Repository\GalleryCategoryRepository;
 use c975L\UiBundle\Contract\BlockCacheTagProviderInterface;
 use c975L\UiBundle\Entity\Block;
 
-// Both kinds of this bundle resolve their content live at render time (see GalleryBlockExtension), which no Block/Media event ever signals a change of - so their entries carry the tag GalleryCacheInvalidationListener drops whenever a gallery, a photograph or one of the settings those blocks are drawn from changes. That is what lets them be cached at all rather than declared "cacheable: false", the same way ShopBundle's and BookBundle's are
+// Blocks resolve content at render with no Block event, so their entries carry the tag dropped on gallery, photo or setting changes
 class GalleryBlockCacheTagProvider implements BlockCacheTagProviderInterface
 {
     public function __construct(
@@ -32,7 +32,7 @@ class GalleryBlockCacheTagProvider implements BlockCacheTagProviderInterface
         ];
     }
 
-    // Null, i.e. render this block live, for as long as the gallery of the last additions is offered: it holds the photographs of the last days (see GalleryLatestProvider), which is a list moving on its own as those days go by - and the listing draws each gallery with a thumbnail taken from what it holds. A cache entry never expires (see BlockExtension, $item->expiresAfter(null)) and nothing is saved the day a photograph leaves that window, so the entry would show it for good
+    // Not cached while the latest additions gallery is offered, as its list moves with time and entries never expire
     /**
      * @return string[]|null
      */
@@ -42,8 +42,7 @@ class GalleryBlockCacheTagProvider implements BlockCacheTagProviderInterface
             return null;
         }
 
-        // A gallery nobody picked a cover for draws its tile at random on each render (see GalleryCategory::getCoverOrRandomMedia()), which a cache entry would freeze into one single draw - the very reason resolveMedias() declines a block asked for a random order
-        // An automatic gallery is left out of the test: it shows its newest photograph rather than one taken at random, and it carries no cover to pick anyway. coverMedia costs no query here, findAllOrdered() joining it
+        // A coverless gallery draws a random tile which caching would freeze; automatic ones are excluded, coverMedia being already joined
         foreach ($this->galleryCategoryRepository->findAllOrdered() as $category) {
             $cover = $category->getCoverMedia();
 
@@ -55,7 +54,7 @@ class GalleryBlockCacheTagProvider implements BlockCacheTagProviderInterface
         return [GalleryBlockCacheInvalidator::CACHE_TAG_GALLERIES];
     }
 
-    // Two cases decline the entry: a gallery drawn at random, which a cached entry would freeze into one single draw, and the gallery of the last additions, for the reason above. Any other gallery is a list of rows, and every way of changing one drops the tag
+    // No caching for randomly drawn galleries or the latest additions one; any other change drops the tag
     /**
      * @return string[]|null
      */
@@ -70,7 +69,7 @@ class GalleryBlockCacheTagProvider implements BlockCacheTagProviderInterface
         return $this->isLatest((string) ($data['categorySlug'] ?? '')) ? null : [GalleryBlockCacheInvalidator::CACHE_TAG_GALLERIES];
     }
 
-    // Read off the very list GalleryBlockExtension resolves its own slugs against, memoized for the request (see GalleryCategoryRepository::findAllOrdered): a findOneBySlug() here would be one more query per gallery block on a page carrying several
+    // Uses the request-memoized list the block extension resolves slugs against, avoiding one findOneBySlug() query per block
     private function isLatest(string $slug): bool
     {
         if ('' === $slug) {

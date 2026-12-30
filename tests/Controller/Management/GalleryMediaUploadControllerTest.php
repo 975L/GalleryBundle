@@ -46,7 +46,7 @@ use Symfony\Component\String\Slugger\AsciiSlugger;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// AbstractController only ever calls $this->container->has()/get() with plain service ids, so a bare Symfony\Component\DependencyInjection\Container (implements Psr\Container\ContainerInterface) populated via set() is enough to unit-test createForm()/addFlash()/render() without booting a kernel - same technique as GalleryCategoryCrudControllerTest
+// AbstractController only needs has()/get(), so a bare Container filled with set() tests it without a kernel
 class GalleryMediaUploadControllerTest extends TestCase
 {
     // The router comes as standard, the public url of each uploaded media being what its 410 is released on (see GalleryUrlRedirector::release)
@@ -234,7 +234,7 @@ class GalleryMediaUploadControllerTest extends TestCase
         yield 'trashed' => [new GalleryCategory()->setSlug('voyages')->setIsDeleted(true)];
     }
 
-    // Past post_max_size php drops $_POST and $_FILES together, csrf token included: the form is never "submitted", so without this the screen would silently redisplay itself and the batch would look like it was never sent
+    // Past post_max_size php drops everything including the token, so without this the screen redisplays blank
     public function testUploadReportsABatchPhpEmptiedInsteadOfRedisplayingSilently(): void
     {
         $category = new GalleryCategory()->setSlug('voyages')->setTitle('Voyages');
@@ -372,7 +372,7 @@ class GalleryMediaUploadControllerTest extends TestCase
         $this->assertSame('Col Du Galibier', $persisted[0]->getTitle());
     }
 
-    // A slug freed by an earlier deletion is still answering 410 (see GalleryMediaCrudController::deleteEntity), and RedirectSubscriber runs before the router: the page would exist while its url kept saying it doesn't
+    // A slug freed by deletion still answers 410 before routing, so the redirect must be removed
     public function testUploadLiftsTheGoneRowOfASlugUsedAgain(): void
     {
         $gone = new Redirect()->setFromPath('/gallery/voyages/mont-blanc')->setGone(true);
@@ -465,7 +465,7 @@ class GalleryMediaUploadControllerTest extends TestCase
         $this->assertSame('/management/gallery/42/edit', $response->getTargetUrl());
     }
 
-    // A batch sent by the progress bar is answered with the url rather than redirected to it: XMLHttpRequest follows a 302 itself, and the "medias added" flash would be spent on a page nobody ever sees (see UploadProgress::redirect)
+    // Progress bar uploads get the url instead of a redirect, or XMLHttpRequest would consume the flash unseen
     public function testUploadHandsTheUrlBackToTheProgressBarInsteadOfRedirecting(): void
     {
         $category = new GalleryCategory()->setSlug('voyages');

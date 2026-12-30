@@ -10,12 +10,7 @@
 
 namespace c975L\GalleryBundle\Model;
 
-/**
- * What one run of the importer did, in the terms the admin who pressed the button reads it back in.
- *
- * Unchecked is its own answer and not an empty list of unknowns: a catalogue imported without an API key was verified
- * against nothing, and saying so is the difference between "the lab confirmed these" and "nobody asked".
- */
+// Result of one importer run, unchecked (no API key) being reported distinctly from no unknown references
 readonly class PrintCatalogueImportReport
 {
     /** @param list<string> $unknownSkus */

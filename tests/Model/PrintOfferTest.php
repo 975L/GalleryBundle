@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Tests\Model;
 use c975L\GalleryBundle\Model\PrintOffer;
 use PHPUnit\Framework\TestCase;
 
-// What a basket line is keyed on. It travels through the checkout as a string and comes back months later on an order, so reading it back has to survive everything a stale basket or a hand-typed request can carry
+// Basket line key travels as a string and must survive stale baskets and hand-typed requests when read back
 class PrintOfferTest extends TestCase
 {
     public function testIdIsReadBackAsItWasWritten(): void

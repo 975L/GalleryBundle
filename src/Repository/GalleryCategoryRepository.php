@@ -24,8 +24,7 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
 {
     private const string UNCATEGORIZED_SLUG = 'non-classe';
 
-    // The url and the title key of each automatic gallery, posed once at creation and an admin's to rename afterwards - a rename records its redirect like any other category's (see GalleryCategoryCrudController::updateEntity)
-    // Slugs in English, as everything this bundle names itself: they are values shipped by a package, where the titles next to them are translated because they are read by whoever visits the site
+    // Url slug and title key of automatic galleries, set once then admin-renamable with a redirect; slugs are in English
     private const array AUTOMATIC_SLUGS = [
         GalleryCategory::AUTOMATIC_LATEST => 'latest',
         GalleryCategory::AUTOMATIC_PRINTABLE => 'prints',
@@ -46,16 +45,13 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         parent::__construct($registry, GalleryCategory::class);
     }
 
-    // Deliberately unfiltered, unlike findAllOrdered() below, and for two reasons at once: the front-office needs the trashed row in hand to answer 410 rather than 404 (see GalleryController::resolveCategory, same shape as SiteBundle's PageController::display), and the import matches on the slug, which the unique constraint holds whether the category is in the trash or not - filtering here would have it create a second row under a slug already taken
+    // Unfiltered so the front can answer 410 for trashed rows and the import cannot create a duplicate slug
     public function findOneBySlug(string $slug): ?GalleryCategory
     {
         return $this->findOneBy(['slug' => $slug]);
     }
 
-    // What the front-office index and the blocks list, in alphabetical order of title - the one order a visitor can predict on a gallery of eighty categories, and the one a picker is scanned in. coverMedia is joined rather than left lazy: every caller renders the category's thumbnail from it (see components/Gallery/Category.html.twig), so each category would otherwise initialize its proxy with a query of its own - one per category on a page listing them all
-    // The trash filter sits here rather than at each of the six callers (index, blocks, block form, sitemap, link picker, showcase): they all want the same thing, and one of them forgetting it would put a trashed category back on the site
-    // A hidden gallery is dropped for the very same reason (see GalleryCategory::$hidden), the back-office callers included: a masked gallery offered as a move target, in a block's picker or in a menu's would be a public page composed on something that answers 404. An admin reaches it from the category listing, which lists it like any other (see GalleryCategoryCrudController::createIndexQueryBuilder)
-    // Memoized for the request: the six callers are spread over services that know nothing of each other (the blocks extension, the menu link provider, the sitemap...), and a page carrying a gallery block under a menu pointing at a category went through the very same query once for each of them
+    // Listed categories by title with coverMedia joined, excluding trashed and hidden for all callers, memoized per request
     /** @return list<GalleryCategory> */
     public function findAllOrdered(): array
     {
@@ -99,14 +95,13 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         ;
     }
 
-    // The slug an automatic gallery of that kind is created under. A kind the bundle doesn't ship names its own url and heading (see AutomaticGalleryInterface): the constants above only hold the two it does, and a site's own kind is a perfectly good slug and a title an admin renames on the spot
+    // Slug of an automatic gallery, custom kinds using their own kind string as slug and title
     public function automaticSlug(string $kind): string
     {
         return self::AUTOMATIC_SLUGS[$kind] ?? $kind;
     }
 
-    // An automatic gallery of the asked kind, which nobody has to create: it is a gallery of its own, not an option carried by one of the site's - so it is written the first time the galleries are listed or its url opened and is a normal category from then on, renamed, described, arranged and given a heading like any other (see GalleryAutomaticProvider for what each kind shows)
-    // Unlike the catch-all below, one left in the trash is left there: it is the only way to say "this site does not want that gallery", and lifting it back out would give an admin no way at all to be rid of it
+    // Creates the automatic gallery on first listing or url open, then a normal category; a trashed one stays trashed to allow refusing it
     public function findOrCreateAutomatic(string $kind): GalleryCategory
     {
         $category = $this->findOneBy(['automaticKind' => $kind]);
@@ -139,7 +134,7 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         return $category;
     }
 
-    // The duplicate a lost flag already wrote on a site updated before findOrCreateAutomatic() took the leftover back, paired with that leftover (duplicate first), or null when there is nothing to merge - the merge itself is c975l:gallery:automatic:dedupe's
+    // The duplicate left by a lost flag paired with its leftover (duplicate first), or null; merging is c975l:gallery:automatic:dedupe's job
     /** @return ?array{GalleryCategory, GalleryCategory} */
     public function findAutomaticDuplicate(string $kind): ?array
     {
@@ -154,7 +149,7 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         return null !== $orphan ? [$duplicate, $orphan] : null;
     }
 
-    // Migrating the v1.12 boolean by a DROP plus an ADD (see UPGRADE.md) turned the gallery of the last additions into an ordinary, empty category under its very slug, a second one written beside it putting a "latest-2" on three sites. "latest" only, the one kind that migration touched: an empty gallery under "prints" or a site's own kind is just as likely one an admin named before filling it. Never the catch-all, nor another kind's automatic (it holds no medias of its own, so the emptiness can't tell it apart), nor one in the trash - an admin's answer, not a leftover. Medias counted rather than the collection read, which is not extra lazy
+    // v1.12 migration turned "latest" into an ordinary empty category; matches only that, never catch-all, other automatic or trashed ones
     private function orphanOf(string $kind, string $slug): ?GalleryCategory
     {
         if (GalleryCategory::AUTOMATIC_LATEST !== $kind) {
@@ -169,11 +164,10 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         return 0 === $this->getEntityManager()->getRepository(GalleryMedia::class)->count(['category' => $orphan]) ? $orphan : null;
     }
 
-    // Catch-all category a GalleryMedia falls back to when imported without a real one to attach it to. Created lazily so it only ever exists once it's actually needed, and flushed immediately so it's safe to reference the same row from within the same request right after.
+    // Catch-all category for medias imported without one, created lazily and flushed so it is usable within the same request
     public function findOrCreateUncategorized(): GalleryCategory
     {
-        // Read back out of the trash too, and restored on the way: the catch-all is the fallback an upload lands on, so it has to be a category that shows. GalleryCategoryCrudController refuses to trash it in the first place, this only covers the row being flagged some other way (a fixture, an import, a hand-written query)
-        // Masked is left as it is found, unlike the trash: hiding the catch-all is an admin saying "the unfiled photographs are not for the public yet", which is an answer, where a trashed fallback is a category an upload would land in and never come out of
+        // Restored from the trash since uploads land there and it must show; hidden is left as is, being an admin's choice
         $category = $this->findOneBy(['uncategorized' => true]);
         if (null !== $category) {
             if ($category->isDeleted()) {
@@ -198,8 +192,7 @@ class GalleryCategoryRepository extends ServiceEntityRepository implements Reset
         return $category;
     }
 
-    // The slug both creations above write is a constant, on a column the schema holds unique: a site that already named a gallery "latest" or "non-classe" would meet a UniqueConstraintViolationException on every page listing its galleries, with nothing ever freeing the slug
-    // So the taken one is suffixed until it is free, and the admin renames the category afterwards if the url matters
+    // Suffixes an already taken constant slug until free, as the unique column would otherwise break every gallery listing
     private function freeSlug(string $slug): string
     {
         $free = $slug;

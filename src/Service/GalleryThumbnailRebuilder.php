@@ -17,8 +17,7 @@ use Imagine\Image\ImageInterface;
 use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\Filesystem\Filesystem;
 
-// Rewrites a media's thumbnail from a file it still holds, for a gallery filled before thumbnails kept the photo's own proportions (see UiBundle's VichImageResizeListener) - an upload generates its own, this is only for the ones already on disk
-// Same target and same options as that listener, deliberately: two ways of writing the same file would drift apart at the first change to either
+// Regenerates thumbnails from kept files with the same target and options as VichImageResizeListener, to avoid drift
 class GalleryThumbnailRebuilder
 {
     private readonly Filesystem $filesystem;
@@ -40,7 +39,7 @@ class GalleryThumbnailRebuilder
             return false;
         }
 
-        // Nothing is stamped here, and nothing needs to be: this cuts a thumbnail out of the highres derivative, which is exactly what an upload does (see UiBundle's VichImageResizeListener::processMultiSizeDerivatives). The signature was laid on that highres at a share of its width, so it comes down with the pixels and a rebuilt thumbnail carries it at the same size as a freshly uploaded one - only marginally softer, for having been resampled once more
+        // No stamping: the thumbnail is cut from the highres, which already carries the signature proportionally
         $size = $media->getThumbnailSize();
         new Imagine()
             ->open($source)

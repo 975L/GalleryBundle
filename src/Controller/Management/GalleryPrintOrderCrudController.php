@@ -41,13 +41,7 @@ use Symfony\Contracts\Translation\TranslatorInterface;
 
 use function Symfony\Component\Translation\t;
 
-/**
- * The orders a lab is printing, and the ones waiting for a human.
- *
- * Read far more often than edited: nearly everything here is written by the checkout or by the lab's own callbacks. The
- * two things an admin actually does are on the row - print the certificate of an art edition, and release the order to
- * the lab once it has been signed.
- */
+// Print orders, mostly written by checkout and lab callbacks; the admin only prints art edition certificates and releases signed orders to the lab
 class GalleryPrintOrderCrudController extends AbstractCrudController
 {
     // The colours of the states, so what needs attention is read off the list without opening anything
@@ -177,7 +171,7 @@ class GalleryPrintOrderCrudController extends AbstractCrudController
         ;
     }
 
-    // Hands the order back to the queue that talks to the lab. The same path a paid open edition takes on its own, which is why nothing is sent from here directly: one road to the lab, one place a failure is recorded
+    // Puts the order back on the lab queue, the same path a paid open edition takes, so failures are recorded in one place
     #[AdminRoute('/{entityId}/release-to-lab')]
     public function releaseToLab(AdminContext $context, Request $request): RedirectResponse
     {

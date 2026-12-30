@@ -13,16 +13,10 @@ namespace c975L\GalleryBundle\Email;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-/**
- * The letters a print order sends, as templates an admin rewrites rather than Twig files only a developer can touch -
- * the same shape as PaymentBundle's own provider, whose comment explains the reasoning at length.
- *
- * None of them restates what the customer bought and what it cost: that is the order confirmation's business, and
- * saying it again here would send two e-mails carrying the same thing.
- */
+// Print order emails as admin-editable templates, not restating purchase and price, which the order confirmation already covers
 class GalleryEmailTemplateProvider implements EmailTemplateProviderInterface
 {
-    // The languages this bundle ships a catalogue for, listed rather than read from the site's locales: the translator answers every locale by falling back on the default one, so iterating them would seed a German row holding French sentences
+    // Languages the bundle ships a catalogue for, not the site's locales, since the translator falls back to the default and would seed French as German
     private const array LOCALES = ['fr', 'en', 'es'];
 
     // The name GalleryPrintEmail asks for when a numbered edition is sold
@@ -66,7 +60,7 @@ class GalleryEmailTemplateProvider implements EmailTemplateProviderInterface
                 $this->text('email.edition_sold_certificate', $locale),
                 ['button', null, null, null, $this->trans('email.edition_sold_verify', $locale), '{{ certificate_url }}'],
             ],
-            // No button back to the back-office: the address of an EasyAdmin screen is only generated inside an admin request, and this letter leaves from a customer's checkout. What it carries instead is what the admin needs to find the order - the numbers
+            // No back-office button, as EasyAdmin urls only generate in admin requests and this mail leaves from checkout; it carries the order numbers instead
             self::TEMPLATE_EDITION_SIGNATURE => [
                 $this->text('email.edition_signature_intro', $locale, ['%numbers%' => '{{ numbers }}']),
                 $this->text('email.edition_signature_what_next', $locale),

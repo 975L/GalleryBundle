@@ -59,7 +59,7 @@ class GalleryPrintBasketItemProviderTest extends TestCase
         $this->assertSame('/galerie', $provider->getCatalogueUrl());
     }
 
-    // Everything a basket row is drawn with, none of which PaymentBundle can work out on its own: without the id the page cannot even be rendered, and two sizes of one photograph read as two identical lines without the size
+    // Basket row data PaymentBundle cannot work out: the id to render the page and the size to tell lines apart
     public function testABasketRowIsHandedEverythingItIsDrawnWith(): void
     {
         $offer = $this->createOffer(false);
@@ -194,7 +194,7 @@ class GalleryPrintBasketItemProviderTest extends TestCase
         ];
     }
 
-    // The copy is claimed by an UPDATE and the order's own collection stays empty until it is read back, so the provider tells the sender itself that the order holds a numbered copy - asking the order answered no on every sale, and the print went to the lab unsigned
+    // The provider tells the sender itself about a numbered copy, asking the order having answered no and sent prints unsigned
     public function testAPaidNumberedEditionIsQueuedAsALimitedEdition(): void
     {
         $offer = $this->createOffer(true);

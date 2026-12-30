@@ -12,8 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\Attributes\Group;
 
-// assets/js/gallery-media-selection.js run over the toolbar gallery_category_edit.html.twig renders
-// Two of the things it does have no markup of their own to be read for: the "select all" box being left indeterminate over a partial selection - a state nothing but a script can set - and Enter in a text box reaching the button of its own group rather than the form's first submit, which is what a browser would do on its own and which would move the medias when the person meant to credit them
+// Tests gallery-media-selection.js: the indeterminate "select all" box and Enter reaching its own group's button, not the form's first submit
 #[Group('browser')]
 class GalleryMediaSelectionBehaviourTest extends JsCase
 {

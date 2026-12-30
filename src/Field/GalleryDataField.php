@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Field;
 use EasyCorp\Bundle\EasyAdminBundle\Contracts\Field\FieldInterface;
 use EasyCorp\Bundle\EasyAdminBundle\Field\FieldTrait;
 
-// The fields a site adds to a gallery or to a media, rendered from the form type it declares (see c975L\GalleryBundle\Contract\GalleryCustomizationProviderInterface). A field of its own rather than one of EasyAdmin's: an untyped field resolves off the Doctrine type, and a json column resolves to ArrayField, whose configurator hands the form type collection options ("allow_add", "entry_type"...) a plain form knows nothing of - TextField's own refuses the array outright
+// Own field for site custom forms, as EasyAdmin resolves a json column to ArrayField, whose collection options a plain form rejects
 final class GalleryDataField implements FieldInterface
 {
     use FieldTrait;

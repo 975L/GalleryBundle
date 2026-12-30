@@ -89,7 +89,7 @@ class GalleryMediaBatchUploadTypeTest extends TestCase
         );
     }
 
-    // The uploaded file is what the highres derivative is cut from, so the ceiling has to clear an original rather than a web-sized copy - lowering it silently caps the quality of every media added from then on
+    // The highres is cut from the uploaded file, so the ceiling must fit an original or quality is silently capped
     public function testBuildFormAcceptsAnUploadUpToTwentyMegabytes(): void
     {
         $added = $this->buildFields(['category_title' => 'Voyages']);
@@ -122,7 +122,7 @@ class GalleryMediaBatchUploadTypeTest extends TestCase
         $this->assertSame('label.gallery_upload_batch_too_large', $attr['data-gallery-upload-limits-batch-message-value']);
     }
 
-    // A batch of fifty photos is minutes of transfer and processing, and a screen showing nothing of it reads as a submit that never took - the bar is UiBundle's, armed over the ceilings this form already declares (see UploadProgress)
+    // A large batch takes minutes, so UiBundle's progress bar is armed with the form's ceilings to show it
     public function testConfigureOptionsArmsTheProgressBarAlongsideTheCeilings(): void
     {
         $type = $this->createType();

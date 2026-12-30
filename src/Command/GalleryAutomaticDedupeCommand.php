@@ -21,7 +21,7 @@ use Symfony\Component\Console\Input\InputOption;
 use Symfony\Component\Console\Output\OutputInterface;
 use Symfony\Component\Console\Style\SymfonyStyle;
 
-// One-off, for a site updated before findOrCreateAutomatic() took back the gallery a lost v1.12 flag left behind, which wrote a "latest-2" beside it: the original keeps its url, indexed and linked from menus for longest, and takes the flag back, the duplicate is removed and its url redirected there
+// One-off repair of a duplicate "latest-2" gallery: the original keeps its url and takes the flag back, the duplicate is removed and redirected
 #[AsCommand(
     name: 'c975l:gallery:automatic:dedupe',
     description: 'Merge the automatic gallery written beside the one a lost flag left behind'

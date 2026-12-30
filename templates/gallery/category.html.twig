@@ -2,17 +2,16 @@
 
 {# Defines specific variables #}
 {% set title = 'label.gallery_page_title'|trans({}, 'gallery') ~ ' - ' ~ category.title %}
-{# The name both layouts read to write the "description"/"og:description" metas, so a category describes itself with the very text it opens with on screen. Handed over as typed: both layouts reduce it with "plain_text" themselves, which is where a rich-text summary has to be detoured - stripping it here as well would glue the lines that filter parts with a space. A gallery with no summary of its own - the automatic one first, written by the bundle with none - falls back on a sentence saying what it holds and where, rather than an empty description, and so does a summary too short to describe the page (ConfigBundle's ContentQualityAnalyzer::DESCRIPTION_MIN_LENGTH, 50), said inside that same sentence with its paragraphs parted by a space so they do not glue #}
+{# Feeds description and og:description with the category summary, or a composed sentence when missing or under 50 chars #}
 {% set categorySummary = category.summarySocialNetwork|default('')|replace({'</p>': ' '})|striptags|trim %}
 {% set summarySocialNetwork = categorySummary|length >= 50 ? category.summarySocialNetwork : ('text.meta_category'|trans({'%category%': category.title, '%site%': config('site-name'), '%summary%': categorySummary}, 'gallery'))|trim %}
-{# What a shared gallery shows of itself: the very face its tile carries on the index - the cover an admin picked, or one of its photos at random for lack of one (see GalleryCategory::getCoverOrRandomMedia()) #}
-{# Read once into a variable: the method draws a fresh media on each call, so asking it twice would test one photo and share another #}
+{# A shared gallery shows its tile image, the cover or a random photo, read once as each call draws a new one #}
 {% set ogMedia = category.coverOrRandomMedia %}
 {% if ogMedia is not null and ogMedia.filename is not null %}
     {% set ogImage = absolute_url(asset(ogMedia.filename)) %}
 {% endif %}
 
-{# Text and data mining reserved in a machine-readable way (the TDMRep protocol, article L. 122-5-3 of the French Intellectual Property Code asking an opt-out to be one a machine reads), where the gallery keeps all rights reserved - an automatic gallery keeping the default, the photographs it gathers being of other galleries. A Creative Commons licence already says what may be done, mining included #}
+{# Machine-readable text and data mining opt-out (TDMRep, article L. 122-5-3 CPI) for galleries keeping all rights reserved #}
 {% block meta %}
     {{ parent() }}
     {% if category is not null and category.licenseUrl is null %}
@@ -28,14 +27,13 @@
 
 {% block content %}
     <twig:c975LGallery:Gallery:Navigation category="{{ category }}" categoriesCount="{{ categoriesCount }}"/>
-    {# The category's own lead-in, before any block: it is the one text every category is meant to have, where the blocks below are whatever an editor chose to compose on top of it #}
-    {# Trix markup through the sanitizer - no nl2br, Trix having encoded its own line breaks #}
+    {# The category's lead-in before any block, Trix markup going through the sanitizer without nl2br as its line breaks are already encoded #}
     {% if category.summarySocialNetwork is not empty %}
         <div class="gallery-category-description">{{ category.summarySocialNetwork|sanitize_html('c975l.rich') }}</div>
     {% endif %}
     {# Editorial heading composed in the back-office, with any of UiBundle's block kinds - renders nothing when the category has none #}
     <twig:c975LUi:Blocks:Blocks blocks="{{ category.blocks }}"/>
-    {# The grid grows instead of turning pages: UiBundle's controller fetches the page the link below already points to and appends its thumbnails. Nothing here is written for it alone - without javascript, and for a crawler, that link is the ordinary link to the next page it looks like #}
+    {# Infinite scroll appends the next page from the link below, which stays a normal link without javascript and for crawlers #}
     <div id="medias" data-controller="infiniteScroll">
         {# UiBundle's own wrapper class: display:contents, so it hosts the hover button's attributes without taking any part in the grid's layout #}
         <div class="block-editable"{% if editUrl %} data-controller="blockEditOverlay" data-edit-label="{{ 'label.edit'|trans({}, 'ui') }}" data-block-edit-url="{{ editUrl }}"{% endif %}>
@@ -60,7 +58,7 @@
         </div>
     </div>
 
-    {# The gallery as the collection it is, listing the photographs this page was served with - the next page publishes its own, numbering them from where this one stopped (see GallerySnippetBuilder). Each entry is addressed under the gallery filing it rather than the one being walked through: an automatic gallery shows photographs of other categories, and GalleryController::media resolves a media within the category its url names #}
+    {# Publishes the gallery collection snippet per page, each photo addressed under the gallery filing it #}
     {% set jsonLd %}{{ gallery_json_ld(
         category,
         medias|map(media => {name: media.title|default(category.title), url: absolute_url(localized_path('gallery_media', {category: media.category.slug, slug: media.slug}))}),

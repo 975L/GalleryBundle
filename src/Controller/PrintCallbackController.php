@@ -20,16 +20,7 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 
-/**
- * Where a lab says an order has moved on.
- *
- * The payload is only ever read as a name: which order this is about. What that order's state now is comes from asking
- * the lab itself, because a print lab does not sign its callbacks and this url is public - anybody could post that
- * every order has shipped. The worst a forged call can do here is have this site make one request to its own lab.
- *
- * Outside the gallery's configurable prefix, for the reason PrintFileController is: renaming "gallery" to "photos" in
- * the dashboard must not silence the labs already posting here.
- */
+// Lab callback only names the order and the state is asked from the lab, as print labs do not sign callbacks; outside the gallery prefix so renaming is safe
 class PrintCallbackController extends AbstractController
 {
     public function __construct(

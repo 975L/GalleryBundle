@@ -12,8 +12,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 
 use PHPUnit\Framework\TestCase;
 
-// The scaffolded gallery.css is a hand-maintained copy of the token defaults, so it drifts on its own
-// Only this bundle's own tokens are asserted: the colors, fonts and shapes it reads from UiBundle are offered by that bundle's own themes/ui.css, or admin-editable and deliberately absent from both
+// The scaffolded gallery.css drifts, so only this bundle's own tokens are asserted
 class ScaffoldThemeTest extends TestCase
 {
     // A. Every token the bundle declares is offered, so the file stays the single place to look
@@ -68,11 +67,8 @@ class ScaffoldThemeTest extends TestCase
         ));
     }
 
-    /**
-     * Every "--gallery-" token this bundle's own sass reads, whatever the rule reading it.
-     *
-     * @return array<string, true>
-     */
+    // Every "--gallery-" token this bundle's own sass reads, whatever the rule reading it.
+    /** @return array<string, true> */
     private function tokensReadFromSass(): array
     {
         $root = \dirname(__DIR__, 2) . '/sass';
@@ -95,11 +91,8 @@ class ScaffoldThemeTest extends TestCase
         return $tokens;
     }
 
-    /**
-     * Declarations of the compiled :root - the defaults actually served, rather than the sass that produced them.
-     *
-     * @return array<string, string>
-     */
+    // Declarations of the compiled :root - the defaults actually served, rather than the sass that produced them.
+    /** @return array<string, string> */
     private function compiledRoot(): array
     {
         $path = \dirname(__DIR__, 2) . '/public/css/styles.css';
@@ -128,11 +121,8 @@ class ScaffoldThemeTest extends TestCase
         return $this->declarations((string) file_get_contents($path));
     }
 
-    /**
-     * Token => value, whether the line is commented out (the scaffold) or not (the compiled sheet).
-     *
-     * @return array<string, string>
-     */
+    // Token => value, whether the line is commented out (the scaffold) or not (the compiled sheet)
+    /** @return array<string, string> */
     private function declarations(string $css): array
     {
         preg_match_all('/(--[a-z0-9-]+):\s*([^;]+);/', $css, $matches, PREG_SET_ORDER);

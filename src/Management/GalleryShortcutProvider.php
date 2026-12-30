@@ -15,7 +15,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\GalleryBundle\Controller\Management\GalleryShortcutController;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// Grouped with the other test switches, next to PaymentBundle's and ShopBundle's: an admin who put the payments into rehearsal is about to look for the lab's own rehearsal in the same row, and the two being apart is how a site ends up charging for real while printing nothing
+// Grouped with PaymentBundle and ShopBundle test switches, so live charges with no printing are not overlooked
 class GalleryShortcutProvider implements ShortcutProviderInterface
 {
     public function __construct(

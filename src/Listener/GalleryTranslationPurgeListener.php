@@ -20,7 +20,7 @@ use Doctrine\ORM\Event\PostRemoveEventArgs;
 use Doctrine\ORM\Event\PreRemoveEventArgs;
 use Doctrine\ORM\Events;
 
-// Takes a row's translations away with the row, as ShopBundle's ShopTranslationPurgeListener does for a product - they name their owner rather than pointing at it (see UiBundle's Translation), so no foreign key cascades them, and a new row landing on the same id would inherit them
+// Purges a row's translations on deletion, no foreign key doing it, so a new row with the same id cannot inherit them
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postRemove)]
 class GalleryTranslationPurgeListener

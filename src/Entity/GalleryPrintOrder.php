@@ -17,8 +17,7 @@ use Doctrine\DBAL\Types\Types;
 use Doctrine\ORM\Mapping as ORM;
 use Symfony\Component\Validator\Constraints as Assert;
 
-// One shipment a lab is asked to print, holding the copies it carries. Written once the basket is paid and never before: a basket that is never paid for leaves nothing behind
-// Deliberately not merged with the basket it comes from - a basket is what a customer bought, this is what a printer was told, and the two part ways as soon as an order is refused, retried or sent to a different lab than the one configured today
+// A lab shipment created once the basket is paid, separate from it since an order can be refused, retried or sent to another lab
 #[ORM\Entity(repositoryClass: \c975L\GalleryBundle\Repository\GalleryPrintOrderRepository::class)]
 #[ORM\Table(name: 'gallery_print_order')]
 class GalleryPrintOrder implements \Stringable
@@ -36,7 +35,7 @@ class GalleryPrintOrder implements \Stringable
 
     public const STATE_CANCELLED = 'cancelled';
 
-    // The lab refused it, or could not be reached often enough to keep trying. Reads like pending to the admin, who retries or orders it by hand, but is kept apart so a genuine refusal is not lost among the orders simply waiting
+    // Refused or repeatedly unreachable, handled like pending by the admin but kept apart so real refusals are not lost
     public const STATE_FAILED = 'failed';
 
     // The states an order can still be moved out of: those where a lab is holding it. A pending or failed order is a human's business, and a shipped or cancelled one is over
@@ -66,7 +65,7 @@ class GalleryPrintOrder implements \Stringable
     #[Assert\Length(max: 20)]
     private string $state = self::STATE_PENDING;
 
-    // What the lab said when it refused, kept verbatim for the admin who has to decide whether to retry or to reprice - a refusal is nearly always about the file or the format, and the message is what says which
+    // The lab's refusal message kept verbatim, to decide whether to retry or reprice
     #[ORM\Column(type: Types::TEXT, nullable: true)]
     private ?string $lastError = null;
 

@@ -57,7 +57,7 @@ class GalleryPrintOrderRepository extends ServiceEntityRepository
         ;
     }
 
-    // The orders a lab is holding, which the nightly synchronisation asks it about (see GalleryPrintSyncCommand). A reference is what makes an order askable at all, an order without one having never been accepted
+    // Orders a lab is holding, for the nightly sync; an order without reference was never accepted and cannot be asked about
     /** @return list<GalleryPrintOrder> */
     public function findTracked(): array
     {
@@ -71,7 +71,7 @@ class GalleryPrintOrderRepository extends ServiceEntityRepository
         ;
     }
 
-    // Moves an order the lab is still holding, and answers whether this call is the one that moved it. The database is the lock: a callback the lab replayed and the nightly command can both read the same state, but only one of them updates a row still held by a lab, and only that one goes on to write the letter (see GalleryPrintOrderTracker)
+    // Moves a lab-held order and says if this call did it, the database locking so a replayed callback and cron send one letter
     public function claim(GalleryPrintOrder $order, string $state, ?\DateTimeImmutable $shippedAt): bool
     {
         return 0 < $this->createQueryBuilder('o')

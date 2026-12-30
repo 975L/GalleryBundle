@@ -16,7 +16,7 @@ use c975L\GalleryBundle\Entity\GalleryPrintFormat;
 use c975L\UiBundle\Contract\TranslatedRowInterface;
 use c975L\UiBundle\Service\AbstractRowTranslator;
 
-// What this gallery says in another language - the words typed on a category, a photograph and a print format, stored beside the row as a page's are (see SiteBundle's PageTranslator), slugs, files, SKUs and credits left out, and nothing read at all on a single-language site
+// Translations of category, photo and print format words stored beside the row, nothing read on single language sites
 class GalleryTranslator extends AbstractRowTranslator
 {
     // The vocabulary this bundle's rows are named with, the way Page and Product name theirs - a plain string, no foreign key ever pointing at it (see UiBundle's Translation)

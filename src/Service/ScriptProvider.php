@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Service;
 use c975L\UiBundle\Contract\BundleScriptAdminProviderInterface;
 use c975L\UiBundle\Contract\BundleScriptProviderInterface;
 
-// Two entrypoints, each starting its own Stimulus app: the public pages' own controllers, and the one the EasyAdmin upload screen needs (see assets/controllers-admin.js). Both are tagged in services.yaml and need their own importmap.php entry, declared by Management\ImportmapProvider
+// Two entrypoints with their own Stimulus apps (public and EasyAdmin upload), tagged and declared in importmap.php
 class ScriptProvider implements BundleScriptProviderInterface, BundleScriptAdminProviderInterface
 {
     public function getScripts(): array

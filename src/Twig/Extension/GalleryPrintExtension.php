@@ -16,13 +16,7 @@ use c975L\GalleryBundle\Service\GalleryPrintService;
 use c975L\GalleryBundle\Service\GalleryTranslator;
 use Twig\Attribute\AsTwigFunction;
 
-/**
- * What a public page has to know about prints, which is the least possible.
- *
- * A template asks "is this one for sale" and gets a plain yes or no, whatever the reason - the shop is closed, the
- * photograph was not marked, its original is gone, no format fits it. Every one of those answers false, and no template
- * should have to know which.
- */
+// Templates ask only whether a photo is for sale, all closed, unmarked, missing or unfit cases answering false
 class GalleryPrintExtension
 {
     public function __construct(
@@ -44,7 +38,7 @@ class GalleryPrintExtension
     {
         $offers = $this->printService->getOffers($media);
 
-        // The one place a public page reads a format, so the language being read is laid on here rather than at each of the three that ask - the paper's own name included, which is what the offers are then grouped under (see GalleryTranslator::apply)
+        // The single place public pages read formats, so translation is applied here, including paper names
         $this->galleryTranslator->apply(array_map(static fn (PrintOffer $offer) => $offer->format, $offers));
 
         usort($offers, static fn (PrintOffer $a, PrintOffer $b): int => (int) $a->format->getPrice() <=> (int) $b->format->getPrice());
@@ -52,17 +46,8 @@ class GalleryPrintExtension
         return $offers;
     }
 
-    /**
-     * The same offers, gathered under the paper they are printed on and each group ordered by price.
-     *
-     * Grouped here and not in the template, Twig having no filter for it - and grouped at all because four papers
-     * across three sizes is twelve near-identical lines, where four described headings is a choice a visitor can make.
-     *
-     * A catalogue whose formats carry no paper comes back as one group keyed on the empty string, which the template
-     * draws as the flat list it drew before.
-     *
-     * @return array<string, list<PrintOffer>>
-     */
+    // Offers grouped by paper and sorted by price, paperless ones under an empty key shown as a flat list
+    /** @return array<string, list<PrintOffer>> */
     #[AsTwigFunction('gallery_print_offers_by_paper')]
     public function getOffersByPaper(GalleryMedia $media): array
     {

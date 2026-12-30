@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Service;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use Symfony\Component\String\Slugger\SluggerInterface;
 
-// Builds the slug a media is reached by under its category (see GalleryController::media) and stored under on disk (see GalleryMedia::getVichMediaPath) - one service rather than one rule per screen, the three ways a media comes into being all needing the same one: a batch upload, the admin's own edit form and an import
+// Builds the slug used in the url and on disk, one service for batch upload, edit form and import
 class GalleryMediaSlugger
 {
     // What an untitled media falls back to, so it still gets a url and a filename of its own - the suffixing below then tells such medias apart within their category
@@ -30,11 +30,10 @@ class GalleryMediaSlugger
         $media->setSlug($this->generate($media, $preferred));
     }
 
-    // $preferred is for an import, which carries the slug the media already had: honoured when it is still free, so a round-trip through an export leaves the public urls where they were
-    // Suffixed rather than refused on a collision, unlike a category's slug (see GalleryCategoryCrudController): a batch straight off a camera legitimately carries the same name twice, and an upload of fifty files can't stop on a form error halfway
+    // Keeps an imported slug if free so public urls survive, suffixing collisions rather than failing a batch upload
     public function generate(GalleryMedia $media, ?string $preferred = null): string
     {
-        // An empty preference is no preference at all rather than a request for the FALLBACK below: the slug field emptied on the edit form is how an admin asks for one rebuilt from the title (see GalleryMediaCrudController::updateEntity)
+        // An empty preference means none, as emptying the slug field asks for one rebuilt from the title
         $preferred = '' !== trim((string) $preferred) ? $preferred : null;
 
         $base = strtolower($this->slugger->slug((string) ($preferred ?? $media->getTitle()))->toString());

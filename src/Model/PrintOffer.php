@@ -13,13 +13,7 @@ namespace c975L\GalleryBundle\Model;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Entity\GalleryPrintFormat;
 
-/**
- * A photograph at one size - what is actually bought, and what a basket line holds.
- *
- * Neither the photograph nor the format is sellable alone, so neither is what the checkout is handed. The pair has no
- * table of its own either: it is the catalogue crossed with what is marked printable, and writing a row per crossing
- * would mean maintaining a hundred rows an admin never asked for.
- */
+// A photograph at one size, what is bought and held by a basket line, computed from catalogue and printable photos with no table
 readonly class PrintOffer
 {
     public function __construct(
@@ -34,11 +28,8 @@ readonly class PrintOffer
         return sprintf('%d:%s', (int) $this->media->getId(), (string) $this->format->getSlug());
     }
 
-    /**
-     * Reads back what getId() wrote, or null when the string is not one it produced.
-     *
-     * @return array{0: int, 1: string}|null
-     */
+    // Reads back what getId() wrote, or null when the string is not one it produced.
+    /** @return array{0: int, 1: string}|null */
     public static function parseId(int | string $id): ?array
     {
         if (!\is_string($id) || !str_contains($id, ':')) {

@@ -20,7 +20,7 @@ use EasyCorp\Bundle\EasyAdminBundle\Router\AdminUrlGeneratorInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-// The files this bundle's own rows declare: each media's image, and the video of the ones hosting their own. Only the file the row names is looked for, never the sizes derived from it (see GalleryMedia::getThumbnailFilename()): those are rebuilt from the stored image, where a file a row names is one nothing can bring back
+// Only files the rows name are declared (images and own videos), derived sizes being rebuildable
 class GalleryFilesHealthCheckProvider extends AbstractDeclaredFilesHealthCheckProvider
 {
     // Named here rather than restated as a literal wherever a row of this kind is picked out
@@ -74,7 +74,7 @@ class GalleryFilesHealthCheckProvider extends AbstractDeclaredFilesHealthCheckPr
     private function editUrl(GalleryMedia $media): ?string
     {
         return null === $media->getId() ? null : $this->adminUrlGenerator
-            // No category carried, unlike every other link to a media's form: a defect is reported on the photograph and not on the gallery it sits in, so leaving the form lands on the library's contact sheet (see GalleryMediaCrudController::index())
+            // No category carried, so leaving the form lands on the library contact sheet rather than a gallery
             ->unsetAll()
             ->setController(GalleryMediaCrudController::class)
             ->setAction(Action::EDIT)

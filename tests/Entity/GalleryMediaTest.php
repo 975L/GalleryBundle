@@ -232,7 +232,7 @@ class GalleryMediaTest extends TestCase
         $this->assertFalse($media->isVideo());
     }
 
-    // A self-hosted video is the one player whose real shape the browser reads off the file itself, so the stylesheet lets it dictate it (see .gallery-video--video) - the entity has nothing to reserve on its behalf
+    // A self-hosted video's shape is read off the file, so the entity reserves nothing
     public function testASelfHostedVideoTakesTheDefaultRatio(): void
     {
         $this->assertSame('16 / 9', new GalleryMedia()->setVideoFilename('skate.mp4')->getAspectRatio());
@@ -304,7 +304,7 @@ class GalleryMediaTest extends TestCase
         $this->assertTrue(new GalleryMedia()->setWatermark(true)->wantsWatermark());
     }
 
-    // The watermark answers for the file being stored, not for the media: a stamped file carries the signature in its pixels, so nothing is kept once the upload is over and a media read back from the database asks the question again
+    // The watermark is in the file's pixels and nothing is kept, so it is asked again on each upload
     public function testTheWatermarkIsNotStoredOnTheMedia(): void
     {
         $properties = new \ReflectionClass(GalleryMedia::class)->getProperties();

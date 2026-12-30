@@ -13,7 +13,6 @@ namespace c975L\GalleryBundle\Tests\Repository;
 use c975L\GalleryBundle\Entity\GalleryCategory;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 use c975L\GalleryBundle\Repository\GalleryMediaRepository;
-use Doctrine\DBAL\Platforms\AbstractPlatform;
 use Doctrine\DBAL\Platforms\MariaDBPlatform;
 use Doctrine\DBAL\Platforms\MySQLPlatform;
 use Doctrine\DBAL\Platforms\PostgreSQLPlatform;
@@ -233,95 +232,5 @@ class GalleryMediaRepositoryTest extends TestCase
         new \ReflectionProperty(GalleryMedia::class, 'createdAt')->setValue($media, new \DateTimeImmutable($date));
 
         return $media;
-    }
-}
-
-// visibleSummaryRows() and findMediasById() read the table through the connection and the ORM, which have no in-memory equivalent without a real EntityManager - the rows are handed over here instead, parent constructor never invoked, so summarizeVisibleByCategories()' own pairing is exercised for real
-class GalleryMediaRepositorySummaryFixture extends GalleryMediaRepository
-{
-    public int $reads = 0;
-
-    /**
-     * @param list<array<string, string>> $rows
-     * @param list<GalleryMedia>          $medias
-     */
-    public function __construct(private readonly array $rows, private readonly array $medias)
-    {
-    }
-
-    // Exposes the protected platform switch to the test
-    public static function random(AbstractPlatform $platform): string
-    {
-        return static::randomFunction($platform);
-    }
-
-    #[\Override]
-    protected function visibleSummaryRows(array $categoryIds): array
-    {
-        ++$this->reads;
-
-        return $this->rows;
-    }
-
-    #[\Override]
-    protected function findMediasById(array $ids): array
-    {
-        return $this->medias;
-    }
-}
-
-// findAdjacent()/findEdge() go through Doctrine's real QueryBuilder/DQL internals (no in-memory equivalent to stub without a real EntityManager) - overriding them directly here with the same position/id ordering the real DQL applies, parent constructor never invoked, mirrors ConfigRepositoryFindOneBySlugFixture in ConfigBundle/SiteBundle. This exercises findPreviousAndNext()'s own wraparound/fallback orchestration for real, while the query construction itself is left to manual/functional verification
-class GalleryMediaRepositoryFindAdjacentFixture extends GalleryMediaRepository
-{
-    public function __construct(private readonly array $medias)
-    {
-    }
-
-    #[\Override]
-    protected function findAdjacent(GalleryCategory $category, GalleryMedia $media, string $direction): ?GalleryMedia
-    {
-        $ordered = $this->medias;
-        usort($ordered, static fn (GalleryMedia $a, GalleryMedia $b): int => $a->getPosition() <=> $b->getPosition() ?: $a->getId() <=> $b->getId());
-
-        $index = array_search($media, $ordered, true);
-        if (false === $index) {
-            return null;
-        }
-
-        return 'next' === $direction ? ($ordered[$index + 1] ?? null) : ($index > 0 ? $ordered[$index - 1] : null);
-    }
-
-    #[\Override]
-    protected function findEdge(GalleryCategory $category, string $edge): ?GalleryMedia
-    {
-        if ([] === $this->medias) {
-            return null;
-        }
-
-        $ordered = $this->medias;
-        usort($ordered, static fn (GalleryMedia $a, GalleryMedia $b): int => $a->getPosition() <=> $b->getPosition() ?: $a->getId() <=> $b->getId());
-
-        return 'first' === $edge ? $ordered[0] : $ordered[array_key_last($ordered)];
-    }
-}
-
-// latestMedias() reads the table through Doctrine's own QueryBuilder, which has no in-memory equivalent to stub without a real EntityManager - the same filtering and the same ordering are applied here instead, parent constructor never invoked, so findLatest()'s window and its fallback are exercised for real
-class GalleryMediaRepositoryLatestFixture extends GalleryMediaRepository
-{
-    public function __construct(private readonly array $medias)
-    {
-    }
-
-    #[\Override]
-    protected function latestMedias(?\DateTimeImmutable $since, int $limit): array
-    {
-        $medias = array_filter(
-            $this->medias,
-            static fn (GalleryMedia $media): bool => null === $since || $media->getCreatedAt() >= $since
-        );
-
-        usort($medias, static fn (GalleryMedia $a, GalleryMedia $b): int => $b->getCreatedAt() <=> $a->getCreatedAt());
-
-        return \array_slice($medias, 0, $limit);
     }
 }

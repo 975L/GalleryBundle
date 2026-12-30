@@ -19,17 +19,7 @@ use Imagine\Image\Box;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 
-/**
- * The certificate of authenticity - the sheet that is signed by hand and posted, and the page anyone can check it
- * against.
- *
- * Two objects for one claim. The paper is what the buyer keeps and what carries a signature; the page is what makes the
- * claim verifiable by somebody who was not there - a buyer reselling the print in ten years, a gallery asked to take it.
- * Neither is the register: the register is the rows, and both of these only read them.
- *
- * Uses the ecosystem's own generator (see PaymentBundle's InvoiceService, which renders invoices the same way), so a
- * site that has themed its invoices has themed its certificates.
- */
+// Certificate of authenticity as signed paper and checkable page, both only reading the rows and using PaymentBundle's PDF generator
 class GalleryCertificateService
 {
     public function __construct(
@@ -47,14 +37,8 @@ class GalleryCertificateService
         return $this->renderMany([$copy]);
     }
 
-    /**
-     * Every certificate of an order in one document, a page each.
-     *
-     * One file and not one download per copy: an order of three numbered prints is three sheets to sign in the same
-     * sitting, and asking for them one at a time is how one gets forgotten in the envelope.
-     *
-     * @param list<GalleryPrintCopy> $copies
-     */
+    // All certificates of an order in one document, one page each, so none is forgotten when signing
+    /** @param list<GalleryPrintCopy> $copies */
     public function renderMany(array $copies): ?string
     {
         $numbered = [];
@@ -63,7 +47,7 @@ class GalleryCertificateService
             if (null !== $copy->getNumber() && null !== $copy->getCertificate()) {
                 $url = $this->getVerificationUrl($copy);
 
-                // Everything the sheet states is read off the copy's own row, frozen at the sale (see PrintCopySnapshot) - reading the entity again is exactly what would let a retitled photograph contradict a certificate already signed. The reproduction below is the one thing taken from the photograph, because there is nowhere else to take it from
+                // Certificate data is read from the copy frozen at sale, only the reproduction coming from the photograph
                 $numbered[] = [
                     'copy' => $copy,
                     'verificationUrl' => $url,
@@ -83,16 +67,7 @@ class GalleryCertificateService
     // How wide the reproduction is rendered before being inlined - a thumbnail on a sheet, not a print: past this it only weighs on a pdf nobody zooms into
     private const int PHOTO_WIDTH = 600;
 
-    /**
-     * The photograph itself, small, inlined as a data uri - so the sheet shows what it certifies rather than naming it.
-     *
-     * Converted to jpeg rather than inlined as it sits on disk: the stored derivative is a webp, which the pure-php
-     * engine of this ecosystem does not draw (see UiBundle's DompdfGenerator), and a certificate has to come out the
-     * same whichever engine the server carries.
-     *
-     * Null whenever there is nothing to show - a photograph deleted for good since the sale, a file gone from under it.
-     * The sheet then states its facts without a reproduction, which is a certificate still.
-     */
+    // Small jpeg data uri of the photo, since the pure-PDF engine cannot draw webp; null if gone, the certificate staying valid without it
     private function getPhoto(GalleryPrintCopy $copy): ?string
     {
         $filename = $copy->getMedia()?->getFilename();
@@ -139,7 +114,7 @@ class GalleryCertificateService
         );
     }
 
-    // What the file is called when it is downloaded - the photograph and the rank, so a folder of certificates sorts itself. Read off the live photograph on purpose, unlike everything the sheet states: this names a download an admin is about to open, not the document
+    // Download filename from photo and rank, read live on purpose since it only names the admin's file
     public function getFilename(GalleryPrintCopy $copy): string
     {
         return sprintf('certificat-%s-%d-%d.pdf', $copy->getMedia()?->getSlug() ?? 'tirage', (int) $copy->getNumber(), (int) $copy->getMedia()?->getEditionSize());

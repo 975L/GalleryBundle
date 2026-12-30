@@ -16,7 +16,7 @@ use c975L\GalleryBundle\Service\GalleryMediaMover;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// What an editor sets on a gallery and its medias beyond their texts, as their screens do: a gallery's license, a media's rights, embed address, rank and gallery, a move carrying its files and leaving a redirect
+// What an editor sets beyond the texts: a gallery's licence, a media's rights, embed address, rank and gallery, a move leaving a redirect
 class GalleryMediaTools
 {
     public function __construct(

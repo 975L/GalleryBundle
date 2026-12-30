@@ -20,7 +20,7 @@ use Symfony\Component\DependencyInjection\ParameterBag\ParameterBagInterface;
 use Symfony\Component\Filesystem\Filesystem;
 use Symfony\Component\HttpFoundation\File\File;
 
-// Vich's own "delete_on_update"/"delete_on_remove" only handles a GalleryMedia's own stored (medium) file - the -thumb/-highres siblings UiBundle's VichImageResizeListener generates alongside it, and the -original it copies aside when the media asks for one, are plain files Vich has no idea about, so they're removed here. Single place responsible for that, on every path: file replaced (preUpdate), media deleted from the CRUD, category cascade, or import replacing a category's whole collection through orphanRemoval (preRemove). Priority 100 on preUpdate runs this before Vich's own "clean" listener (priority 50, see VichUploaderExtension::registerListeners) has a chance to erase the old filename, so GalleryMedia::getFilename() here still reflects the file being replaced. The actual deletion is deferred to postFlush so a failed flush never removes still-in-use files. #[AsDoctrineListener] only reads the class-level attribute (TARGET_CLASS) - Doctrine then calls whichever method matches each tagged event's name, hence one attribute per event here rather than per method.
+// Removes thumb, highres and original files Vich ignores, on replace or removal, before Vich clears the name (priority 100), deleting after postFlush
 #[AsDoctrineListener(event: Events::preUpdate, priority: 100)]
 #[AsDoctrineListener(event: Events::preRemove)]
 #[AsDoctrineListener(event: Events::postFlush)]
@@ -66,7 +66,7 @@ class GalleryMediaDerivativeCleanupListener
             }
         }
 
-        // Vich knows nothing of it either, it being a plain copy taken before the resize (see UiBundle's VichImageResizeListener::keepOriginal) - a media deleted with its original left behind would leave the heaviest file of the set on disk, and the one nothing links to any more
+        // Vich ignores the kept original, so it is deleted here or the heaviest, unlinked file would stay on disk
         if (null !== $media->getOriginalFilename()) {
             $this->pendingRemovals[] = $projectDir . '/' . GalleryMedia::ORIGINAL_DIRECTORY . '/' . $media->getOriginalFilename();
         }
@@ -81,8 +81,7 @@ class GalleryMediaDerivativeCleanupListener
         $filesystem = new Filesystem();
         $filesystem->remove($this->pendingRemovals);
 
-        // A category deleted with its medias leaves its own directory behind on both sides, empty and named after a slug nothing points at any more - it is what the medias of one category are grouped under (see GalleryMedia::getVichMediaPath)
-        // Only ever removed once actually empty, so a directory still holding a stored (medium) file - Vich removes those in this very postFlush, and nothing guarantees it has run first - is simply left alone rather than fought over
+        // Removes a deleted category's directories once empty; one still holding files, which Vich may remove later, is left alone
         foreach ($this->emptyDirectories() as $directory) {
             $filesystem->remove($directory);
         }

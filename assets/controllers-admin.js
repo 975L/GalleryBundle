@@ -1,9 +1,17 @@
+/*
+ * (c) 2026: 975L <contact@975l.com>
+ * (c) 2026: Laurent Marquet <laurent.marquet@laposte.net>
+ *
+ * This source file is subject to the MIT license that is bundled
+ * with this source code in the file LICENSE.
+ */
+
 import { startStimulusApp } from '@symfony/stimulus-bundle';
 import GalleryMediaSelectionController from './js/gallery-media-selection.js';
 import GalleryMediaSortController from './js/gallery-media-sort.js';
 import GalleryUploadLimitsController from './js/gallery-upload-limits.js';
 
-// Back-office controllers, used only in EasyAdmin. Loaded as its own <script type="module"> tag (see importmap.php). One Stimulus application per page: every c975L barrel joins the same one, whichever loads first starting it
+// EasyAdmin-only controllers in their own module script, all c975L barrels sharing one Stimulus application
 globalThis.c975lStimulusApp ??= startStimulusApp();
 const app = globalThis.c975lStimulusApp;
 

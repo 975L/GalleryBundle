@@ -17,16 +17,7 @@ use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 
-/**
- * Where a numbered print is checked.
- *
- * Public and deliberately plain: what it says is that this token belongs to this photograph, at this rank of an edition
- * of that size, sold on that date. Nothing about the buyer - a certificate proves a print, it does not publish who owns
- * it.
- *
- * Outside the gallery's configurable prefix, and outside its style. This url is printed on paper: it has to keep
- * working after the dashboard renames "gallery" to "photos", and after the site is redesigned twice.
- */
+// Public check of a numbered print, without buyer data; printed on paper, so outside the configurable prefix and style to keep working after renames
 class CertificateController extends AbstractController
 {
     public function __construct(
@@ -40,7 +31,7 @@ class CertificateController extends AbstractController
     {
         $copy = $this->copyRepository->findByCertificate($certificate);
 
-        // An unknown token and an unsold number answer the same way: there is nothing here. A certificate that does not resolve is precisely what a forged one looks like, and saying more would help whoever made it
+        // An unknown token and an unsold number get the same answer, as saying more would help a forger
         if (null === $copy || null === $copy->getNumber()) {
             throw new NotFoundHttpException();
         }

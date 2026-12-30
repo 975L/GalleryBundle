@@ -25,7 +25,7 @@ use Symfony\Component\Messenger\Event\WorkerMessageHandledEvent;
 use Symfony\Component\Messenger\MessageBusInterface;
 use Symfony\Contracts\Service\ResetInterface;
 
-// Holds what a paid order sends - the edition's letters and the message to the lab - until the payment's transaction is committed (see PaymentBundle's BasketService::deliver), then sends it once; an order the rollback took away is dropped
+// Holds paid order emails and lab message until the payment commits, sending once; rolled back orders are dropped
 #[AsDoctrineListener(event: Events::postFlush)]
 #[AsEventListener(event: KernelEvents::TERMINATE, method: 'release')]
 #[AsEventListener(event: ConsoleEvents::TERMINATE, method: 'release')]

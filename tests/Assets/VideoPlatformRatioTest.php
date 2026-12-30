@@ -13,8 +13,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 use c975L\UiBundle\Video\VideoPlatform;
 use PHPUnit\Framework\TestCase;
 
-// The shape of a player is declared twice by necessity - in UiBundle's registry, which is PHP, and in this bundle's stylesheet, which is what actually frames it, a CSP forbidding the inline style that would carry the value across
-// Nothing keeps the two in step at runtime, so this does: declaring a platform in the registry without giving it a ratio here fails the build rather than shipping a portrait video in a landscape frame
+// Fails the build if a platform in UiBundle's registry has no aspect ratio in the stylesheet, as CSP forbids passing it inline
 class VideoPlatformRatioTest extends TestCase
 {
     private const string VARIABLES = 'sass/_variables.scss';
@@ -55,7 +54,7 @@ class VideoPlatformRatioTest extends TestCase
         $this->assertMatchesRegularExpression('/\.gallery-video\s*\{[^}]*aspect-ratio:\s*var\(--gallery-video-ratio-default\)/s', $this->read(self::STYLESHEET));
     }
 
-    // A video of the site's own is the one player carrying no declared shape - the browser reads it off the file, so what has to be guarded is the cap keeping a portrait one inside the viewport, and the fact that it is spelled as a height where a framed player's is spelled as a width
+    // A self-hosted video has no declared shape, so only the portrait cap, spelled as a height, is guarded
     public function testAVideoOfTheSitesOwnIsCappedByTheViewportHeight(): void
     {
         $this->assertMatchesRegularExpression('/--gallery-video-self-hosted-max-height:\s*70vh;/', $this->read(self::VARIABLES));
@@ -67,7 +66,7 @@ class VideoPlatformRatioTest extends TestCase
         );
     }
 
-    // The cap alone would leave a portrait player centred in a box the width of a landscape one, its own border framing empty space and the previous/next arrows stranded in the margin - only the player and its container shrinking to what the browser reads off the file brings them back against it
+    // A cap alone would leave a portrait player in a landscape box with stranded arrows, so player and container shrink to the video
     public function testTheSelfHostedPlayerIsShrunkToTheFilesOwnShape(): void
     {
         $stylesheet = $this->read(self::STYLESHEET);

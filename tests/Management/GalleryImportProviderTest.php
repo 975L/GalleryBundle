@@ -174,8 +174,7 @@ class GalleryImportProviderTest extends TestCase
         rmdir($filesDir);
     }
 
-    // A category exported out of the trash comes back to the trash, its medias each carrying their own flag - and an archive predating the trash imports as what it describes, a category that is not in it
-    // The gallery of the last additions comes back as one on a site that has none - what the archive describes is a site whose automatic gallery is this very category
+    // Trashed exports come back trashed, pre-trash archives as not trashed, and the latest gallery is restored on sites lacking one
     public function testImportTakesTheAutomaticFlagWhenNoGalleryHoldsIt(): void
     {
         $persisted = [];
@@ -213,7 +212,7 @@ class GalleryImportProviderTest extends TestCase
         $this->assertFalse($persisted[0]->isAutomatic());
     }
 
-    // import() only flushes once, at the end: asking the database inside the loop would have both items of the archive see it still empty and keep the flag, so the first one marked wins it and the ones after land as plain galleries
+    // import() flushes once at the end, so only the first automatic mark wins
     public function testImportGivesTheAutomaticFlagToOnlyOneCategoryOfTheSameArchive(): void
     {
         $persisted = [];
@@ -272,7 +271,7 @@ class GalleryImportProviderTest extends TestCase
         $this->assertFalse($medias[1]->isDeleted());
     }
 
-    // Read back for the same reason they are exported (see GalleryExportProvider): a round-trip must not republish what was masked, nor put back on sale what was taken off it - and an archive predating the two keys imports as a media that is neither
+    // Hidden and printable states are read back so a round-trip neither republishes nor relists, old archives getting neither
     public function testImportReadsTheMaskAndTheSaleFlagOfEachMedia(): void
     {
         $persisted = [];
@@ -406,7 +405,7 @@ class GalleryImportProviderTest extends TestCase
         rmdir($filesDir);
     }
 
-    // The replaced medias are gone for good, orphanRemoval deleting their rows: their likes hang off "gallery_media" + id and nothing cascades them, so a media reimported under that very id would read someone else's
+    // Replaced medias' likes hang off "gallery_media" + id and are not cascaded, so a reused id would inherit them
     public function testImportDropsTheLikesOfTheMediasItReplaces(): void
     {
         $oldMedia = new GalleryMedia()->setTitle('Old')->setSlug('old');
@@ -496,7 +495,7 @@ class GalleryImportProviderTest extends TestCase
         $this->removeDir($filesDir);
     }
 
-    // What the upload pipeline recomputes from the re-uploaded stored file is overwritten by the archived files: a high resolution derived from a stored file comes back at its width instead of its own, and every round-trip re-encodes the webp once more
+    // Archived files overwrite recomputed ones, which would lose highres width and re-encode webp on each round-trip
     public function testImportRestoresTheArchivedDerivativesOverTheRecomputedOnes(): void
     {
         $filesDir = $this->createFilesDir([
@@ -530,7 +529,7 @@ class GalleryImportProviderTest extends TestCase
         $this->removeDir($filesDir);
     }
 
-    // The archive says what its files were called, and they go straight back under those names: nothing is handed to Vich, which would name them anew and leave the same gallery answering at different image urls on every site it is synced to
+    // Files go back under their archived names without Vich, keeping the same urls on every synced site
     public function testImportKeepsTheExportedFilenameAndLaysTheFilesUnderIt(): void
     {
         $filesDir = $this->createFilesDir([
@@ -595,7 +594,7 @@ class GalleryImportProviderTest extends TestCase
         $this->removeDir($filesDir);
     }
 
-    // What comes out of an archive is a path an admin uploaded: a name climbing out of the bundle's own media directory is refused, and the file named by Vich instead rather than laid wherever the process can write
+    // An archived name climbing out of the media directory is refused, and Vich names the file instead
     public function testImportRefusesAFilenameLeavingTheBundlesMediaDirectory(): void
     {
         $filesDir = $this->createFilesDir(['ab12_p1.webp' => 'stored-bytes']);
@@ -730,7 +729,7 @@ class GalleryImportProviderTest extends TestCase
         yield 'sold open print' => [null, true];
     }
 
-    // An archive from before the stored files were converted holds a jpeg, where the name it would be restored under says webp - the recomputed file stands rather than being overwritten by bytes it doesn't describe
+    // Old jpeg archives do not overwrite a recomputed webp named file, the extensions differing
     public function testImportKeepsTheRecomputedFileWhenTheArchivedOneCarriesAnotherFormat(): void
     {
         $filesDir = $this->createFilesDir(['ab12_p1.jpg' => 'legacy-jpeg-bytes']);

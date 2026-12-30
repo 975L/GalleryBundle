@@ -1,4 +1,4 @@
-{# The automatic galleries are shown apart, above the rest: "Derniers ajouts" and "Tirages d'art" are what a visitor landing here is meant to open first, and they would otherwise be lost in eighty tiles ordered alphabetically (see GalleryCategoryRepository::findAllOrdered) #}
+{# Automatic galleries shown apart above the rest so they are not lost among many alphabetical tiles #}
 {% set automatic = categories|filter(category => category.automatic) %}
 {% set ordinary = categories|filter(category => not category.automatic) %}
 {# Right click and drag are blocked on the grid rather than on each thumbnail, one controller instead of one per category #}

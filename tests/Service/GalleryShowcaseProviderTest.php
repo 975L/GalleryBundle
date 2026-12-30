@@ -92,7 +92,7 @@ class GalleryShowcaseProviderTest extends TestCase
         $this->assertSame('/demo/gallery/paysages/cretes-au-matin', $medias[0]['url']);
     }
 
-    // The prefix is the demonstration's own, not this site's: it is edited in each back office (ConfigBundle's "gallery-route-prefix"), and a site having renamed it would send the visitor to a segment the demonstration does not answer on
+    // The prefix is the demo's own, as each back office edits its own and a renamed one would not answer on the demo
     public function testGetShowcasesLinksThroughTheDefaultGalleryPrefix(): void
     {
         $rendered = [];
@@ -162,7 +162,7 @@ class GalleryShowcaseProviderTest extends TestCase
         $configService = $this->createStub(ConfigServiceInterface::class);
         $configService->method('get')->willReturnCallback(static fn (string $key): mixed => 'ui-showcase-demo-url' === $key ? $demoUrl : null);
 
-        // The site's own generator, whose paths the demonstration's address is prefixed to - it lays the gallery prefix down as it was handed, the way the router does for a {gallery_prefix} it was given explicitly, behind the base url the request is served under
+        // Site generator lays the given gallery prefix behind the request base url, like the router with an explicit one
         $urlGenerator = $this->createStub(UrlGeneratorInterface::class);
         $urlGenerator->method('getContext')->willReturn(new RequestContext($baseUrl));
         $urlGenerator->method('generate')->willReturnCallback(static fn (string $route, array $parameters = []): string => $baseUrl . ('gallery_category' === $route

@@ -14,8 +14,7 @@ use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use Symfony\Component\Routing\Attribute\AsRoutingConditionService;
 use Symfony\Contracts\Service\ResetInterface;
 
-// The first segment of the public routes, edited in the back office (ConfigBundle's "gallery-route-prefix" entry) and read at each request rather than baked into the router's cache - changing it in the dashboard takes effect straight away, with no cache to clear
-// The routes carry it as a {gallery_prefix} parameter and let this service decide, in their condition, whether the segment they were handed is the configured one: a route matching /{anything}/{category} without that check would swallow every two-segment url of the site
+// Public route prefix read per request from "gallery-route-prefix", routes checking it in their condition to avoid swallowing other urls
 #[AsRoutingConditionService(alias: self::ALIAS)]
 class GalleryRoutePrefix implements ResetInterface
 {
@@ -40,7 +39,7 @@ class GalleryRoutePrefix implements ResetInterface
         return $this->prefix ??= $this->resolve();
     }
 
-    // An empty value would leave the category route mounted at the site root, catching every single-segment url - the default takes over instead, as it does before the entry has been loaded at all (c975l:config:load-all)
+    // Empty prefix falls back to the default, else the category route would catch every single segment url
     private function resolve(): string
     {
         $prefix = trim((string) $this->configService->get(self::SLUG), " \t\n\r\0\x0B/");

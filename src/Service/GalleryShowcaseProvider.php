@@ -18,7 +18,7 @@ use Symfony\Component\Routing\Generator\UrlGeneratorInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 use Twig\Environment;
 
-// Shows both of this bundle's block kinds in a block showcase (see UiBundle's GalleryShowcaseRegistry). Neither fits BlockFixtureProviderInterface: their templates resolve real content live via gallery_block_*() (GalleryBlockExtension), querying the default gallery straight from the database. Rendered here instead, directly against the same components, bypassing those queries.
+// Renders both block kinds in the showcase directly against the components, bypassing their database queries
 class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
 {
     public function __construct(
@@ -53,7 +53,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ];
     }
 
-    // Stand-ins are plain arrays, not GalleryMedia/GalleryCategory: a real media derives its thumbnail filename from its own uploaded file (see GalleryMedia::getThumbnailFilename()), which a site's placeholder image has no sibling of - the components read their attributes the same way either way
+    // Stand-ins are plain arrays, as a placeholder image has no thumbnail sibling a real media would derive
     private function categoriesVariant(array $images): string
     {
         $categories = [];
@@ -87,7 +87,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ]);
     }
 
-    // Every key Category.html.twig and Medias.html.twig read on a category: the cover falls back to a random media on a real entity (GalleryCategory::getCoverOrRandomMedia()), where a stand-in simply names its first one, and "automatic" stays false, the showcase standing for an ordinary gallery rather than one of those gathering their medias
+    // All keys the category components read, the cover being the first media and "automatic" false
     /**
      * @param array{slug: string, title: string, medias: list<array{slug: string, title: string}>} $spec
      * @param list<array<string, mixed>>                                                           $medias
@@ -123,7 +123,7 @@ class GalleryShowcaseProvider implements GalleryShowcaseProviderInterface
         ];
     }
 
-    // Stand-in link to the "ui-showcase-demo-url" site, the only one holding the sample catalog (empty when none is named), built on the default gallery prefix and stripped of the generator's base url, which the demonstration's address already ends on
+    // Stand-in link to "ui-showcase-demo-url", empty if unset, with the default prefix and no generator base url
     /** @param array<string, string> $parameters */
     private function url(string $route, array $parameters): string
     {

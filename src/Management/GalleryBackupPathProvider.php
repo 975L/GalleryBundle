@@ -14,10 +14,10 @@ use c975L\ConfigBundle\Management\BackupPath;
 use c975L\ConfigBundle\Management\BackupPathProviderInterface;
 use c975L\GalleryBundle\Entity\GalleryMedia;
 
-// Where a gallery's uploads land, which is the only content of this bundle a git clone and a database dump cannot bring back - ConfigBundle backs up nothing it wasn't declared, so a bundle staying silent here is a gallery backed up nowhere
+// Declares the gallery upload folders for backup, the only content git and a database dump cannot restore
 class GalleryBackupPathProvider implements BackupPathProviderInterface
 {
-    // The category folder and the file name follow (see GalleryMedia::getVichMediaPath), so the two roots below cover the medium served, its thumb and highres siblings, the self-hosted videos and the kept originals alike
+    // Category folder and file name follow GalleryMedia::getVichMediaPath, so two roots cover medium, siblings, videos and originals
     public function getBackupPaths(): array
     {
         return [

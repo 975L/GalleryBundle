@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Tests\Template;
 
 use PHPUnit\Framework\TestCase;
 
-// What this bundle still owns of the zoom, now that the gesture is UiBundle's: the five props handed to c975LUi:Image:Zoom. Nothing renders the template here - a component tag needs the whole UX runtime - so the contract is read where it is written
+// Checks the five props handed to c975LUi:Image:Zoom where written, rendering needing the whole UX runtime
 class GalleryLightboxTest extends TestCase
 {
     private const string LIGHTBOX = 'templates/components/Gallery/Lightbox.html.twig';

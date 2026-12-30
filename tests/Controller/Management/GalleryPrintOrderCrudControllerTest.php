@@ -135,7 +135,7 @@ class GalleryPrintOrderCrudControllerTest extends TestCase
         $this->assertInstanceOf(RedirectResponse::class, $response);
     }
 
-    // What a click does: the url the button really carries reaches the action through EasyAdmin's router, with a token the action accepts. A stubbed generator answered any action with a url, while the real one sent these two, holding no #[AdminRoute], to the dashboard
+    // The button url goes through EasyAdmin's router with an accepted token, a stub having hidden a dashboard redirect
     public function testTheReleaseButtonReachesItsAction(): void
     {
         $flow = new RealAdminFlow(GalleryPrintOrderCrudController::class);

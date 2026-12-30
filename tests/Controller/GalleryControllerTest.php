@@ -466,7 +466,7 @@ class GalleryControllerTest extends TestCase
         $controller->category('unknown', new Request());
     }
 
-    // A category in the trash says the url held something and no longer does, rather than the 404 a crawler retries for months - the same answer SiteBundle serves for a trashed Page, and one that only lasts as long as the category can still be restored
+    // A trashed category answers 410 rather than 404, like a trashed Page, while it can still be restored
     public function testCategoryThrowsGoneWhenTheCategoryIsInTheTrash(): void
     {
         $category = new GalleryCategory()->setSlug('voyages');
@@ -610,7 +610,7 @@ class GalleryControllerTest extends TestCase
         $controller->media('voyages', 'col-du-galibier', new Request());
     }
 
-    // The high resolution is served by the lightbox from the stored file's own url, so no route may hand out a page for it - a leftover one would keep the two navigations this bundle deliberately merged into one
+    // The lightbox serves highres from its own url, so no route may give it a page or two navigations would reappear
     public function testNoRouteServesAHighResolutionPage(): void
     {
         $routes = [];

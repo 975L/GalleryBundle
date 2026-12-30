@@ -12,7 +12,7 @@ namespace c975L\GalleryBundle\Service;
 
 use c975L\ConfigBundle\Service\SiteLocales;
 
-// Which languages each screen of the gallery really answers in - the one thing every localised url of this bundle is gated on (see LocalizedRouteNegotiator). The whole answer lives here rather than in the controller, so translating the gallery is a change to this file and to nothing else
+// Which languages each gallery screen answers in, gating every localised url (LocalizedRouteNegotiator)
 class GalleryTranslatedLocales
 {
     public function __construct(private readonly SiteLocales $siteLocales)

@@ -13,8 +13,7 @@ namespace c975L\GalleryBundle\Tests\Assets;
 use c975L\GalleryBundle\Twig\Extension\GalleryStyleExtension;
 use PHPUnit\Framework\TestCase;
 
-// A ready-made style, and the passe-partout beside it, are each spelled in four places by necessity - the list an admin picks from (config/configs.json), the list that reaches the markup (GalleryStyleExtension), the templates handing it to the layout and the block that paints it (the stylesheet)
-// A value missing from any of them fails nothing at runtime: it is simply offered and paints the site's colors, which is exactly the silence this catches
+// A style or frame value is spelled in four places and missing one fails silently by painting site colors, which this test catches
 class GalleryStyleTest extends TestCase
 {
     public function testTheOfferedValuesAreTheOnesWrittenOut(): void
@@ -36,8 +35,7 @@ class GalleryStyleTest extends TestCase
         }
     }
 
-    // The whole point of a style: it retunes the palette every bundle paints from, rather than a namespace only this bundle's own rules read
-    // SiteBundle writes "color: var(--text)" through a "*" rule, so a color declared on the body alone never reaches the h1 or a composed block - a real declaration always beating an inherited value - and a style written that way would leave a gallery's title in the site's color on the gallery's own ground
+    // A style retunes the shared palette, since SiteBundle's "*" color rule means a body color never reaches the h1 or composed blocks
     public function testEveryStyleRetunesTheSitesOwnPalette(): void
     {
         foreach (GalleryStyleExtension::STYLES as $style) {
@@ -60,7 +58,7 @@ class GalleryStyleTest extends TestCase
         }
     }
 
-    // A rating is a flex row of its own (UiBundle's .rating-vote), so the centring a gallery page states in text has no hold on it - without this rule the score sits at the left edge of a page whose every other line is centred, and nothing at runtime says so
+    // A rating is its own flex row, so without this rule it would sit left on a centred page
     public function testTheScoreIsCentredOnTheGalleryPages(): void
     {
         $this->assertMatchesRegularExpression(
@@ -70,7 +68,7 @@ class GalleryStyleTest extends TestCase
         );
     }
 
-    // The caption is framed like every other panel of the site rather than in a look of its own, which only holds while the rule really reads the site's surface, radius and shadow through the four card tokens
+    // The caption frame must read the site's surface, radius and shadow through the four card tokens
     public function testTheCaptionIsFramedAsACard(): void
     {
         preg_match('/\.gallery-media-description\s*\{([^}]*)\}/', $this->compiledStylesheet(), $matches);

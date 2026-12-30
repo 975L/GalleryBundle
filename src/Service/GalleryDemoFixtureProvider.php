@@ -34,17 +34,12 @@ class GalleryDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixt
     ) {
     }
 
-    /**
-     * The medias ride the ORM cascade off GalleryCategory (see its "cascade: remove"/"orphanRemoval"), so a
-     * category taken back by a reload has VichUploader's removal listener fire on each, taking the stored file - and
-     * the thumbnail and high-res siblings drawn beside it - off the disk with the row. Only the categories are
-     * yielded, and so recorded.
-     */
+    // Removing a category cascades to medias, firing VichUploader's removal and deleting files; only categories are yielded and recorded
     public function getDemoFixtures(): iterable
     {
         $images = $this->placeholderMediaRegistry->getImages();
 
-        // A gallery is its photographs: with nothing to put in it, an empty category is a page saying a gallery exists and showing none of it, so nothing is seeded at all - the very reading the showcase makes of the same absence
+        // Seeds nothing when there are no photographs, an empty gallery page showing none being pointless
         if ([] === $images) {
             return;
         }
@@ -95,7 +90,7 @@ class GalleryDemoFixtureProvider implements DemoFixtureLinkerInterface, DemoFixt
         }
 
         $media = new GalleryMedia();
-        // Before the flush that names the uploaded file after it, the slug being half of where that file lands (see GalleryMedia::getVichMediaPath) - taken from the catalog rather than from GalleryMediaSlugger, a load emptying the tables first having nothing to be unique against but itself
+        // Slug set from the catalog before the flush naming the file after it, a load having emptied the tables first
         $media->setSlug($spec['slug']);
         $media->setTitle($this->trans($spec['title']));
         $media->setCredits($this->trans(GallerySampleCatalog::CREDITS_KEY));

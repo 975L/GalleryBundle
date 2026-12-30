@@ -103,7 +103,7 @@ class GalleryCacheInvalidationListenerTest extends TestCase
         $this->assertSame([], $this->invalidated);
     }
 
-    // A photograph added to an already-cached gallery is an INSERT, for which postUpdate never fires - and deleting a gallery of five hundred raises the three events as many times, for one tag dropped after the commit
+    // A new photo is an INSERT without postUpdate, and a large deletion raises many events for one tag drop after commit
     public function testTheThreeEventsAllInvalidateOnceTheFlushIsOver(): void
     {
         $listener = $this->createListener();

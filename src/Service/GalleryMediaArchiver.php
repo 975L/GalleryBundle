@@ -15,7 +15,7 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\ResponseHeaderBag;
 
-// Packs the files of a selection of medias into one zip to download - the high resolution derivatives, or the untouched originals kept aside at upload (see UiBundle's VichOriginalKeepableInterface). Nothing else in the bundle hands a file back: the medium size is public, the highres is public but nowhere linked as a file, and the original sits outside public/ altogether, which is exactly why getting a batch of them back used to mean an ssh session
+// Zips highres or kept originals of selected medias, the only way to get files back without ssh
 class GalleryMediaArchiver
 {
     // What the two buttons of the medias toolbar ask for (see gallery_category_edit.html.twig)
@@ -24,7 +24,7 @@ class GalleryMediaArchiver
 
     public const array VARIANTS = [self::VARIANT_HIGHRES, self::VARIANT_ORIGINAL];
 
-    // Refused rather than truncated past this, and refused before a single byte is written: a browser download is not how tens of gigabytes leave a server, the archive is built in the system's temporary directory first, and an admin who selected a whole gallery of originals by mistake gets told so instead of filling the disk. What a real batch weighs is nowhere near it - a hundred originals off a phone sit around 500 MB
+    // Limit beyond which an archive is refused before writing, as it is built in the temporary directory; 100 phone originals weigh about 500 MB
     public const int MAX_TOTAL_BYTES = 1073741824;
 
     public function __construct(
@@ -33,9 +33,8 @@ class GalleryMediaArchiver
     ) {
     }
 
+    // Zip of the selection, null if it holds no file, so a message is shown rather than an empty download
     /**
-     * The zip of what the selection actually holds, null when it holds no file at all - a selection of medias whose originals were never kept, typically, which is a message to show rather than an empty archive to download.
-     *
      * @param iterable<GalleryMedia> $medias
      *
      * @throws \RuntimeException when the archive cannot be written, which the caller tells apart from the empty selection above
@@ -47,7 +46,7 @@ class GalleryMediaArchiver
             return null;
         }
 
-        // Written straight into the file tempnam() hands back rather than next to it under a .zip name: the browser reads the name off the content disposition below, and a second path would be a second file to remove that deleteFileAfterSend() never sees
+        // Written into the tempnam() file itself, as a second .zip path would not be removed by deleteFileAfterSend()
         $archivePath = tempnam(sys_get_temp_dir(), 'gallery_medias_');
         if (false === $archivePath) {
             throw new \RuntimeException('The temporary directory refused a file for the archive.');
@@ -63,7 +62,7 @@ class GalleryMediaArchiver
         foreach ($files as $entryName => $diskPath) {
             $zip->addFile($diskPath, $entryName);
 
-            // Stored, never deflated: a webp and a jpeg are already compressed, so the pass buys a percent or two for the whole cpu cost of reading every byte again - on a batch of originals that is the difference between a download and a timeout
+            // Stored not deflated: webp and jpeg are already compressed, and deflating large originals would cause timeouts
             $zip->setCompressionName($entryName, \ZipArchive::CM_STORE);
         }
 
@@ -93,9 +92,8 @@ class GalleryMediaArchiver
         return $total;
     }
 
+    // Existing files of the selection keyed by archive name, missing ones contributing nothing
     /**
-     * The files the selection really has on disk, keyed by the name they take inside the archive - a media whose file is gone, or whose original was never kept, simply contributes nothing.
-     *
      * @param iterable<GalleryMedia> $medias
      *
      * @return array<string, string> archive entry name => absolute path
@@ -115,7 +113,7 @@ class GalleryMediaArchiver
         return $files;
     }
 
-    // The highres derivative sits next to the stored file under public/, the kept original outside it (see GalleryMedia::ORIGINAL_DIRECTORY) - the two are the whole reason this service exists, a browser reaching neither of them by url
+    // The highres file sits beside the stored one, the original outside public/ (see GalleryMedia::ORIGINAL_DIRECTORY)
     private function diskPath(GalleryMedia $media, string $variant): ?string
     {
         if (self::VARIANT_ORIGINAL === $variant) {
@@ -129,7 +127,7 @@ class GalleryMediaArchiver
         return null === $filename ? null : $this->projectDir . '/public/' . $filename;
     }
 
-    // The media's own slug rather than the stored name, so what lands in the admin's downloads folder reads as the photograph and not as the uniqid the upload gave it. The extension is the file's own, an original keeping the format it was shot in
+    // Named by the media slug rather than the uniqid stored name, keeping the file's own extension
     /** @param array<string, string> $taken */
     private function entryName(GalleryMedia $media, string $diskPath, array $taken): string
     {

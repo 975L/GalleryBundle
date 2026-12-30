@@ -20,17 +20,7 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
-/**
- * Fills an empty print catalogue from what the configured lab proposes, and never fills it twice.
- *
- * A shop opening its prints has a screen asking for a slug, a size, a price and a reference the lab knows - fifteen
- * fields it has no way of guessing, and one wrong reference is an order refused after it was paid. This writes the
- * lines the lab confirms it can print, and leaves everything a shop decides to the shop.
- *
- * What the bundle decided and later changed its mind on - the sentence describing a paper, the resolution a size is
- * offered at - is brought up to date on the rows still carrying what it shipped, and on those only: a sentence the
- * admin rewrote, a dpi the admin set, are the shop's and stay.
- */
+// Fills an empty print catalogue from the lab without ever refilling, updating only rows still as shipped, admin edits kept
 class PrintCatalogueImporter
 {
     /** @param iterable<PrintCatalogueProviderInterface> $catalogues */
@@ -64,7 +54,7 @@ class PrintCatalogueImporter
         return null;
     }
 
-    // Imports what is missing, refreshes what is still as shipped, and reports what it did - skipped on slug and on sku alike, the slug being what an old order names a format by and the sku the product itself, so a shop already selling 30x45 on matte art is not given a second row for it under another name
+    // Imports missing lines, refreshes untouched ones and reports, skipping by slug and sku to avoid duplicates
     public function import(): PrintCatalogueImportReport
     {
         $catalogue = $this->getCatalogue();
@@ -108,7 +98,7 @@ class PrintCatalogueImporter
         return [$missing, $refreshed];
     }
 
-    // Writes the lines the lab knows, its description already in the customer's words - a reference the lab does not know is left out rather than written, it would be a row an admin could publish and sell whose every order would be refused
+    // Writes only lines the lab knows, as an unknown reference would be sold then refused
     /**
      * @param list<PrintCatalogueEntry> $missing
      * @param list<string>|null         $unknown
@@ -129,11 +119,8 @@ class PrintCatalogueImporter
         return $imported;
     }
 
-    /**
-     * The rows already there, reachable by their slug and by their sku alike.
-     *
-     * @return array<string, GalleryPrintFormat>
-     */
+    // The rows already there, reachable by their slug and by their sku alike.
+    /** @return array<string, GalleryPrintFormat> */
     private function findExisting(): array
     {
         $existing = [];
@@ -146,7 +133,7 @@ class PrintCatalogueImporter
         return $existing;
     }
 
-    // Brings a row up to what the catalogue now ships, where it still carries what the catalogue shipped before - the English sentence of an earlier release, the resolution the entity defaults to - and says whether anything changed
+    // Updates a row still carrying the previously shipped text or resolution, and says whether anything changed
     private function refresh(GalleryPrintFormat $format, PrintCatalogueEntry $entry): bool
     {
         $changed = false;

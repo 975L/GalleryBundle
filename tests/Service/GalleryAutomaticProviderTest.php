@@ -257,7 +257,7 @@ class GalleryAutomaticProviderTest extends TestCase
         $this->assertCount(1, $categories);
     }
 
-    // Masking it is the other way an admin takes it off the site, and it must not come back either - the list it is missing from is precisely the one that dropped it (see GalleryCategoryRepository::findAllOrdered)
+    // A hidden automatic gallery must not be re-added, the list being what dropped it
     public function testPrepareLeavesAHiddenCategoryOutOfTheList(): void
     {
         $automatic = new GalleryCategory()->setAutomaticKind(GalleryCategory::AUTOMATIC_LATEST)->setHidden(true);

@@ -13,13 +13,7 @@ namespace c975L\GalleryBundle\Service;
 use c975L\GalleryBundle\Entity\GalleryPrintOrder;
 use c975L\GalleryBundle\Repository\GalleryPrintOrderRepository;
 
-/**
- * Moves an order along as the lab reports it, and does what each state calls for.
- *
- * The one writer of the states that come back from a lab, whichever way they arrived - a callback the lab posted or the
- * nightly command that asks. Everything that has to happen once is here rather than in either caller: the shipping
- * letter goes out once, and the print files are freed once.
- */
+// Single writer of lab-reported states, from callback or nightly cron, sending the shipping letter and freeing files once
 class GalleryPrintOrderTracker
 {
     // What a lab is allowed to report. Anything else it says about an order - "pending", or a stage a driver mapped badly - leaves the order where it is
@@ -36,12 +30,7 @@ class GalleryPrintOrderTracker
     ) {
     }
 
-    /**
-     * Applies what the lab says about an order, and answers whether it moved.
-     *
-     * Refuses to walk anything backwards: a lab that reports "in production" after having shipped - which happens when
-     * two callbacks cross - must not reopen an order whose letter has already left.
-     */
+    // Applies a lab state and says if it moved, never backwards, so crossed callbacks cannot reopen a shipped order
     public function apply(GalleryPrintOrder $order, string $state): bool
     {
         if ($state === $order->getState() || !\in_array($state, self::REPORTABLE, true) || !\in_array($order->getState(), GalleryPrintOrder::STATES_HELD_BY_LAB, true)) {

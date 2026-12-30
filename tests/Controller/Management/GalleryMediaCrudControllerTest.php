@@ -216,7 +216,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertSame('/management/gallery/4/edit', $response->getTargetUrl());
     }
 
-    // Without a category the request came from the sidebar and the contact sheet answers, no redirect being built at all - "setController" and not "generateUrl" because it is the first call of the redirecting branch, reached before a mock chain without willReturnSelf() hands back a null and swallows the difference, and what the call itself throws on EasyAdmin's own index says nothing about the branch taken
+    // Without a category the request came from the sidebar; assert "setController", the first call of the redirect branch
     public function testIndexDrawsTheContactSheetWithoutACategory(): void
     {
         $adminUrlGenerator = $this->createMock(AdminUrlGeneratorInterface::class);
@@ -303,7 +303,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertNotNull($editActions->getAction(Crud::PAGE_EDIT, Action::DELETE));
     }
 
-    // The contact sheet is a screen an admin lands on from the sidebar, so it states the same bar its menu entry announces - the categories screen next to it says the same (see GalleryCategoryCrudController)
+    // The sidebar contact sheet requires the same role its menu entry announces, as the categories screen does
     public function testConfigureActionsPutsTheEditorRoleOnTheContactSheetAsWellAsOnEditAndDelete(): void
     {
         $permissions = $this->createController()->configureActions(Actions::new())->getAsDto(null)->getActionPermissions();
@@ -332,7 +332,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertFalse($fileField->getFormTypeOptions()['allow_delete']);
     }
 
-    // A video is not a photograph: this bundle's own 20 MiB ceiling exists to keep a batch of stills from taking a shared host down, and would refuse any video worth uploading - what caps this field is php's own limit alone
+    // Videos are capped only by php's limit, the bundle's 20 MiB photo ceiling refusing worthwhile ones
     public function testConfigureFieldsCapsTheVideoFieldAtPhpOwnLimitRatherThanTheBundleOne(): void
     {
         $videoField = $this->findField($this->createController()->configureFields(Crud::PAGE_EDIT), 'videoFile');
@@ -356,7 +356,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertSame(['http', 'https'], $urlField->getCustomOption(UrlField::OPTION_ALLOWED_PROTOCOLS));
     }
 
-    // An admin who pasted an url no longer picks a type next to it: what the media turned out to be is shown on the very screen the url is pasted on, and shown disabled - never asked (see GalleryMedia::setExternalUrl)
+    // The media type is shown disabled on the url screen, derived by setExternalUrl and never asked
     public function testConfigureFieldsShowsTheMediaTypeWithoutAskingForIt(): void
     {
         $typeField = $this->findField($this->createController()->configureFields(Crud::PAGE_EDIT), 'mediaType');
@@ -404,8 +404,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertFalse($descriptionField->isDisplayedOn(Crud::PAGE_INDEX));
     }
 
-    // Nothing about the watermark is stored on the media, so the edit screen asks the pair again - a replaced file being an upload of its own, and the only file this answer can reach
-    // Unmapped, both of them: they answer for the file, and the media has no property for either one to be written to
+    // Watermark is not stored, so the edit screen asks again for the replaced file, both fields unmapped
     public function testConfigureFieldsAsksTheWatermarkAgainOnTheEditForm(): void
     {
         $fields = $this->createController()->configureFields(Crud::PAGE_EDIT);
@@ -702,7 +701,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertTrue($media->isDeleted());
     }
 
-    // A media that can still be restored has no url to declare gone - the 410 comes from the row itself while it sits in the trash (see GalleryController::resolveCategoryAndMedia), the permanent deletion recording the Redirect that outlives it
+    // A restorable media records no Redirect, its row answering 410 from the trash until permanent deletion
     public function testDeleteEntityRecordsNoGoneRedirect(): void
     {
         $category = new GalleryCategory()->setSlug('voyages');
@@ -717,7 +716,7 @@ class GalleryMediaCrudControllerTest extends TestCase
         $this->assertSame([], array_values(array_filter($persisted, static fn (object $entity): bool => $entity instanceof Redirect)));
     }
 
-    // Same release GalleryCategoryCrudController::deleteMedias() does for a whole selection - the two ways to trash a media leave the category in the same state, so restoring one never silently makes it the cover again
+    // Single and batch trash release the cover alike, so a restored media never silently becomes cover again
     public function testDeleteEntityClearsTheCoverItPointedAt(): void
     {
         $category = new GalleryCategory()->setSlug('voyages');

@@ -15,7 +15,7 @@ use c975L\GalleryBundle\Model\PrintCatalogueEntry;
 use Symfony\Contracts\HttpClient\Exception\ExceptionInterface;
 use Symfony\Contracts\HttpClient\HttpClientInterface;
 
-// Prodigi's range, as a shop is worth starting from: the five shapes a photograph comes in on the four papers that cover a gallery, each line carrying its paper, the translation id of the sentence saying what that paper is for, and the resolution its size is read at - held as plain data beside the driver, every reference read back from GET /products/{sku} rather than composed from the naming pattern, deliberately short of everything the lab prints, and priced with placeholders the importer brings in unpublished
+// Prodigi starter catalogue: five shapes on four papers, references verified with GET /products/{sku}, placeholder prices imported unpublished
 class ProdigiCatalogue implements PrintCatalogueProviderInterface
 {
     // Each paper as the lab names it, with the translation id of the sentence saying what it is for (see translations/gallery.*.xlf, print_paper.*)
@@ -43,7 +43,7 @@ class ProdigiCatalogue implements PrintCatalogueProviderInterface
     public function getEntries(): array
     {
         return [
-            // The lustre range, short of the A sizes and of 30x40 though the lab prints them: it makes those in Sweden where everything else here comes from Venlo, so a basket mixing the two leaves in two shipments and is charged two carriages - the three other papers cover those sizes from the one place
+            // Lustre range skips A sizes and 30x40, made in Sweden rather than Venlo, which would split shipments and charge two carriages
             $this->line('lustre-20x20', 20, 20, 'GLOBAL-PAP-8X8', self::LUSTRE, 4500, 10),
             $this->line('lustre-30x30', 30, 30, 'GLOBAL-PAP-12X12', self::LUSTRE, 8000, 20),
             $this->line('lustre-40x40', 40, 40, 'GLOBAL-PAP-16X16', self::LUSTRE, 12000, 30),
@@ -107,7 +107,7 @@ class ProdigiCatalogue implements PrintCatalogueProviderInterface
         return new PrintCatalogueEntry($slug, sprintf('%d × %d cm — %s', $widthCm, $heightCm, $name), $widthCm, $heightCm, $sku, $name, $description, $price, $position, self::dpiFor(max($widthCm, $heightCm)));
     }
 
-    // The resolution a size is offered at, by its long edge: 300 dpi is a print read in the hand, and a sheet past 30 cm hangs on a wall and is read from further - a 4000-pixel square prints at 40 cm perfectly well, and asking 300 dpi of it would refuse it
+    // Resolution per long edge: 300 dpi for hand-held prints, less for wall sizes past 30 cm, so large ones are not refused
     private static function dpiFor(int $longEdgeCm): int
     {
         foreach (self::DPI_BY_LONG_EDGE as $limit => $dpi) {
@@ -119,10 +119,8 @@ class ProdigiCatalogue implements PrintCatalogueProviderInterface
         return self::DPI_LARGE;
     }
 
+    // Asks the lab about each reference at once rather than one after the other - a catalogue is a few dozen products, and checking them in sequence would take a minute of an admin's time for nothing.
     /**
-     * Asks the lab about each reference at once rather than one after the other - a catalogue is a few dozen products,
-     * and checking them in sequence would take a minute of an admin's time for nothing.
-     *
      * @param list<string> $skus
      *
      * @return list<string>|null
@@ -147,13 +145,13 @@ class ProdigiCatalogue implements PrintCatalogueProviderInterface
                 ]);
             }
 
-            // Every status is read, and every response dropped, before anything is decided: only the status is of interest, and a response left unread throws when it is disposed of - so leaving early would raise the error of a request nobody is waiting on any more
+            // All statuses are read and responses dropped before deciding, as an unread failed response throws when disposed of
             foreach ($responses as $sku => $response) {
                 $statuses[(string) $sku] = $response->getStatusCode();
                 $response->cancel();
             }
         } catch (ExceptionInterface) {
-            // Whatever is left unread is dropped here rather than at the end of the method, where disposing of a failed response would throw a second time - out of a catch, and in the admin's face instead of the "unchecked" this returns
+            // Unread responses are dropped here, since disposing a failed one at method end would throw again instead of returning "unchecked"
             foreach ($responses as $response) {
                 $response->cancel();
             }
@@ -165,7 +163,7 @@ class ProdigiCatalogue implements PrintCatalogueProviderInterface
         $unknown = [];
 
         foreach ($statuses as $sku => $status) {
-            // A refused key or a lab having a bad day says nothing about the product - answering "unknown" there would empty a catalogue that is perfectly good. Only a 404 is the lab actually saying it does not have it
+            // Only a 404 means the lab lacks the product; refused keys or outages must not mark the catalogue as unknown
             if (401 === $status || 403 === $status || $status >= 500) {
                 return null;
             }

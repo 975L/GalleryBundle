@@ -18,7 +18,7 @@ use c975L\GalleryBundle\Service\GalleryTrash;
 use Doctrine\ORM\EntityManagerInterface;
 use Mcp\Server\Exception\ToolCallException;
 
-// What only an administrator does to the galleries, through the services their screens use: a gallery or a media shown or hidden, put in the trash, restored, removed for good, and a media offered as prints
+// Administrator-only actions on galleries through screen services: show, hide, trash, restore, purge, offer as print
 class GalleryAdminTools
 {
     public function __construct(

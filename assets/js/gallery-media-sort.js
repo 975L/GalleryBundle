@@ -8,9 +8,7 @@
 import { Controller } from "@hotwired/stimulus";
 import { addSortGesture } from "@c975l/ui-bundle/pointer-sort.js";
 
-// Arranges a category's medias (see management/gallery_category_edit.html.twig): their order, by dragging their thumbnails around, and the cover representing the category, by the radio each of them carries
-// The gesture is UiBundle's (pointer-sort.js, mouse and finger alike), this controller owning only where a dragged tile lands - a wrapping grid of thumbnails has nothing in common with the vertical list of rows ea-sortable computes for a blocks collection
-// Saved on the spot: the grid is not part of the edit form above (an html form never nests in another), so its Save button would leave the arrangement behind without anything saying so
+// Sorts thumbnails by drag and picks the cover, saving at once since the grid is outside the edit form
 export default class extends Controller {
     static targets = ["grid", "item"];
     static values = { url: String, token: String, failedLabel: String };
@@ -39,7 +37,7 @@ export default class extends Controller {
         item.style.opacity = "0.4";
     }
 
-    // Computed from the pointer rather than hit-tested: the grid wraps, so the tile to insert before is the first one the pointer is above and left of the middle of - and a gap between two tiles has to land somewhere too
+    // Drop position computed from the pointer over a wrapping grid, so gaps between tiles work too
     moveTo(dragged, x, y) {
         const grid = this.gridTarget.getBoundingClientRect();
         if (x < grid.left || x > grid.right || y < grid.top || y > grid.bottom) return;

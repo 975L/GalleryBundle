@@ -18,7 +18,7 @@ use Doctrine\ORM\Event\PreUpdateEventArgs;
 use Doctrine\ORM\Events;
 use Symfony\Bundle\SecurityBundle\Security;
 
-// Mirrors UiBundle's own BlockUserListener - kept separate rather than shared since UiBundle must stay standalone (it can't reference this bundle's GalleryMedia entity). Tracks who last touched the media, not who originally uploaded it - $user is overwritten on every save (see preUpdate below)
+// Mirrors UiBundle's BlockUserListener, separate as UiBundle cannot reference GalleryMedia; records the last editor, not the uploader
 #[AsDoctrineListener(event: Events::prePersist)]
 #[AsDoctrineListener(event: Events::preUpdate)]
 class GalleryMediaUserListener
@@ -32,7 +32,7 @@ class GalleryMediaUserListener
         $this->assignUser($args->getObject());
     }
 
-    // Doctrine already computed the update changeset by the time preUpdate fires, so a plain setter call here would be silently dropped from the SQL UPDATE - recomputeSingleEntityChangeSet() forces Doctrine to pick up the just-assigned user even when it's the only field that changed
+    // In preUpdate the changeset is already computed, so recomputeSingleEntityChangeSet() is needed or the user would be dropped
     public function preUpdate(PreUpdateEventArgs $args): void
     {
         $entity = $args->getObject();

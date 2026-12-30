@@ -13,7 +13,7 @@ namespace c975L\GalleryBundle\Service;
 use c975L\ConfigBundle\Service\ConfigServiceInterface;
 use c975L\GalleryBundle\Contract\PrintFulfilmentInterface;
 
-// Hands out the lab the site named in "gallery-print-provider". Kept as a lookup rather than a single injected driver so a site can change lab in the back-office, and so an unknown name is answered with the list of what is installed instead of a container that no longer builds
+// Looks up the lab named in "gallery-print-provider", listing installed ones on an unknown name instead of breaking the container
 class PrintFulfilmentRegistry
 {
     /** @param iterable<PrintFulfilmentInterface> $drivers */
@@ -23,8 +23,7 @@ class PrintFulfilmentRegistry
     ) {
     }
 
-    // The driver the site configured, or null when it named none - a gallery with no lab is the ordinary case of a site that only shows photographs
-    // Null for a name nobody answers too, where getByName() below throws: this one is read while settling a payment (see GalleryPrintBasketItemProvider::onBasketPaid), and a mistyped configuration must leave the order written for a human rather than lose a sale that has already been charged
+    // Configured driver or null if none or unknown, so a mistyped setting leaves the paid order for a human
     public function get(): ?PrintFulfilmentInterface
     {
         $name = $this->configService->get('gallery-print-provider');
