@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="oQrN9MT">
                 <source>narration.guided_step_gallery_print_setup_done</source>
-                <target>Los formatos están listos. Sin embargo, una foto solo se vende si su ficha lleva la casilla «imprimible»: es ahí, medio por medio, donde elige lo que se ofrece para copia.</target>
+                <target>Los formatos están listos. Sin embargo, una foto solo se vende si su ficha lleva la casilla «Vendible como copia»: es ahí, medio por medio, donde elige lo que se ofrece para copia.</target>
             </trans-unit>
             <trans-unit id="HM3EpkO">
                 <source>narration.guided_step_gallery_print_setup_edit</source>

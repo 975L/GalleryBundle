@@ -488,8 +488,8 @@ of a 45 cm sheet refuses a 4000-pixel square that prints on it perfectly well.
 `paperDescription`, and the offer under a photograph draws one heading per paper with the sentence saying what
 that paper is for. Twelve near-identical lines whose price climbs for no stated reason is a visitor hesitating
 instead of buying. A format naming no paper falls into a single unnamed group, which draws the flat list. The
-shipped catalogue gives that sentence as a translation id (`print_paper.*` in the `gallery` domain, in English,
-French and Spanish), and the import writes it in the site's default locale — the customer's language, not the
+shipped catalogue gives that sentence as a translation id (`print_paper.*` in the `gallery` domain, in every
+language the bundle ships), and the import writes it in the site's default locale — the customer's language, not the
 one the back-office was opened in. A catalogue shipping a plain sentence instead is written as is.
 
 **Everything arrives unpublished**, at a placeholder price on a plain curve. The sizes and the references
@@ -1214,7 +1214,7 @@ origin is whatever the admin pasted, and has to be added by hand.
 
 ### Where the gallery's own delete button sits
 
-**Move to trash** for the whole category is deliberately *not* in the page toolbar, where EasyAdmin puts
+**Move to the recycle bin** for the whole category is deliberately *not* in the page toolbar, where EasyAdmin puts
 it by default: it sat one row above the photographs an admin was checking, next to Save, and a click meant
 for the media selection took the entire gallery off the site. `gallery_category_edit.html.twig` overrides
 `page_actions` to leave it out and renders it at the **foot of the page** instead, under its own heading
@@ -1524,8 +1524,8 @@ php bin/console c975l:config:backup:offsite    # mirrors the declared folders, t
 and shows the latest of them on the dashboard, the whole history being a click away. Nothing to register —
 the provider is picked up automatically.
 
-One row per date, in reverse chronological order, each description translated in the three locales the
-bundle covers; the visitor's own locale applies, English being the fallback:
+One row per date, in reverse chronological order, each description written in English, French and
+Spanish; the visitor's own locale applies, English being the fallback:
 
 ```json
 [

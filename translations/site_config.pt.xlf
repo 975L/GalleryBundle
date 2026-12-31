@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Largura do passe-partout que enquadra uma imagem apresentada: "none" (sem moldura, a fotografia lisa), "thin" (10 px, predefinição) ou "wide" (25 px). A sua cor é a da tinta do tema, branca numa galeria escura e preta numa galeria clara; define-se à parte neste grupo.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Número de dias do calendário, incluindo hoje, durante os quais a galeria automática mostra os ficheiros multimédia adicionados. Se nada tiver sido adicionado nesse período, recorre ao último dia com uma adição, de modo que nunca fica vazia enquanto existir uma fotografia. Vazio ou abaixo de 1, a galeria fica fechada: nenhum valor é aplicado em seu lugar.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Número máximo de ficheiros multimédia apresentados pela galeria automática. Evita que, no dia em que uma fototeca inteira entra de uma vez - migração, importação -, a página se encha com milhares de miniaturas. Acima disso, só são mostrados os mais recentes. Vazio ou abaixo de 1, a galeria fica fechada.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Endereço da página que diz como as fotografias do site podem ser utilizadas e como pedir esse direito (o modelo legal «Licença das fotografias»), um caminho do site como /pages/licence-photos ou um URL completo. É publicada nos dados estruturados de cada fotografia como a sua licença ("license") quando a galeria mantém todos os direitos reservados, e como página onde obter uma licença ("acquireLicensePage") quando a fotografia não é proposta como impressão: é o que o Google lê para apresentar o emblema «Licença» no Google Imagens. Se ficar vazio, nada é publicado, exceto a licença Creative Commons de uma galeria que tenha escolhido uma.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Chave fornecida pelo laboratório, que autentica cada encomenda enviada. Inútil com «manual». Preenchê-la não abre a loja: é a caixa «Venda de impressões» que o faz.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Chave da conta sandbox, distinta da de produção: na Prodigi, uma mesma conta tem ambas, com um segredo diferente para cada uma. É esta que é usada enquanto «Laboratório em modo de teste» estiver assinalado — as duas guardam-se lado a lado, sem ter de voltar a colar um segredo para passar de uma para a outra.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Uma encomenda de impressão numerada espera no back-office que assine o seu certificado, e só segue para o laboratório depois de libertada. A desmarcar se tratar do certificado pelo seu lado: a encomenda segue então como uma edição aberta, e o email que lhe lembra de assinar chega-lhe à mesma.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Abre a loja de impressões: o botão de encomenda aparece por baixo das fotografias marcadas como «Vendável como impressão», e as encomendas pagas seguem para o laboratório. Enquanto estiver desmarcado, tudo o resto pode ser configurado e testado sem que nada seja visível para o público.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Nome do laboratório que imprime — «prodigi» para a impressão a pedido, «manual» para fazer as encomendas pessoalmente a partir do back-office. Um site que tenha escrito o seu próprio controlador indica aqui o nome dele.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Envia as encomendas para o ambiente de teste do laboratório: são aceites, nada é impresso e nada é cobrado. A desmarcar no dia da abertura, e não antes — caso contrário, cada ensaio é uma verdadeira impressão paga.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Caminho, a partir de public/, da imagem de assinatura colocada nos ficheiros de impressão. É recomposta no tamanho da impressão e não retomada da imagem web, que ficaria desfocada depois de ampliada. Vazio, as impressões seguem sem assinatura.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Número máximo de fotografias apresentadas pela galeria das impressões. Reúne as fotografias assinaladas como «Vendável como impressão», seja qual for a sua galeria. Vazio ou abaixo de 1, a galeria fica fechada.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Mostra um coração por baixo de uma fotografia, em que os visitantes clicam para dizer que gostam dela. Um único gesto, sem classificação: a página indica quantas pessoas gostaram</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Primeiro segmento dos URL públicos da galeria, p. ex. "gallery" para /gallery/ma-categorie. A alteração é imediata, mas os antigos URL devolvem uma página não encontrada: preveja um redirecionamento se estiverem indexados. Vazio, é aplicado o prefixo "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: uma fotografia sorteada entre as ainda não publicadas nas redes. oldest: da mais antiga à mais recente.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Estilo pronto a usar da galeria, aplicado ao índice, às categorias e a cada ficheiro multimédia: "light" (página branco-sujo) ou "dark" (página quase preta). O estilo redefine as cores do site só para estas páginas — fundo, texto, títulos, links, barra de navegação e rodapé incluídos — e prevalece sobre o modo escuro do site. Vazio, a galeria assume as cores do site, como antes.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Desativado (predefinição): a miniatura preenche o seu quadrado, recortada ao centro, o que esconde as margens de uma fotografia que não seja quadrada. Ativado: a fotografia inteira cabe no quadrado, e as faixas deixadas à volta assumem a cor do token --gallery-thumb-background. O ficheiro da miniatura contém a fotografia inteira em ambos os casos, só a apresentação muda: a alternância é imediata e não volta a gerar nada.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Cor que vela a página por trás da alta resolução aberta. Vazio: aplica-se rgba(0, 0, 0, 0.9). Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Fundo do emblema que marca uma miniatura que abre um leitor de vídeo. Vazio: aplica-se rgba(0, 0, 0, 0.55). Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Cor do triângulo do emblema de vídeo. Vazio: aplica-se o branco #fff. Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Cor do caminho de navegação que abre cada página da galeria. Vazio: aplica-se color-mix(in srgb, var(--text) 60%, var(--background)). Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Cor dos créditos e dos direitos reservados apresentados por baixo de uma imagem. Vazio: aplica-se color-mix(in srgb, var(--text) 60%, var(--background)). Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Cor do passe-partout que enquadra uma imagem apresentada, sendo a sua largura definida à parte neste grupo. Vazio: aplica-se var(--text), a tinta do tema, branca numa galeria escura e preta numa galeria clara, já que uma moldura da cor do seu fundo é uma moldura invisível. Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Cor da ponta das setas anterior/seguinte colocadas sobre a imagem. Vazio: aplica-se o branco #fff, já que as setas estão sobre a fotografia e não sobre a página. Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Fundo do botão das setas anterior/seguinte. Vazio: aplica-se rgba(0, 0, 0, 0.55). Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Cor da ponta das setas ao passar o rato e com o foco do teclado. Vazio: aplica-se var(--gallery-nav-color), a cor das setas. Uma cor CSS: hexadecimal com o seu # (#ff0000), rgb() ou nome.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Moldura à volta das imagens</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Galeria automática: número de dias</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Galeria automática: número máximo de ficheiros multimédia</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galeria: página das condições de utilização das fotografias</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Chave de API do laboratório</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Chave de API de teste do laboratório</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Reter as edições limitadas até à assinatura</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Venda de impressões</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratório</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratório em modo de teste</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Assinatura das impressões</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galeria das impressões: número máximo de fotografias</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Gostos nos ficheiros multimédia</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefixo dos URL da galeria</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Ordem de publicação das fotografias</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Estilo da galeria</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniaturas que mostram a fotografia inteira</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galeria: fundo da lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galeria: fundo do emblema de vídeo</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galeria: cor do emblema de vídeo</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galeria: cor do caminho de navegação</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galeria: cor dos créditos</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galeria: cor do passe-partout</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galeria: cor das setas</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galeria: fundo das setas</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galeria: cor das setas ao passar o rato</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

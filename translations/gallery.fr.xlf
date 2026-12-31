@@ -340,7 +340,7 @@
             </trans-unit>
             <trans-unit id="vdrMdME">
                 <source>description.guided_step_gallery_print_setup_done</source>
-                <target>Il reste à cocher « imprimable » sur les photos que vous vendez, puis à ouvrir la vente : tant que « Vente de tirages » est désactivée, l'avertissement en haut de ces écrans le rappelle.</target>
+                <target>Il reste à cocher « Vendable en tirage » sur les photos que vous vendez, puis à ouvrir la vente : tant que « Vente de tirages » est désactivée, l'avertissement en haut de ces écrans le rappelle.</target>
             </trans-unit>
             <trans-unit id="mwwAUyV">
                 <source>description.guided_step_gallery_print_setup_edit</source>

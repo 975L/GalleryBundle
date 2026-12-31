@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Credits toepassen</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Verbergen toepassen</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Verkoop toepassen</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Voorbehouden rechten toepassen</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>HD-versies downloaden</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Originelen downloaden</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Selectie exporteren</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Catalogus van het lab importeren</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Verplaatsen</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Selectie verplaatsen</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Certificaten</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Naar het lab sturen</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Herstellen</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Selectie herstellen</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Selecteren</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Alles selecteren</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Vertalen</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Prullenbak</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Selectie naar prullenbak verplaatsen</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Op de site bekijken</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>De galerij “%title%” wordt definitief verwijderd, met haar media en al hun bestanden. Dit kan niet ongedaan worden gemaakt. Doorgaan?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Als u de slug wijzigt, verandert de openbare URL van het mediabestand en wordt automatisch een doorverwijzing ingesteld. Doorgaan?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Als u de titel wijzigt, verandert de URL van de categorie (slug) en wordt automatisch een doorverwijzing ingesteld. Doorgaan?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Een galerij is een categorie media: geef haar een naam, zet er uw foto’s in, en ze staat online.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Een galerij zonder eigen foto’s: ze verzamelt wat de andere net hebben gekregen.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Alle foto’s van de site op één scherm doorlopen: welke te koop zijn, welke verborgen zijn, welke bezoekers mooi vonden.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Bijschrift, credits, en de video waarop een mediabestand kan openen.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>De media ordenen, kiezen welk bestand de galerij vertegenwoordigt, en er meerdere tegelijk bewerken.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Een selectie verhuist met haar bestanden naar een andere galerij, en de pagina’s verwijzen door naar de nieuwe plek.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>De site geeft de originelen terug in één archief, en heeft een aparte prullenbak voor foto’s.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Een bestelling lezen, de certificaten ervan printen en haar naar het lab sturen.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>De formaten, hun prijzen, en wat u moet aanvinken om een foto te verkopen.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>De volgorde kiezen waarin foto’s op de sociale netwerken verschijnen.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Dezelfde galerij in een andere taal: de titel en de samenvatting zijn eigen aan die taal, en elk mediabestand vertaalt u op zijn eigen scherm.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Verwijdert u een galerij, dan verdwijnt ze alleen van de site: alles wat ze bevat, wacht in de prullenbak.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Er valt niets te publiceren: ze is zichtbaar zodra ze bestaat, en de knop “Op de site bekijken” opent haar.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Meerdere bestanden tegelijk, die elk een mediabestand van de galerij worden - de vermelde groottes zijn wat de server accepteert.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Wat bezoekers met de foto’s mogen doen. Houd bij twijfel “Alle rechten voorbehouden” aan: later openstellen kan altijd, terugkrabbelen nooit.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Het aanmaakformulier bevat ook de eerste reeks media: u maakt en vult de galerij in één keer.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Hier staan alle galerijen van de site, in de volgorde waarin ze worden getoond.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>De site toont de titel, en het adres van de galerij wordt ermee opgebouwd.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Elk mediabestand van de reeks krijgt deze naam, genummerd - daarna past u ze één voor één aan.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>De media die de laatste dagen zijn toegevoegd, uit alle galerijen, en elke miniatuur noemt de galerij waar ze echt bij hoort.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Twee instellingen van de groep Galerij bepalen dit: hoeveel dagen ze teruggaat, en hoeveel foto’s ze hoogstens toont. Valt er niets binnen die periode, dan neemt ze de laatste dag waarop iets is toegevoegd.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Ze biedt geen upload, volgorde of omslag aan: ze heeft zelf niets om te ordenen.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>“Laatste toevoegingen” staat ertussen, door de site aangemaakt toen de lijst voor het eerst werd getoond - het is een galerij als de andere, die u kunt hernoemen en verplaatsen.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Credits, rechten, downloads en verplaatsen naar de prullenbak werken op de aangevinkte foto’s waar die zich bevinden - zo voorziet u een hele dag uploads in één keer van credits.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Onder elke miniatuur: verborgen, te koop, de omvang van de oplage, het aantal bezoekers dat ze mooi vond, en of een sociaal netwerk ze heeft gereserveerd of gepubliceerd. Genoeg om te sorteren zonder één foto te openen.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Een miniatuur opent de foto om die aan te passen. De volgorde van de foto’s en de selectie blijven op het scherm van de galerij waar ze bij horen.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Op galerij, op verkoop, op verborgen, op voorbehouden rechten. Zo ziet u in één oogopslag wat aan kopers wordt aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>In de linkerkolom, onder “Galerij”. Daar staan alle foto’s van de site bij elkaar, uit alle galerijen.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>De zoekfunctie doorzoekt titels, bijschriften en credits — geen bestandsnamen, want niemand typt die om een foto terug te vinden.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Wijzigt u de galerij hier, dan verplaatst u alleen deze foto, met haar bestanden - een hele selectie verplaatst u vanaf het scherm van de galerij (“Foto’s naar een andere galerij verplaatsen”).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Getoond bij het mediabestand op de site - dezelfde waarde vult u vanuit de galerij voor een hele selectie in.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Het adres van het mediabestand wijzigt u alleen achter het slotje, en het oude blijft naar het nieuwe doorverwijzen.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>De media ervan staan onder het formulier.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Een mediabestand bereikt u altijd vanuit de galerij waar het bij hoort.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Ze opent het enige scherm dat een mediabestand heeft - opslaan brengt u hier terug.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Het staat onder het mediabestand en wordt in plaats ervan door een schermlezer voorgelezen; als u het aanpast, verandert er geen enkel adres.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Plak het adres van de pagina waarop u de video bekeek, het platform wordt daar vanzelf uit afgeleid; met het veld eronder uploadt u in plaats daarvan de kopie van de site.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Het mediabestand dat de galerij vertegenwoordigt, overal waar ze wordt getoond - kiest u niets, dan wordt telkens een willekeurig bestand genomen.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>De volgorde en de omslag worden gaandeweg opgeslagen; alleen de velden van de galerij zelf hebben de opslagknop nodig.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>De media ervan staan onder het formulier, en daar gebeurt alles wat volgt.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>De galerij die u wilt ordenen, is een van deze - niet “Laatste toevoegingen”, die geen eigen foto’s heeft en niets ordent.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Vink de media aan en geef ze daarna allemaal dezelfde credits, markeer ze als voorbehouden rechten, download ze in hoge resolutie of als origineel, of verplaats ze in één keer naar de prullenbak.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Versleep een mediabestand aan zijn greep: de nieuwe volgorde wordt opgeslagen zodra u het loslaat, zonder dat u iets hoeft te bevestigen.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Eén reeks tegelijk, altijd vanuit de galerij waar ze bij horen - een mediabestand maakt u nooit los aan.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>De oude pagina van elke foto verwijst door naar het nieuwe adres, de verlaten galerij sluit het gat in haar volgorde, en haar omslag komt vrij als die een van de foto’s was.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>De media ervan staan onder het formulier, en vandaaruit verplaatst u ze.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>De bestanden gaan mee naar de eigen map van de doelgalerij, en de foto’s sluiten achteraan bij wat ze al bevat.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Begin bij de galerij met de foto’s die u wilt verplaatsen, niet bij de galerij die ze krijgt.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Enkele foto’s of de hele galerij - ze worden verplaatst in de volgorde waarin het raster ze toont.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Elke galerij met eigen foto’s wordt aangeboden, behalve die waar u naar kijkt en “Laatste toevoegingen”, die er geen heeft. Met de laatste keuze maakt u een nieuwe galerij aan: de naam ervan vult u er direct naast in.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Laat u dit leeg, dan houden de foto’s hun titels; vult u het in, dan worden ze genummerd vanaf waar de doelgalerij ophoudt - “Auto’s 12” wordt dan “Volvo 3”.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Eén zip voor de selectie: de hoge resolutie die de site bewaart, of de originelen zoals ze zijn geüpload als de galerij is ingesteld om ze te bewaren. Een selectie van meer dan 1 GB wordt geweigerd, met vermelding van haar grootte.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>De media ervan staan onder het formulier.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>De bestanden haalt u op vanuit de galerij waar ze bij horen.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>De hele galerij in één keer, of alleen de paar foto’s die u zoekt.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Elke galerij heeft haar eigen prullenbak, onder haar formulier zodra er een foto in zit: dezelfde downloads worden er aangeboden, en “Herstellen” geeft de foto’s aan de galerij terug, achter de andere.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Eén blad per genummerd exemplaar, alleen aangeboden bij een bestelling van een beperkte oplage.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>De exemplaren, het lab, de referentie ervan, en de eigen woorden van het lab bij een weigering.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>De status loopt daarna vanzelf door, tot aan de verzending.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Geschreven door de kassa en door het lab: de kleur van een status zegt wat er nog op u wacht.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Alleen aangeboden bij een bestelling die op u wacht, ook na een weigering.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Nu nog “Te koop als afdruk” aanvinken bij de foto’s die u verkoopt, en daarna de verkoop openen: zolang “Verkoop van afdrukken” is uitgeschakeld, herinnert de waarschuwing boven aan deze schermen u eraan.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Elk formaat stelt u op zijn eigen fiche in.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Publiceert uw lab zijn assortiment, dan neemt deze knop het in één keer over. Zo niet, maak uw formaten dan met de hand aan.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Wat de winkel aanbiedt: een grootte, een papier, een prijs. Zolang deze lijst leeg is, wordt er niets verkocht.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>De prijs die de klant betaalt, inclusief die van het lab en uw marge.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Een niet-gepubliceerd formaat wordt nergens aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Het gewicht van de verpakte afdruk, in gram, voor de verzendkosten.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>De netwerken en het ritme stelt u bij de sociale netwerken in. De fotolijst laat daarna zien welke foto’s zijn gereserveerd of al gepubliceerd.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>De knop voor bewerken, aan het einde van de regel.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Tussen de instellingen van de galerij: de volgorde waarin de foto’s worden gepubliceerd.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: willekeurig uit de foto’s die nog niet zijn gepubliceerd. oldest: van de oudste naar de nieuwste.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>De knop opent de galerij meteen in de eerste te vertalen taal. Hij verschijnt alleen als de site meer dan één taal heeft opgegeven.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Open haar pagina op het adres van die taal: de vertaalde titel vervangt daar die van de schrijftaal.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Met de tabbladen wisselt u van taal; de eerste is die waarin de galerij is geschreven.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Een vertaling begint bij de lijst met galerijen.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>De samenvatting die op de sociale netwerken wordt gedeeld, staat tussen vierkante haken, en Donovan kan haar onder het veld herformuleren.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>De titel tussen vierkante haken is die van de schrijftaal: hij blijft staan zolang er niets is ingevoerd.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>“Naar prullenbak verplaatsen” vraagt om bevestiging en verplaatst de galerij dan naar de prullenbak: haar media, haar bestanden en haar adres blijven bewaard, en alleen haar pagina antwoordt voortaan dat ze niet meer bestaat. Vink meerdere galerijen aan om ze er samen naartoe te verplaatsen.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Een galerij voorgoed weggooien doet u met de andere knop van de prullenbak, die aan de beheerder is voorbehouden: het is de enige die de bestanden van de server haalt. Vink er meerdere aan om de prullenbak in één keer te legen.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>De galerijen die de site op dit moment toont.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Ze komt terug op haar plaats, met haar media en haar positie, en haar adres werkt weer.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>De knop boven de lijst wisselt tussen de galerijen die online staan en die welke opzij zijn gezet - hetzelfde scherm, dat de andere kant toont.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Er is zojuist een bestelling van een kunstafdruk in beperkte oplage betaald: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Print de certificaten vanaf het scherm met bestellingen van afdrukken, onderteken ze, doe ze op de post en geef de bestelling daarna vrij voor het lab.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Het echtheidscertificaat, met de hand ondertekend en genummerd, ontvangt u apart per post.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Uw afdruk heeft nummer %numbers% van de oplage.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Certificaat controleren</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Het lab heeft de bestelling van afdrukken %number% geannuleerd; ze wordt niet gedrukt.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Een bestelling van afdrukken is geannuleerd</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>De klant heeft betaald en krijgt niets: betaal hem terug, of laat dezelfde afdrukken elders maken.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Een kunstafdruk om te ondertekenen</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Uw genummerde afdruk</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Pak de afdruk plat uit en houd hem aan de randen vast: fine-artpapier vergeeft geen vouwen en geen vingerafdrukken.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Uw afdrukken hebben het lab verlaten en zijn onderweg.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Uw afdrukken zijn verzonden</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Galerij definitief verwijderd</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Galerij hersteld</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>De galerij “Niet ingedeeld” blijft staan: ze ontvangt de uploads zonder galerij.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Geïmporteerde formaten: %count%, niet gepubliceerd. Stel uw prijzen in en publiceer daarna wat u verkoopt.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Niets te importeren: uw catalogus bevat al alle formaten die het lab aanbiedt.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Bijgewerkte formaten die al aanwezig waren: %count%. Beschrijving van het papier of resolutie, zoals de catalogus ze nu levert.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>De referenties konden niet bij het lab worden gecontroleerd (API-sleutel ontbreekt of dienst onbereikbaar). Controleer ze voordat u publiceert.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Referenties die het lab niet kent, overgeslagen: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Testmodus van de afdrukken uitgeschakeld</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Testmodus van de afdrukken ingeschakeld</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>De galerij blijft in de backoffice maar verdwijnt van alle openbare pagina’s — de index, de blokken, de menu’s, de sitemap — en haar foto’s verdwijnen met haar uit de automatische galerijen. Verbergen is niet beschermen: de bestanden blijven in public/ en wie hun adres kent, kan ze nog altijd openen.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Wat bezoekers met de foto’s van deze galerij mogen doen. Elke foto volgt de licentie van haar galerij, ook in de automatische galerijen. Een Creative Commons-licentie is onherroepelijk voor een foto die er al onder is verspreid: houd bij twijfel “Alle rechten voorbehouden” aan, want later openstellen kan altijd nog.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Laat u dit leeg, dan is de oplage onbeperkt. Een getal opent een genummerde oplage en schrijft het register ervan. Let op: eenmaal opgeslagen kan het niet meer worden gewijzigd.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>De foto blijft in de backoffice maar verdwijnt van de openbare pagina’s. Beter dan verwijderen voor wat bewaard moet blijven zonder te worden getoond. Verbergen is niet beschermen: het bestand blijft in public/ en wie het adres kent, kan het nog altijd openen.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Biedt deze foto te koop aan. Welke formaten worden aangeboden, hangt af van het origineel: die waarvan ze de verhoudingen en de pixels heeft.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 voor een afdruk die van dichtbij wordt bekeken. 200 volstaat voor een groot formaat aan de muur en maakt de verkoop van kleinere bestanden mogelijk.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Wat de klant leest: de grootte en het papier, bijvoorbeeld “30 × 45 cm, Hahnemühle Photo Rag”. Het papier wordt nergens anders vermeld.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>De naam van het papier. Formaten met hetzelfde papier staan op de pagina van de bezoeker onder deze titel bij elkaar.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Een zin die zegt waarvoor dit papier dient, getoond onder de titel ervan. Dat is wat het prijsverschil voor de klant rechtvaardigt.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Lengte die de langste zijde van een origineel moet halen om in dit formaat te worden aangeboden. Daaronder wordt de foto gewoon niet in deze grootte aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>De code die het lab aan dit product geeft. Het is de enige kolom die u moet herschrijven als u van lab verandert.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Wat een al geplaatste bestelling van dit formaat onthoudt. Hernoemen heeft geen invloed op oude verkopen, maar vermijd het zodra er afdrukken zijn verkocht.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Het gewicht van de verpakte afdruk, in gram, om de verzendkosten te berekenen. Laat dit leeg als u hem niet weegt.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Categorie</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Categorie kiezen</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Link naar de categorie tonen</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galerij: categorieën</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Raster van de categorieën van de galerij, met één miniatuur per categorie.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galerij: media</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Raster van de foto’s en video’s van een categorie.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Aantal categorieën (leeg = alle)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Aantal media (leeg = alle)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Willekeurig kiezen</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galerij</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Credits</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Eigen velden van de site</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Beschrijving</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Nieuwste foto’s</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>In deze taal (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Deze teksten zijn eigen aan deze taal. De andere velden — bestand, slug, afmetingen, prijs, credits — zijn overal gelijk en wijzigt u op het scherm van de schrijftaal.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Bestand</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galerij</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Toegepast op alle media van deze upload</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Selecteer in één keer alle bestanden die u wilt toevoegen — maximaal %files% bestanden, %size% MB per stuk, %total% MB in totaal</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>De oorspronkelijke bestanden worden buiten de site bewaard, zoals ze zijn geüpload</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Gemeenschappelijke titel, genummerd voor elk mediabestand van deze upload. Laat u dit leeg, dan krijgt elke titel de naam van het bestand.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Plaatst de handtekening van de site in een hoek van elke foto van de reeks. De twee handtekeningen (lichte en donkere achtergrond) uploadt u via Grafische elementen van de site.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Laat dit leeg om de hoek te gebruiken die voor de hele site is ingesteld.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Broodkruimelpad</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Categorieën</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Categorie</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Deze galerij verwijderen</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Verborgen</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Omslag</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Willekeurige omslag</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>%media% als omslag gebruiken</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Credits: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>De oplage is al geopend: de omvang ervan kan niet meer worden gewijzigd.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>URL van de video</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Het adres van de pagina waarop de video wordt bekeken, zoals het in de adresbalk van de browser staat - bij het opslaan wordt het omgezet in een privacyvriendelijke insluit-URL. YouTube, TikTok, Vimeo en Dailymotion worden herkend; elke andere insluit-URL blijft ongewijzigd.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Bestanden</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galerij</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>De galerij “%slug%” bevat een beperkte oplage of een verkochte afdruk: ze is niet geïmporteerd.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Originelen bewaren</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Laatste toevoegingen</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Licentie van de foto’s</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (publiek domein)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (naamsvermelding)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (naamsvermelding, niet-commercieel)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (naamsvermelding, niet-commercieel, geen afgeleide werken)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (naamsvermelding, niet-commercieel, gelijk delen)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (naamsvermelding, geen afgeleide werken)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (naamsvermelding, gelijk delen)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Alle rechten voorbehouden</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Media</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Het bijschrift onder het mediabestand op de pagina ervan — laat dit leeg als er niets te zeggen valt</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Oplage van %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Omvang van de oplage</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Verborgen</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Vind-ik-leuks: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Te koop</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Te koop als afdruk</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Vormt de openbare URL van het mediabestand. Hij wordt één keer bij de upload bepaald en volgt de titel daarna niet meer: wijzigt u hem hier, dan wordt een doorverwijzing vanaf de oude URL ingesteld. Maakt u hem leeg, dan wordt hij opnieuw op basis van de titel opgebouwd.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>d-m</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Gepubliceerd op %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Gereserveerd op %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Dient als titel van de pagina en als alternatieve tekst van de afbeelding. Wijzigen verandert de URL van het mediabestand niet.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Type</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Ander platform</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Foto</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Zelf gehoste video</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Geldt alleen voor een nieuw bestand dat u hierboven uploadt: een al opgeslagen bestand draagt de handtekening die erop is geplaatst, en opnieuw plaatsen zou er een tweede overheen zetten.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Media</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Deze media worden naar de prullenbak verplaatst: ze verdwijnen van de site, maar hun bestanden blijven bewaard en u kunt ze herstellen. Doorgaan?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>De geselecteerde media en hun bestanden definitief verwijderen? Dit kan niet ongedaan worden gemaakt.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Media definitief verwijderd (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Geen bestanden om te downloaden voor deze selectie: de originelen zijn bij de upload niet bewaard, of de bestanden staan niet meer op de server</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Het archief kon niet op de server worden geschreven: probeer het opnieuw, en waarschuw de beheerder als dit vaker gebeurt</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Deze selectie is %size% MB groot, meer dan de %limit% MB die een archief kan bevatten: selecteer minder foto’s</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>De volgorde en de omslag konden niet worden opgeslagen</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Er is geen doelgalerij gekozen, er is niets verplaatst.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Een galerij heeft het adres “%slug%” al: kies een andere naam.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Media verplaatst naar %category% (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Media hersteld (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Media naar de prullenbak verplaatst (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Media gewijzigd (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Media toegevoegd</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Doelgalerij…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Nieuwe galerij…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Naam van de nieuwe galerij</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Volgend mediabestand</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galerij</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Vorig mediabestand</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Kunstafdrukken</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Alle rechten voorbehouden</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Architectuur</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Landschappen</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Zwart-wit</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Voorbeeldfoto gegenereerd door AI</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Overdekte passage</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Portret met tegenlicht</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Beukenbos</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Okerkleurige gevel</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Bevroren meer</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Glazen dak</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Handen van een pottenbakker</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Verlaten kade</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Straat in de regen</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Bergkammen in de ochtend</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Stenen trap</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Onweer boven het dal</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>In hoge resolutie bekijken</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>%media% selecteren</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galerij: categorieën</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>De categorieën van de standaardgalerij, elk met één miniatuur.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galerij: media</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>De foto’s en video’s van een categorie, in hetzelfde raster.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Getoond boven het raster, en overgenomen als beschrijving van de pagina voor zoekmachines en sociale netwerken (voor die laatste afgekapt op 150 tekens).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Tekst te lang (maximaal %max% tekens): er is niets gewijzigd.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Basis van de titels</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Niet ingedeeld</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>De reeks was groter dan de server aankan, er is niets toegevoegd. Voeg de bestanden in kleinere reeksen toe, of verhoog post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>De selectie is %size% MB groot, de limiet is %limit% MB in totaal.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Deze galerij neemt geen foto’s aan: ze is automatisch of zit in de prullenbak.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>%name% is %size% MB groot, de limiet is %limit% MB per bestand.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Media toevoegen</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Media toevoegen aan “%category%”</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>%count% bestanden geselecteerd, maximaal %limit% tegelijk — voeg de andere in een tweede upload toe.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Videobestand</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Een video die op de site zelf wordt gehost en door de browser wordt afgespeeld: geen derde partij, dus ook geen toestemming te vragen. Formaten mp4, webm of ogg, maximaal %size% MB. Zijn beide ingevuld, dan gaat ze voor op de URL hierboven.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Watermerk plaatsen</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Linksonder</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Rechtsonder</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Hoek van het watermerk</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Hoek die voor de site is ingesteld</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Linksboven</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Rechtsboven</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Een galerij aanmaken en vullen</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>De galerij met de laatste toevoegingen</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>De hele fotobibliotheek sorteren</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Een mediabestand bijwerken</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Een galerij ordenen</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Foto’s naar een andere galerij verplaatsen</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>De fotobestanden ophalen</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Een bestelling van afdrukken verwerken</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>De verkoop van afdrukken openen</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>De foto’s op de sociale netwerken publiceren</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Een galerij vertalen</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Een galerij opzijzetten en terughalen</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Uw galerij staat online</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Kies uw foto’s</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Kies de licentie</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Voeg een galerij toe</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Sla op</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Geef de galerij een naam</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Geef de reeks een naam</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Eén tussenkop per dag</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Hoe ver ze teruggaat</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Open de galerij</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Bewerk een hele uploadsessie</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Lees de badges</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Dat is alles</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Filter</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Open “Media”</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Zoek een onderwerp</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>De galerij</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Vermeld de maker</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Terug naar de galerij</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Open de galerij</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Sla op</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Klik op een miniatuur</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Schrijf het bijschrift</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Koppel een video</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Kies de omslag</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Niets op te slaan</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Open de galerij</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Bewerk er meerdere tegelijk</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Verander de volgorde</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Voeg media toe</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Er gaat onderweg niets verloren</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Open de galerij</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Verplaats de selectie</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Vink aan wat vertrekt</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Kies de doelgalerij</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Hernoem ze, of niet</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Download ze</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Open de galerij</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Vink aan wat u wilt</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>De foto’s hebben ook een prullenbak</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Print de certificaten</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Open een bestelling</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Het lab neemt het over</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>De bestellingen van afdrukken</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Stuur de bestelling naar het lab</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Zet een foto te koop</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Open een formaat</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Neem het assortiment van het lab over</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>De afdrukformaten</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Bepaal de prijs</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Publiceer het formaat</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Vul het gewicht in</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>De sociale netwerken nemen het over</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Wijzig de instelling</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>De publicatie-instelling</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Opslaan</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Kies de volgorde</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Open het taalscherm</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>De galerij is in die taal te lezen</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Kies de taal</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Sla op</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Vertaal de samenvatting</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Vertaal de titel</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Haal er een van de site</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Eén klik is nooit genoeg om iets kwijt te raken</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Open uw galerijen</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Zet de galerij weer online</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Open de prullenbak</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Categorieën van de media; samen vormen ze de galerij van de site. “Niet ingedeeld” is een reservecategorie die u niet kunt verwijderen. Maak of wijzig een categorie en voeg er media aan toe: ze staan in alfabetische volgorde, hier net als op de site. Een galerij naar de prullenbak verplaatsen haalt haar alleen van de site: de knop boven de lijst toont wat daar wacht, en haalt het terug.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Verplaatst de galerij naar de prullenbak: ze verdwijnt meteen van de site, maar haar foto’s en hun bestanden blijven intact en u kunt haar vanuit de prullenbak van de galerijen herstellen</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Media van de categorie: klik er een aan om het bestand, het bijschrift of de credits te wijzigen, of vink er meerdere aan om ze in één keer te verwijderen. Versleep ze om de volgorde te veranderen en kies welk bestand de categorie vertegenwoordigt; alles wordt meteen opgeslagen.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Media toegevoegd in de laatste dagen: %count%, uit alle galerijen, per dag gegroepeerd. Elke foto hoort bij de galerij die onder haar miniatuur staat: credits, rechten, downloads en verplaatsen naar de prullenbak werken daar waar ze zich bevindt.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Er zijn nog geen media toegevoegd: deze galerij vult zich vanzelf zodra een andere foto’s krijgt.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Deze categorie heeft nog geen media.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Media in de prullenbak: ze staan niet meer op de site, maar hun bestanden blijven bewaard. Vink ze aan om ze te herstellen of definitief te verwijderen.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>De prullenbak van deze categorie is leeg.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Wijzig het bestand, het bijschrift, de credits, het type of de positie van dit mediabestand, of verplaats het naar een andere categorie.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Alle foto’s van de site, uit alle galerijen: wat te koop is, wat verborgen is, wat bezoekers mooi vonden. Filter op galerij, op verkoop of op verborgen, en klik op een miniatuur om de foto te openen.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Geen enkele foto voldoet aan deze filters.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Watermerk: bij het toevoegen van een reeks media kunnen de foto’s de handtekening van de site krijgen, vastgelegd in de pixels van elk gegenereerd formaat. De twee handtekeningen (lichte en donkere achtergrond) uploadt u via Grafische elementen van de site; de hoek, de breedte en de marge stelt u in de Configuratie in, groep Algemeen (Watermerk - Hoek, Breedte, Marge).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>De formaten die te koop worden aangeboden, hun prijs en de referentie van het lab</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>De bestelde afdrukken, die het lab drukt en die op uw handtekening wachten</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>De verkoop van afdrukken is voor het publiek gesloten: nog geen enkele bezoeker kan bestellen. U kunt intussen alles configureren en testen.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Meer media bekijken</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Positie</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Echtheidscertificaat</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Het ondertekende echtheidscertificaat wordt u apart toegezonden.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Aangeschaft op %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Dit nummer staat in het register van de oplage.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Resterende exemplaren van deze oplage: %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>De oplage is uitverkocht.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>De oplage raakte tijdens de betaling uitverkocht: de bestelling moet met de hand worden verwerkt.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Afdrukformaat</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Resolutie (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Hoogte (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Omschrijving</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Papier</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Beschrijving van het papier</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Rang</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Prijs</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Te koop aangeboden</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Vereiste pixels</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Referentie van het lab</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>ID</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Dit formaat wordt voor deze foto niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>Btw (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Gewicht (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Breedte (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Afdrukformaten</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Vanaf %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Onbeperkte oplage</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Afdruk bestellen</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Bestelling</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Exemplaren</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Laatste weigering</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Deze bestelling bevat geen genummerde exemplaren.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Lab</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Referentie van het lab</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Bestelling terugbetaald vóór verzending naar het lab: geannuleerd, de nummers zijn aan de oplage teruggegeven.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Bestelling terugbetaald na verzending naar het lab: bij het lab te annuleren.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>De bestelling is weer onderweg naar het lab.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Verstuurd op</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Verzonden op</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Status</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Testbestelling: er wordt niets gedrukt of genummerd.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Bestellingen van afdrukken</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Nog beschikbare exemplaren: %count% van %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Openen</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Testmodus van de afdrukken: geen enkele bestelling wordt echt gedrukt of verzonden.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Testmodus van de afdrukken uitschakelen</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Testmodus van de afdrukken inschakelen</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Deze afdruk wordt niet meer aangeboden.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Een betaalde afdruk is niet meer te koop (foto weggehaald of formaat verwijderd): de bestelling moet met de hand worden verwerkt.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-code</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>De QR-code van deze galerij, om op een kaartje, een flyer of het bordje van een tentoonstelling te printen.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Rechten voorbehouden</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Lijkt idealiter op de titel (zonder accenten, hoofdletters of spaties). Aanpasbaar via het hangslot; een doorverwijzing behoudt uw positie in zoekmachines.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Miniatuur</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Papier van 100% katoen met een fluweelachtige korrel, waarop zwart-wit, architectuur en textuur goed tot hun recht komen. De afdruk om te signeren.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Satijnglanzend fotopapier waarvan de lichte parelglans verzadigde kleuren vasthoudt: de afdruk voor elke dag, en de beste keuze voor een foto van een voertuig, een bloem of graffiti.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Mat kunstpapier zonder enige weerspiegeling, zodat er niets van het beeld in glans verloren gaat: de sobere afdruk, klaar om in te lijsten.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Glad papier van 100% katoen, het veiligste van de kunstpapieren: het laat fijne details mooi uitkomen en doet geen enkel onderwerp tekort. De keuze bij twijfel.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>“%category%”, een galerij met foto’s en video’s van %site%, online te bekijken. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Alle galerijen met foto’s en video’s van %site%, online te bekijken, galerij na galerij.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>“%media%”, uit de galerij “%category%” van %site%, online te bekijken.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

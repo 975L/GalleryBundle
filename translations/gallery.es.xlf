@@ -340,7 +340,7 @@
             </trans-unit>
             <trans-unit id="vdrMdME">
                 <source>description.guided_step_gallery_print_setup_done</source>
-                <target>Queda marcar «imprimible» en las fotografías que venda y abrir la venta: mientras «Venta de copias» esté desactivada, el aviso en lo alto de estas pantallas lo recuerda.</target>
+                <target>Queda marcar «Vendible como copia» en las fotografías que venda y abrir la venta: mientras «Venta de copias» esté desactivada, el aviso en lo alto de estas pantallas lo recuerda.</target>
             </trans-unit>
             <trans-unit id="mwwAUyV">
                 <source>description.guided_step_gallery_print_setup_edit</source>
@@ -1240,7 +1240,7 @@
             </trans-unit>
             <trans-unit id="4hVNcWZ">
                 <source>label.guided_step_gallery_library_sorting_open</source>
-                <target>Abra «Medias»</target>
+                <target>Abra «Medios»</target>
             </trans-unit>
             <trans-unit id="m4RzVfu">
                 <source>label.guided_step_gallery_library_sorting_search</source>

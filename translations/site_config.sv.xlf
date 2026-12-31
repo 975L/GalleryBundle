@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Bredd på passepartouten som ramar in ett visat medium: "none" (ingen ram, fotot rakt av), "thin" (10 px, standard) eller "wide" (25 px). Dess färg är temats textfärg, vit i ett mörkt galleri och svart i ett ljust; den ställs in för sig i den här gruppen.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Antal kalenderdagar, i dag inräknad, för vilka det automatiska galleriet visar tillagda medier. Om inget har lagts till under perioden används den senaste dagen då något lades till, så att det aldrig är tomt så länge det finns ett foto. Om fältet är tomt eller under 1 är galleriet stängt: inget värde används i stället.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Högsta antal medier som det automatiska galleriet visar. Det skyddar mot dagen då ett helt fotobibliotek kommer in på en gång – övertagande, import – som annars skulle fylla sidan med tusentals miniatyrbilder. Därutöver visas bara de nyaste. Om fältet är tomt eller under 1 är galleriet stängt.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adressen till sidan som säger hur webbplatsens foton får användas och hur man ber om rätten till det (den juridiska mallen ”Fotolicens”), en sökväg på webbplatsen som /pages/licence-photos eller en fullständig url. Den publiceras i varje fotos strukturerade data som dess licens ("license") när galleriet behåller alla rättigheter, och som sida för att skaffa en licens ("acquireLicensePage") när fotot inte erbjuds som fototryck: det är det Google läser för att visa märket ”Licens” i Google Bilder. Om den är tom publiceras inget, utom Creative Commons-licensen för ett galleri som har valt en.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Nyckel från labbet, som autentiserar varje beställning som skickas. Behövs inte med ”manual”. Att fylla i den öppnar inte butiken: det gör kryssrutan ”Försäljning av fototryck”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Nyckel till sandlådekontot, skild från den för produktion: hos Prodigi har samma konto båda, med en egen hemlighet för var och en. Det är den här som används så länge ”Labbet i testläge” är förbockat – de två sparas sida vid sida, så att du inte behöver klistra in en hemlighet igen för att växla mellan dem.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>En beställning av ett numrerat fototryck väntar i administrationen tills du har signerat dess äkthetsintyg, och skickas till labbet först när den släpps. Bocka av om du sköter intyget på egen hand: beställningen skickas då som en öppen upplaga, och e-postmeddelandet som påminner dig om att signera kommer ändå.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Öppnar butiken för fototryck: beställningsknappen visas under foton som är märkta ”Kan säljas som fototryck”, och betalda beställningar skickas till labbet. Så länge rutan inte är förbockad kan allt annat konfigureras och testas utan att något syns för allmänheten.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Namnet på labbet som trycker – ”prodigi” för tryck på begäran, ”manual” för att lägga beställningarna själv från administrationen. En webbplats som har skrivit en egen drivrutin anger dess namn.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Skickar beställningarna till labbets testmiljö: de tas emot, inget trycks och inget debiteras. Bocka av den dag du öppnar, och inte tidigare – annars är varje försök ett riktigt, betalt fototryck.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Sökväg, från public/, till signaturbilden som läggs på tryckfilerna. Den sätts om i fototryckets storlek i stället för att hämtas från webbilden, som skulle bli suddig i förstoring. Om fältet är tomt skickas fototrycken utan signatur.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Högsta antal foton som galleriet med fototryck visar. Det samlar fotona som är förbockade som ”Kan säljas som fototryck”, oavsett galleri. Om fältet är tomt eller under 1 är galleriet stängt.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Visar ett hjärta under ett foto, som besökarna klickar på för att säga att de gillar det. En enda gest, inget betyg: sidan anger hur många personer som har gillat det</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Första delen av galleriets offentliga URL:er, t.ex. "gallery" för /gallery/ma-categorie. Ändringen gäller direkt, men de gamla URL:erna leder till en sida som inte hittas: ordna en omdirigering om de är indexerade. Om fältet är tomt används prefixet "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: ett slumpat foto bland dem som ännu inte har publicerats på nätverken. oldest: från det äldsta till det nyaste.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Färdig stil för galleriet, som tillämpas på översikten, kategorierna och varje medium: "light" (benvit sida) eller "dark" (nästan svart sida). Stilen ändrar webbplatsens färger bara för de här sidorna – bakgrund, text, rubriker, länkar, navigeringsfält och sidfot inräknade – och går före webbplatsens mörka läge. Om fältet är tomt får galleriet webbplatsens färger, som tidigare.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Avstängt (standard): miniatyrbilden fyller sin kvadrat, beskuren från mitten, vilket döljer kanterna på ett foto som inte är kvadratiskt. Påslaget: hela fotot ryms i kvadraten, och fälten runt om får färgen från token --gallery-thumb-background. Miniatyrfilen innehåller hela fotot i båda fallen, bara visningen ändras: växlingen sker direkt och inget skapas om.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Färg som täcker sidan bakom den öppnade högupplösta bilden. Om den är tom används rgba(0, 0, 0, 0.9). En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Bakgrund för märket på en miniatyrbild som öppnar en videospelare. Om den är tom används rgba(0, 0, 0, 0.55). En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Färg på videomärkets triangel. Om den är tom används vitt #fff. En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Färg på brödsmulorna överst på varje sida i galleriet. Om den är tom används color-mix(in srgb, var(--text) 60%, var(--background)). En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Färg på upphovsuppgifterna och de förbehållna rättigheterna som visas under ett medium. Om den är tom används color-mix(in srgb, var(--text) 60%, var(--background)). En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Färg på passepartouten som ramar in ett visat medium; dess bredd ställs in för sig i den här gruppen. Om den är tom används var(--text), temats textfärg, vit i ett mörkt galleri och svart i ett ljust, eftersom en ram i samma färg som bakgrunden är en osynlig ram. En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Färg på vinkeln i pilarna föregående/nästa ovanpå mediet. Om den är tom används vitt #fff, eftersom pilarna ligger på fotot och inte på sidan. En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Bakgrund för knapparna med pilarna föregående/nästa. Om den är tom används rgba(0, 0, 0, 0.55). En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Pilens färg vid hovring och tangentbordsfokus. Om den är tom används var(--gallery-nav-color), pilarnas färg. En CSS-färg: hexadecimal med sitt # (#ff0000), rgb() eller namn.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Ram runt medierna</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatiskt galleri: antal dagar</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatiskt galleri: högsta antal medier</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galleri: sida med villkor för användning av fotona</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Labbets API-nyckel</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Labbets API-nyckel för test</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Håll inne begränsade upplagor tills de är signerade</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Försäljning av fototryck</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Labb</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Labbet i testläge</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Signatur på fototryck</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galleriet med fototryck: högsta antal foton</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Gillamarkeringar på medier</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefix för galleriets URL:er</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Ordning för publicering av foton</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Galleriets stil</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniatyrbilder som visar hela fotot</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galleri: lightboxens bakgrund</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galleri: videomärkets bakgrund</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galleri: videomärkets färg</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galleri: brödsmulornas färg</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galleri: upphovsuppgifternas färg</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galleri: passepartoutens färg</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galleri: pilarnas färg</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galleri: pilarnas bakgrund</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galleri: pilarnas färg vid hovring</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -357,7 +357,7 @@ point at them; the media is deliberately **left in the gallery's own collection*
 
 Both downloads are offered in the medias trash as well, and are the one selection action that does not
 filter on `isDeleted` - the state is what keeps a selection posted from the grid away from the permanent
-deletion, where reading a file is the same act either way. The category's own **Move to trash** is
+deletion, where reading a file is the same act either way. The category's own **Move to the recycle bin** is
 rendered at the **foot of the edit screen**, not in the page toolbar (`page_actions` is overridden to
 leave it out): next to Save, one row above the photographs being checked, it was clicked for a selection
 and took the whole gallery off the site.

@@ -20,7 +20,7 @@ use Symfony\Component\Translation\Translator;
 // Checks seeded emails against real catalogues, since a mistyped key would be seeded and mailed as is
 class GalleryEmailTemplateProviderTest extends TestCase
 {
-    // German is offered by the site and not shipped by the bundle: no German row holding French sentences
+    // German is shipped and gets its rows, Japanese is not and gets none holding French sentences
     public function testEveryEmailIsDeclaredInTheLanguagesTheBundleShips(): void
     {
         $templates = $this->provider()->getEmailTemplates();
@@ -32,7 +32,7 @@ class GalleryEmailTemplateProviderTest extends TestCase
             GalleryEmailTemplateProvider::TEMPLATE_PRINT_CANCELLED,
         ], array_keys($templates));
         foreach ($templates as $name => $blocksByLocale) {
-            $this->assertSame(['fr', 'en', 'es'], array_keys($blocksByLocale), $name);
+            $this->assertSame(['fr', 'en', 'es', 'de'], array_keys($blocksByLocale), $name);
         }
     }
 
@@ -53,10 +53,10 @@ class GalleryEmailTemplateProviderTest extends TestCase
         $translator = new Translator('fr');
         $translator->setFallbackLocales(['fr']);
         $translator->addLoader('xlf', new XliffFileLoader());
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
             $translator->addResource('xlf', __DIR__ . '/../../translations/gallery.' . $locale . '.xlf', $locale, 'gallery');
         }
 
-        return new GalleryEmailTemplateProvider($translator, new CatalogueLocales($translator, new SiteLocales(['fr', 'en', 'es', 'de'], 'fr')));
+        return new GalleryEmailTemplateProvider($translator, new CatalogueLocales($translator, new SiteLocales(['fr', 'en', 'es', 'de', 'ja'], 'fr')));
     }
 }

@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="nl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Breedte van het passe-partout rond een getoond mediabestand: "none" (geen kader, de foto vlak), "thin" (10 px, standaard) of "wide" (25 px). De kleur ervan is die van de inkt van het thema, wit bij een donkere galerij en zwart bij een lichte; u stelt ze apart in deze groep in.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Aantal kalenderdagen, vandaag inbegrepen, waarover de automatische galerij de toegevoegde media toont. Is er in die periode niets toegevoegd, dan valt ze terug op de laatste dag waarop dat wel gebeurde, zodat ze nooit leeg is zolang er een foto bestaat. Leeg of lager dan 1: de galerij is gesloten, er wordt geen andere waarde voor in de plaats gebruikt.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Maximaal aantal media dat de automatische galerij toont. Het vangt de dag op waarop een hele fotobibliotheek in één keer binnenkwam - overname, import - en die de pagina anders met duizenden miniaturen zou vullen. Daarboven worden alleen de nieuwste getoond. Leeg of lager dan 1: de galerij is gesloten.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adres van de pagina die zegt hoe de foto’s van de site mogen worden gebruikt en hoe men toestemming vraagt (het juridische model “Licentie van de foto’s”), een pad van de site zoals /pages/licence-photos of een volledige URL. Het wordt in de gestructureerde gegevens van elke foto gepubliceerd als haar licentie ("license") wanneer haar galerij alle rechten voorbehoudt, en als pagina waar een licentie te krijgen is ("acquireLicensePage") wanneer de foto niet als afdruk wordt aangeboden: dat leest Google om de badge “Licentie” in Google Afbeeldingen te tonen. Laat u dit leeg, dan wordt er niets gepubliceerd, behalve de Creative Commons-licentie van een galerij die er een heeft gekozen.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Sleutel die het lab verstrekt en waarmee elke verstuurde bestelling wordt geauthenticeerd. Niet nodig bij “manual”. De sleutel invullen opent de winkel niet: dat doet het selectievakje “Verkoop van afdrukken”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Sleutel van het sandbox-account, anders dan die van de productie: bij Prodigi heeft één account beide, elk met een eigen geheim. Deze sleutel wordt gebruikt zolang “Lab in testmodus” is aangevinkt — de twee staan naast elkaar, zodat u geen geheim opnieuw hoeft te plakken om van de ene naar de andere over te stappen.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Een bestelling van een genummerde afdruk wacht in de backoffice tot u het certificaat ervan hebt ondertekend, en gaat pas naar het lab zodra u haar vrijgeeft. Vink dit uit als u het certificaat zelf afhandelt: de bestelling vertrekt dan als een onbeperkte oplage, en de e-mail die u aan het ondertekenen herinnert, ontvangt u toch.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Opent de winkel voor afdrukken: de bestelknop verschijnt onder de foto’s die zijn gemarkeerd als “Te koop als afdruk”, en betaalde bestellingen gaan naar het lab. Zolang dit is uitgevinkt, kunt u al het overige configureren en testen zonder dat het publiek er iets van ziet.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Naam van het lab dat afdrukt — “prodigi” voor afdrukken op aanvraag, “manual” om de bestellingen zelf vanuit de backoffice te plaatsen. Een site die een eigen driver heeft geschreven, vult daar de naam van in.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Stuurt de bestellingen naar de testomgeving van het lab: ze worden geaccepteerd, er wordt niets gedrukt en niets afgeschreven. Vink dit uit op de dag van de opening, en niet eerder — anders is elke test een echte, betaalde afdruk.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Pad, vanaf public/, van de afbeelding met de handtekening die op de drukbestanden komt. Ze wordt op de grootte van de afdruk opnieuw samengesteld en niet uit de webafbeelding overgenomen, die na vergroting onscherp zou zijn. Laat u dit leeg, dan vertrekken de afdrukken zonder handtekening.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Maximaal aantal foto’s dat de galerij met afdrukken toont. Ze verzamelt de foto’s die als te koop zijn aangevinkt, uit welke galerij ook. Leeg of lager dan 1: de galerij is gesloten.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Toont onder een foto een hartje waarop bezoekers klikken om te zeggen dat ze haar mooi vinden. Eén handeling, geen beoordeling: de pagina vermeldt hoeveel mensen haar mooi vonden</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Eerste segment van de openbare URL’s van de galerij, bijv. "gallery" voor /gallery/mijn-categorie. De wijziging werkt meteen, maar de oude URL’s geven dan een pagina die niet wordt gevonden: stel een doorverwijzing in als ze zijn geïndexeerd. Laat u dit leeg, dan geldt het voorvoegsel "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: een willekeurige foto uit de foto’s die nog niet op de netwerken zijn gepubliceerd. oldest: van de oudste naar de nieuwste.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Kant-en-klare stijl van de galerij, toegepast op de index, de categorieën en elk mediabestand: "light" (gebroken witte pagina) of "dark" (bijna zwarte pagina). De stijl herdefinieert de kleuren van de site alleen voor deze pagina’s — achtergrond, tekst, titels, links, navigatiebalk en voettekst inbegrepen — en gaat voor op de donkere modus van de site. Laat u dit leeg, dan krijgt de galerij de kleuren van de site, zoals voorheen.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Uitgeschakeld (standaard): de miniatuur vult haar vierkant, in het midden bijgesneden, waardoor de randen van een niet-vierkante foto wegvallen. Ingeschakeld: de hele foto past in het vierkant, en de stroken eromheen krijgen de kleur van het token --gallery-thumb-background. Het miniatuurbestand bevat in beide gevallen de hele foto, alleen de weergave verandert: het omschakelen werkt meteen en genereert niets opnieuw.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Kleur die de pagina achter de geopende hoge resolutie afdekt. Leeg: rgba(0, 0, 0, 0.9) geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Achtergrond van de badge op een miniatuur die een videospeler opent. Leeg: rgba(0, 0, 0, 0.55) geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Kleur van het driehoekje in de videobadge. Leeg: wit #fff geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Kleur van het broodkruimelpad boven aan elke pagina van de galerij. Leeg: color-mix(in srgb, var(--text) 60%, var(--background)) geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Kleur van de credits en de voorbehouden rechten onder een mediabestand. Leeg: color-mix(in srgb, var(--text) 60%, var(--background)) geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Kleur van het passe-partout rond een getoond mediabestand; de breedte ervan stelt u apart in deze groep in. Leeg: var(--text), de inkt van het thema, geldt, wit bij een donkere galerij en zwart bij een lichte, want een kader in de kleur van zijn achtergrond is onzichtbaar. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Kleur van de punt van de pijlen vorige/volgende op het mediabestand. Leeg: wit #fff geldt, want de pijlen staan op de foto en niet op de pagina. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Achtergrond van de knop van de pijlen vorige/volgende. Leeg: rgba(0, 0, 0, 0.55) geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Kleur van de pijlpunt bij aanwijzen en bij toetsenbordfocus. Leeg: var(--gallery-nav-color), de kleur van de pijlen, geldt. Een CSS-kleur: hexadecimaal met de # (#ff0000), rgb() of naam.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Kader rond de media</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatische galerij: aantal dagen</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatische galerij: maximaal aantal media</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerij: pagina met de gebruiksvoorwaarden van de foto’s</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API-sleutel van het lab</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>API-testsleutel van het lab</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Beperkte oplagen vasthouden tot de ondertekening</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Verkoop van afdrukken</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Lab</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Lab in testmodus</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Handtekening op de afdrukken</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galerij met afdrukken: maximaal aantal foto’s</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Vind-ik-leuks bij media</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Voorvoegsel van de URL’s van de galerij</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Publicatievolgorde van de foto’s</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stijl van de galerij</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniaturen die de hele foto tonen</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerij: achtergrond van de lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerij: achtergrond van de videobadge</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerij: kleur van de videobadge</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerij: kleur van het broodkruimelpad</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerij: kleur van de credits</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerij: kleur van het passe-partout</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerij: kleur van de pijlen</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerij: achtergrond van de pijlen</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerij: kleur van de pijlen bij aanwijzen</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

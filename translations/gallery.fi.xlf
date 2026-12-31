@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Käytä tekijätietoja</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Käytä piilotusta</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Aseta myyntiin</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Käytä oikeuksien pidätystä</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Lataa HD-tiedostot</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Lataa alkuperäiset</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Vie valitut</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Tuo laboratorion tuoteluettelo</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Siirrä</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Siirrä valitut</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Todistukset</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Lähetä laboratorioon</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Palauta</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Palauta valitut</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Valitse</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Valitse kaikki</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Käännä</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Roskakori</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Siirrä valitut roskakoriin</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Näytä sivustolla</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Galleria ”%title%” poistetaan pysyvästi medioineen ja kaikkine tiedostoineen. Toimintoa ei voi perua. Jatketaanko?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Slugin muuttaminen muuttaa median julkista osoitetta, ja uudelleenohjaus luodaan automaattisesti. Jatketaanko?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Otsikon muuttaminen muuttaa kategorian osoitetta (slug), ja uudelleenohjaus luodaan automaattisesti. Jatketaanko?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Galleria on mediakategoria: anna sille nimi, lisää siihen valokuvasi, ja se on julkinen.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Tällä gallerialla ei ole omia valokuvia: se kokoaa yhteen, mitä muut ovat juuri saaneet.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Käy läpi kaikki sivuston valokuvat yhdeltä näytöltä: myynnissä olevat, piilotetut ja ne, joista kävijät ovat pitäneet.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Kuvateksti, tekijätiedot ja video, joka voi avautua mediasta.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Järjestä mediat, valitse galleriaa edustava media ja muokkaa useita yhdellä kertaa.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Valitut kuvat siirtyvät toiseen galleriaan tiedostoineen, ja niiden sivut ohjaavat uuteen paikkaan.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Sivusto antaa alkuperäiset tiedostot yhtenä arkistona ja pitää valokuville omaa roskakoria.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Lue tilaus, tulosta sen todistukset ja lähetä se laboratorioon.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Koot, niiden hinnat ja mitä on valittava, jotta valokuva tulee myyntiin.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Valitse järjestys, jossa valokuvat julkaistaan sosiaalisessa mediassa.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Sama galleria toisella kielellä: sen otsikko ja tiivistelmä ovat kielikohtaisia, ja jokainen media käännetään sen omassa näytössä.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Gallerian poistaminen vain ottaa sen pois sivustolta: kaikki sen sisältö odottaa roskakorissa.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Mitään ei tarvitse julkaista: galleria näkyy heti, kun se on olemassa, ja painike ”Näytä sivustolla” avaa sen.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Voit lisätä useita tiedostoja kerralla, ja jokaisesta tulee gallerian media. Ilmoitetut koot ovat ne, jotka palvelin hyväksyy.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Mitä kävijät saavat tehdä valokuvilla. Jos olet epävarma, pidä ”Kaikki oikeudet pidätetään”: oikeuksia voi aina laajentaa myöhemmin, mutta ei koskaan perua.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Luontilomakkeessa on myös ensimmäinen mediaerä: galleria luodaan ja täytetään samalla kertaa.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Täällä luetellaan kaikki sivuston galleriat niiden näyttöjärjestyksessä.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Otsikko näkyy sivustolla, ja siitä muodostetaan gallerian osoite.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Jokainen erän media saa tämän nimen numeroituna, ja kutakin voi muokata sen jälkeen yksitellen.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Viime päivinä lisätyt mediat kaikista gallerioista; jokainen pikkukuva kertoo gallerian, johon media todella kuuluu.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Tästä päättää kaksi galleriaryhmän asetusta: montako päivää taaksepäin se yltää ja montako valokuvaa se enintään näyttää. Jos aikaväliltä ei löydy mitään, se näyttää viimeisimmän päivän, jona jotakin lisättiin.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Siinä ei ole latausta, järjestämistä eikä kansikuvaa, koska sillä ei ole mitään omaa järjestettävää.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>”Viimeksi lisätyt” on yksi niistä; sivusto luo sen, kun luettelo näytetään ensimmäisen kerran. Se on galleria siinä missä muutkin, ja sen voi nimetä uudelleen ja siirtää.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Tekijätiedot, oikeudet, lataaminen ja roskakoriin siirtäminen vaikuttavat valittuihin valokuviin niiden omissa gallerioissa. Näin koko päivän lisäysten tekijätiedot voi merkitä yhdellä kertaa.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Jokaisen pikkukuvan alla: piilotettu, myynnissä, painoksen koko, siitä pitäneiden kävijöiden määrä sekä tieto siitä, onko jokin sosiaalisen median kanava varannut tai julkaissut sen. Näin voit lajitella avaamatta yhtään valokuvaa.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Pikkukuva avaa valokuvan muokattavaksi. Valokuvien järjestys ja valinta pysyvät sen gallerian näytössä, johon ne kuuluvat.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Gallerian, myynnin, piilotuksen tai pidätettyjen oikeuksien mukaan. Näin näet yhdellä silmäyksellä, mitä ostajille tarjotaan.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>Vasemmassa sarakkeessa kohdan ”Galleria” alla. Siellä ovat kaikki sivuston valokuvat kaikista gallerioista.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Haku käy läpi otsikot, kuvatekstit ja tekijätiedot, mutta ei tiedostonimiä, joita kukaan ei kirjoita etsiessään valokuvaa.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Gallerian vaihtaminen täällä siirtää vain tämän valokuvan, ja sen tiedostot seuraavat mukana. Useita valokuvia siirretään gallerian näytöstä (”Siirrä valokuvia toiseen galleriaan”).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Ne näkyvät median yhteydessä sivustolla. Saman arvon voi kirjoittaa kaikkiin valittuihin gallerian näytöstä.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Median osoitteen voi muuttaa vain lukkokuvakkeen takaa, ja vanha osoite ohjaa edelleen uuteen.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Sen mediat luetellaan lomakkeen alla.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Mediaan pääsee aina siitä galleriasta, johon se kuuluu.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Se avaa median ainoan näytön, ja tallennus tuo sinut takaisin tänne.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Se näkyy median alla, ja ruudunlukija lukee sen ääneen median sijasta; sen muokkaaminen ei muuta mitään osoitetta.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Liitä sen sivun osoite, jolla katsoit videon: alusta tunnistetaan siitä automaattisesti. Alla olevalla kentällä voit sen sijaan ladata sivuston oman kopion.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Media, joka edustaa galleriaa kaikkialla, missä se näkyy. Jos valintaa ei ole tehty, media arvotaan joka kerta.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Järjestys ja kansikuva tallentuvat sitä mukaa; vain gallerian omat kentät vaativat tallennuspainikkeen.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Sen mediat luetellaan lomakkeen alla, ja kaikki seuraava tapahtuu siellä.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Järjestettävä galleria on yksi näistä, mutta ei ”Viimeksi lisätyt”, jolla ei ole omia valokuvia eikä siis mitään järjestettävää.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Valitse mediat ja kirjoita sitten kaikkiin samat tekijätiedot, merkitse niiden oikeudet pidätetyiksi, lataa ne korkealla tarkkuudella tai alkuperäisinä tai siirrä ne roskakoriin yhdellä kertaa.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Vedä mediaa sen kahvasta: uusi järjestys tallentuu sillä hetkellä, kun päästät irti, eikä mitään tarvitse vahvistaa.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Yksi erä kerrallaan ja aina siitä galleriasta, johon mediat kuuluvat; mediaa ei koskaan luoda yksinään.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Jokaisen valokuvan vanha sivu ohjaa sen uuteen osoitteeseen, lähtögalleria sulkee järjestykseensä jääneen aukon, ja sen kansikuva vapautuu, jos se oli yksi siirretyistä.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Sen mediat luetellaan lomakkeen alla, ja siirto tehdään sieltä.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Tiedostot siirtyvät kohdegallerian omaan kansioon, ja valokuvat asettuvat siellä jo olevien perään.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Aloita galleriasta, jossa siirrettävät valokuvat ovat, älä siitä, johon ne siirretään.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Muutama valokuva tai koko galleria: ne siirretään siinä järjestyksessä, jossa ruudukko ne näyttää.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Tarjolla ovat kaikki galleriat, joilla on omia valokuvia, paitsi parhaillaan katsomasi ja ”Viimeksi lisätyt”, jolla niitä ei ole. Viimeinen vaihtoehto luo uuden gallerian: sen nimi kysytään aivan vieressä.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Jos kenttä on tyhjä, valokuvat säilyttävät otsikkonsa; jos se on täytetty, ne numeroidaan siitä eteenpäin, mihin kohdegalleria päättyy: ”Autot 12” muuttuu muotoon ”Volvo 3”.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Yksi zip-tiedosto valituista: sivuston säilyttämät korkean tarkkuuden tiedostot tai alkuperäiset sellaisina kuin ne ladattiin, jos galleria on asetettu säilyttämään ne. Yli 1 Gt:n valintaa ei hyväksytä, ja sen koko ilmoitetaan.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Sen mediat luetellaan lomakkeen alla.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Tiedostot haetaan takaisin siitä galleriasta, johon ne kuuluvat.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Koko galleria kerralla tai vain ne muutamat valokuvat, joita etsit.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Jokaisella gallerialla on oma roskakorinsa lomakkeen alla heti, kun siihen on siirretty valokuva: samat lataukset ovat tarjolla sielläkin, ja ”Palauta” palauttaa valokuvat galleriaan muiden perään.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Yksi arkki jokaista numeroitua kappaletta kohden; tarjolla vain rajoitetun painoksen tilauksessa.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Kappaleet, laboratorio, sen viite ja sen omat sanat, jos se hylkää tilauksen.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Tila etenee sen jälkeen itsestään lähetykseen asti.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Kassa ja laboratorio kirjaavat ne: tilan väri kertoo, mikä odottaa vielä sinua.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Tarjolla vain tilauksessa, joka odottaa sinua, hylätyt mukaan lukien.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Vielä on valittava ”Myytävissä vedoksena” myytäviin valokuviin ja avattava sitten myynti: niin kauan kuin ”Vedosten myynti” on poissa käytöstä, näiden näyttöjen yläosassa oleva varoitus muistuttaa siitä.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Jokainen koko määritetään omalla sivullaan.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Jos laboratoriosi julkaisee valikoimansa, tämä painike tuo sen yhdellä kertaa. Muussa tapauksessa luo koot käsin.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Mitä kauppa tarjoaa: koko, paperi, hinta. Mitään ei myydä niin kauan kuin tämä luettelo on tyhjä.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Asiakkaan maksama hinta, joka sisältää laboratorion hinnan ja katteesi.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Julkaisematonta kokoa ei tarjota missään.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Pakatun vedoksen paino grammoina toimituskuluja varten.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Kanavat ja tahti määritetään sosiaalisen median puolella. Valokuvien luettelo kertoo sen jälkeen, mitkä on varattu tai jo julkaistu.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Muokkauspainike rivin lopussa.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Gallerian asetuksissa oleva valokuvien julkaisujärjestys.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: satunnaisesti vielä julkaisemattomista valokuvista. oldest: vanhimmasta uusimpaan.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Painike avaa gallerian suoraan ensimmäisellä käännettävällä kielellä. Se näkyy vain, jos sivustolle on määritetty useampi kuin yksi kieli.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Avaa gallerian sivu tämän kielen osoitteessa: käännetty otsikko korvaa siellä alkuperäiskielisen.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Välilehdillä siirrytään kielestä toiseen; ensimmäinen on se, jolla galleria on kirjoitettu.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Kääntäminen aloitetaan gallerioiden luettelosta.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Sosiaalisessa mediassa jaettava tiivistelmä näkyy hakasulkeissa, ja Donovan voi muotoilla sen uudelleen kentän alla.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Hakasulkeissa oleva otsikko on alkuperäiskielinen: se näkyy niin kauan kuin mitään ei ole syötetty.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>”Siirrä roskakoriin” pyytää vahvistuksen ja siirtää sitten gallerian roskakoriin: sen mediat, tiedostot ja osoite säilyvät, ja vain sen sivu vastaa tästä lähtien, ettei sitä enää ole. Valitse useita gallerioita siirtääksesi ne yhdessä.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Gallerian lopullinen poistaminen on roskakorin toinen painike, joka on vain ylläpitäjälle: vain se poistaa tiedostot palvelimelta. Valitse useita tyhjentääksesi roskakorin kerralla.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Ne, jotka sivusto näyttää tällä hetkellä.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Se palaa paikalleen medioineen ja sijainteineen, ja sen osoite alkaa taas vastata.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Luettelon yläpuolella oleva painike vaihtaa julkisten ja syrjään siirrettyjen gallerioiden välillä: sama näyttö, eri puoli.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Taidepainoksen tilaus on juuri maksettu: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Tulosta todistukset vedostilausten näytöstä, allekirjoita ne, postita ne ja vapauta sitten tilaus laboratoriolle.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Sen käsin allekirjoitettu ja numeroitu aitoustodistus toimitetaan sinulle erikseen postitse.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Vedoksesi numero painoksessa: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Tarkista todistus</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Laboratorio on peruuttanut vedostilauksen %number%, eikä sitä tulosteta.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Vedostilaus peruutettu</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Asiakas on maksanut eikä saa mitään: hyvitä maksu tai tulostuta samat vedokset muualla.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Taidevedos odottaa allekirjoitustasi</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Numeroitu vedoksesi</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Avaa vedoksen pakkaus tasaisella alustalla ja käsittele vedosta reunoista: fine art -paperi ei anna anteeksi taitoksia eikä sormenjälkiä.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Vedoksesi ovat lähteneet laboratoriosta ja ovat matkalla.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Vedoksesi on lähetetty</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Galleria on poistettu pysyvästi</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Galleria on palautettu</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Galleria ”Luokittelematon” pysyy paikallaan: sinne menevät ilman galleriaa lisätyt tiedostot.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Tuotuja, julkaisemattomia kokoja: %count%. Määritä hinnat ja julkaise sitten ne, joita myyt.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Ei tuotavaa: tuoteluettelossasi ovat jo kaikki laboratorion tarjoamat koot.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Päivitettyjä, jo olemassa olleita kokoja: %count%. Paperin kuvaus tai tarkkuus vastaa nyt tuoteluettelon tietoja.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Tuotenumeroita ei voitu tarkistaa laboratoriolta (API-avain puuttuu tai palveluun ei saada yhteyttä). Tarkista ne ennen julkaisemista.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Laboratoriolle tuntemattomat, pois jätetyt tuotenumerot: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Vedosten testitila on poistettu käytöstä</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Vedosten testitila on otettu käyttöön</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Galleria pysyy ylläpidossa mutta katoaa kaikilta julkisilta sivuilta: hakemistosta, lohkoista, valikoista ja sivukartasta. Sen valokuvat poistuvat samalla automaattisista gallerioista. Piilottaminen ei ole suojaamista: tiedostot jäävät kansioon public/, ja kuka tahansa niiden osoitteen tunteva voi edelleen avata ne.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Mitä kävijät saavat tehdä tämän gallerian valokuvilla. Jokainen valokuva noudattaa gallerian lisenssiä, myös automaattisissa gallerioissa. Creative Commons -lisenssiä ei voi perua valokuvalta, joka on jo julkaistu sen alaisena: jos olet epävarma, pidä ”Kaikki oikeudet pidätetään”, sillä oikeuksia voi aina laajentaa myöhemmin.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Tyhjänä vedosten määrä on rajaton. Luku avaa numeroidun painoksen ja luo sen rekisterin. Huomio: tallennuksen jälkeen lukua ei voi enää muuttaa.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Valokuva pysyy ylläpidossa mutta katoaa julkisilta sivuilta. Parempi vaihtoehto kuin poistaminen, kun kuva kannattaa säilyttää näyttämättä sitä. Piilottaminen ei ole suojaamista: tiedosto jää kansioon public/, ja kuka tahansa sen osoitteen tunteva voi edelleen avata sen.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Tarjoaa tämän valokuvan tilattavaksi. Tarjolla olevat koot määräytyvät alkuperäisen tiedoston mukaan: ne, joihin sen mittasuhteet ja pikselit riittävät.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 läheltä katsottavalle vedokselle. 200 riittää seinälle ripustettavaan suureen kokoon ja avaa myynnin pienemmille tiedostoille.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Mitä asiakas lukee: koko ja paperi, esimerkiksi ”30 × 45 cm, Hahnemühle Photo Rag”. Paperia ei kirjoiteta mihinkään muualle.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Paperin nimi. Koot, joilla on sama paperi, ryhmitellään tämän otsikon alle kävijän sivulla.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Lause, joka kertoo, mihin tämä paperi sopii; se näkyy paperin otsikon alla. Se perustelee hintaeron asiakkaalle.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Pisimmän sivun pituus, joka alkuperäisen on saavutettava, jotta tätä kokoa tarjotaan. Jos se jää alle, valokuvaa ei yksinkertaisesti tarjota tässä koossa.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Koodi, jonka laboratorio antaa tälle tuotteelle. Se on ainoa sarake, joka on kirjoitettava uudelleen, jos vaihdat laboratoriota.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Tämä jää jo tehtyyn tilaukseen tästä koosta. Uudelleennimeäminen ei vaikuta vanhoihin myynteihin, mutta vältä sitä, kun vedoksia on jo myyty.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Pakatun vedoksen paino grammoina toimituskulujen laskemista varten. Jätä tyhjäksi, jos et punnitse sitä.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategoria</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Valitse kategoria</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Näytä linkki kategoriaan</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galleria: kategoriat</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Ruudukko gallerian kategorioista, yksi pikkukuva kategoriaa kohden.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galleria: mediat</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Ruudukko kategorian valokuvista ja videoista.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategorioiden määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Medioiden määrä (tyhjä = kaikki)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Valitse ne satunnaisesti</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galleria</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Tekijätiedot</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Sivuston omat kentät</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Kuvaus</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Uusimmat valokuvat</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Tällä kielellä (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Nämä tekstit kuuluvat vain tälle kielelle. Muut kentät – tiedosto, slug, mitat, hinta, tekijätiedot – ovat kaikkialla samat, ja niitä muokataan alkuperäiskielen näytössä.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Tiedosto</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galleria</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Käytetään kaikkiin tämän erän medioihin</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Valitse kaikki lisättävät tiedostot yhdellä kertaa: enintään %files% tiedostoa, %size% Mt kukin, %total% Mt yhteensä</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Alkuperäiset tiedostot säilytetään sivuston ulkopuolella sellaisina kuin ne ladattiin</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Yhteinen, jokaiselle tämän erän medialle numeroitu otsikko. Jos kenttä on tyhjä, otsikoksi tulee tiedoston nimi.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Upottaa sivuston signeerauksen erän jokaisen valokuvan kulmaan. Molemmat signeeraukset (vaalealle ja tummalle taustalle) ladataan näytössä Sivuston grafiikka.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Jätä tyhjäksi, jos haluat käyttää koko sivustolle määritettyä kulmaa.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Murupolku</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Kategoriat</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Kategoria</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Poista tämä galleria</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Piilotettu</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Kansikuva</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Satunnainen kansikuva</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Käytä kansikuvana: %media%</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Tekijätiedot: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Painos on jo avattu: sen kokoa ei voi enää muuttaa.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>Videon URL-osoite</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Sen sivun osoite, jolla videota katsotaan, sellaisena kuin se näkyy selaimen osoiterivillä. Tallennettaessa se muunnetaan yksityisyyttä kunnioittavaksi upotusosoitteeksi. YouTube, TikTok, Vimeo ja Dailymotion tunnistetaan; kaikki muut upotusosoitteet säilytetään sellaisinaan.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Tiedostot</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galleria</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Galleria ”%slug%” sisältää rajoitetun painoksen tai myydyn vedoksen: sitä ei tuotu.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Säilytä alkuperäiset</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Viimeksi lisätyt</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Valokuvien lisenssi</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (vapaasti käytettävissä)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (nimeä)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (nimeä, ei kaupalliseen käyttöön)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (nimeä, ei kaupalliseen käyttöön, ei muutoksia)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (nimeä, ei kaupalliseen käyttöön, jaa samoin)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (nimeä, ei muutoksia)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (nimeä, jaa samoin)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Kaikki oikeudet pidätetään</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Media</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Kuvateksti, joka luetaan median alla sen sivulla; jätä tyhjäksi, jos kerrottavaa ei ole</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Painoksen koko: %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Painoksen koko</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Piilotettu</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Tykkäyksiä: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Myynnissä</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Myytävissä vedoksena</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Muodostaa median julkisen osoitteen. Se asetetaan kerran latauksen yhteydessä eikä seuraa enää otsikkoa: sen muuttaminen täällä luo uudelleenohjauksen vanhasta osoitteesta. Jos kentän tyhjentää, se muodostetaan uudelleen otsikosta.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Julkaistu: %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Varattu: %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Toimii sivun otsikkona ja kuvan vaihtoehtoisena tekstinä. Sen muuttaminen ei muuta median osoitetta.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Tyyppi</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Muu alusta</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Valokuva</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Sivuston oma video</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Koskee vain yllä ladattavaa uutta tiedostoa: jo tallennetussa tiedostossa on siihen aiemmin lisätty signeeraus, ja uusi lisäys panisi toisen ensimmäisen päälle.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Media</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Nämä mediat siirretään roskakoriin: ne poistuvat sivustolta, mutta niiden tiedostot säilyvät ja voit palauttaa ne. Jatketaanko?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Poistetaanko valitut mediat ja niiden tiedostot pysyvästi? Toimintoa ei voi perua.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Mediat on poistettu pysyvästi (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Valituilla ei ole ladattavia tiedostoja: alkuperäisiä ei säilytetty latauksen yhteydessä, tai tiedostot eivät ole enää palvelimella</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Arkistoa ei voitu kirjoittaa palvelimelle: yritä uudelleen ja kerro ylläpitäjälle, jos tämä toistuu</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Valittujen koko on %size% Mt, mikä ylittää arkiston enimmäiskoon %limit% Mt: valitse vähemmän valokuvia</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Järjestystä ja kansikuvaa ei voitu tallentaa</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Kohdegalleriaa ei ole valittu, eikä mitään siirretty.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Osoite ”%slug%” on jo toisen gallerian käytössä: valitse toinen nimi.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Mediat on siirretty galleriaan %category% (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Mediat on palautettu (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Mediat on siirretty roskakoriin (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Mediat on päivitetty (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Mediat on lisätty</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Kohdegalleria…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Uusi galleria…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Uuden gallerian nimi</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Seuraava media</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galleria</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Edellinen media</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Taidevedokset</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Kaikki oikeudet pidätetään</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Arkkitehtuuri</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Maisemat</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Mustavalkoinen</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Tekoälyn luoma esimerkkikuva</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Kauppakuja</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Muotokuva vastavalossa</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Pyökkimetsä</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Okranvärinen julkisivu</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Jäätynyt järvi</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Lasikatto</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Savenvalajan kädet</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Autio laituri</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Sateinen katu</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Harjanteet aamulla</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Kiviportaat</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Ukkonen laakson yllä</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Näytä korkealla tarkkuudella</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Valitse %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galleria: kategoriat</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Oletusgallerian kategoriat, yksi pikkukuva kustakin.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galleria: mediat</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Kategorian valokuvat ja videot samassa ruudukossa.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Näkyy ruudukon yläpuolella ja toimii sivun kuvauksena hakukoneissa ja sosiaalisessa mediassa (jälkimmäisessä lyhennettynä 150 merkkiin).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Teksti on liian pitkä (enintään %max% merkkiä): mitään ei muutettu.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Otsikoiden runko</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Luokittelematon</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Erä ylitti palvelimen kapasiteetin, eikä mitään lisätty. Lisää tiedostot pienemmissä erissä tai suurenna arvoa post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Valittujen koko on %size% Mt, ja raja on yhteensä %limit% Mt.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Tähän galleriaan ei voi lisätä valokuvia: se on automaattinen tai roskakorissa.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Tiedoston %name% koko on %size% Mt, ja raja on %limit% Mt tiedostoa kohden.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Lisää medioita</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Lisää medioita galleriaan ”%category%”</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>%count% tiedostoa valittu, enintään %limit% kerrallaan. Lisää loput toisessa erässä.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Videotiedosto</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Sivuston oma video, jonka selain toistaa: ei kolmatta osapuolta, joten suostumusta ei tarvitse pyytää. Tiedostomuodot mp4, webm tai ogg, enintään %size% Mt. Se on etusijalla yllä olevaan osoitteeseen nähden, jos molemmat on täytetty.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Lisää vesileima</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Alhaalla vasemmalla</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Alhaalla oikealla</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Vesileiman kulma</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Sivustolle määritetty kulma</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Ylhäällä vasemmalla</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Ylhäällä oikealla</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Luo galleria ja täytä se</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Viimeksi lisättyjen galleria</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Lajittele koko valokuvakirjasto</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Muokkaa mediaa</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Järjestä galleria</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Siirrä valokuvia toiseen galleriaan</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Hae valokuvien tiedostot takaisin</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Käsittele vedostilaus</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Avaa vedosten myynti</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Julkaise valokuvia sosiaalisessa mediassa</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Käännä galleria</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Siirrä galleria syrjään ja palauta se</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Galleriasi on julkinen</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Valitse valokuvasi</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Valitse sen lisenssi</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Lisää galleria</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Anna sille nimi</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Nimeä erä</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Väliotsikko joka päivälle</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Kuinka kauas se yltää</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Avaa se</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Käsittele yhden latauskerran kuvia</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Lue merkit</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Siinä kaikki</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Suodata</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Avaa ”Media”</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Etsi aihetta</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Sen galleria</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Mainitse sen tekijä</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Takaisin galleriaan</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Avaa galleria</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Napsauta pikkukuvaa</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Kirjoita sen kuvateksti</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Liitä video</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Valitse kansikuva</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Mitään ei tarvitse tallentaa</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Avaa galleria</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Käsittele useita kerralla</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Järjestä ne uudelleen</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Lisää medioita</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Mitään ei katoa matkalla</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Avaa galleria</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Siirrä valitut</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Valitse, mitä siirretään</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Valitse kohdegalleria</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Nimeä ne uudelleen, jos haluat</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Lataa ne</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Avaa galleria</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Valitse haluamasi</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Myös valokuvilla on roskakori</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Tulosta todistukset</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Avaa tilaus</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Laboratorio jatkaa siitä</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Vedostilaukset</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Lähetä tilaus laboratorioon</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Aseta valokuva myyntiin</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Avaa koko</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Tuo laboratorion valikoima</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Vedoskoot</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Määritä hinta</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Julkaise koko</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Ilmoita paino</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Sosiaalinen media jatkaa siitä</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Muokkaa asetusta</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Julkaisuasetus</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Valitse järjestys</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Avaa kielinäyttö</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Galleria on luettavissa tällä kielellä</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Valitse kieli</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Tallenna</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Käännä tiivistelmä</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Käännä otsikko</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Poista yksi sivustolta</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Mitään ei katoa yhdellä napsautuksella</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Avaa galleriasi</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Palauta se julkiseksi</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Avaa roskakori</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Medioiden kategoriat muodostavat sivuston gallerian. ”Luokittelematon” on varakategoria, jota ei voi poistaa. Luo kategoria tai muokkaa sitä ja lisää siihen medioita: kategoriat luetellaan aakkosjärjestyksessä sekä täällä että sivustolla. Gallerian siirtäminen roskakoriin vain poistaa sen sivustolta: luettelon yläpuolella oleva painike näyttää, mitä siellä odottaa, ja sieltä sen voi palauttaa.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Siirtää gallerian roskakoriin: se poistuu sivustolta heti, mutta sen valokuvat ja tiedostot säilyvät koskemattomina, ja voit palauttaa sen gallerioiden roskakorista</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Kategorian mediat: napsauta mediaa muokataksesi sen tiedostoa, kuvatekstiä tai tekijätietoja, tai valitse useita poistaaksesi ne yhdellä kertaa. Järjestä ne vetämällä ja valitse kategoriaa edustava media; muutokset tallentuvat heti.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Viime päivinä lisättyjä medioita kaikista gallerioista: %count%, ryhmiteltyinä päivittäin. Jokainen valokuva kuuluu pikkukuvansa alla mainittuun galleriaan: tekijätiedot, oikeudet, lataaminen ja roskakoriin siirtäminen vaikuttavat siellä, missä kuva on.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Medioita ei ole vielä lisätty: tämä galleria täyttyy itsestään heti, kun johonkin toiseen lisätään valokuvia.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Tässä kategoriassa ei ole vielä medioita.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Roskakoriin siirretyt mediat: ne eivät ole enää sivustolla, mutta niiden tiedostot on säilytetty. Valitse medioita palauttaaksesi ne tai poistaaksesi ne pysyvästi.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Tämän kategorian roskakori on tyhjä.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Muokkaa tämän median tiedostoa, kuvatekstiä, tekijätietoja, tyyppiä tai sijaintia tai siirrä se toiseen kategoriaan.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Kaikki sivuston valokuvat kaikista gallerioista: mitä on myynnissä, mitä on piilotettu ja mistä kävijät ovat pitäneet. Suodata gallerian, myynnin tai piilotuksen mukaan ja avaa valokuva napsauttamalla sen pikkukuvaa.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Yksikään valokuva ei vastaa näitä suodattimia.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Vesileima: kun lisäät mediaerän, valokuviin voidaan lisätä sivuston signeeraus, joka upotetaan jokaisen luodun koon pikseleihin. Molemmat signeeraukset (vaalealle ja tummalle taustalle) ladataan näytössä Sivuston grafiikka; kulma, leveys ja marginaali määritetään näytön Määritykset ryhmässä Yleiset (Vesileima – kulma, leveys, marginaali).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Myytävät koot, niiden hinnat ja laboratorion tuotenumerot</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Tilatut vedokset: ne, joita laboratorio tulostaa, ja ne, jotka odottavat allekirjoitustasi</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Vedosten myynti on suljettu yleisöltä: yksikään kävijä ei voi vielä tilata. Voit sillä välin määrittää ja testata kaiken.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Näytä lisää medioita</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Sijainti</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Aitoustodistus</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Allekirjoitettu aitoustodistus lähetetään sinulle erikseen.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Hankittu %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Tämä numero on painoksen rekisterissä.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Tätä painosta on jäljellä vain %count% kpl.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Painos on loppuunmyyty.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Painos myytiin loppuun maksun aikana: tilaus on käsiteltävä käsin.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Vedoskoko</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Tarkkuus (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Korkeus (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Nimi</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Paperi</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Paperin kuvaus</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Järjestysnumero</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Hinta</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Tarjolla myyntiin</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Vaaditut pikselit</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Laboratorion tuotenumero</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Tunniste</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Tätä kokoa ei enää tarjota tälle valokuvalle.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>Alv (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Paino (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Leveys (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Vedoskoot</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Alkaen %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Avoin painos</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Tilaa vedos</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Tilaus</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Kappaleet</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Päivämäärä</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Viimeisin hylkäys</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Tässä tilauksessa ei ole numeroituja kappaleita.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Laboratorio</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Laboratorion tuotenumero</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Tilaus hyvitettiin ennen laboratorioon lähettämistä: se on peruutettu ja sen numerot on palautettu painokseen.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Tilaus hyvitettiin laboratorioon lähettämisen jälkeen: se on peruutettava laboratoriosta.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Tilaus on lähetetty uudelleen laboratorioon.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Lähetetty laboratorioon</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Lähetetty asiakkaalle</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Tila</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Testitilaus: mitään ei tulosteta eikä numeroida.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Vedostilaukset</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Jäljellä %count%/%total% kpl</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Avaa se</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Vedosten testitila: yhtäkään tilausta ei todellisuudessa tulosteta eikä lähetetä.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Poista vedosten testitila käytöstä</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Ota vedosten testitila käyttöön</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Tätä vedosta ei enää tarjota.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Maksettu vedos ei ole enää myynnissä (valokuva on poistettu tai koko on poistettu): tilaus on käsiteltävä käsin.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-koodi</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>Tämän gallerian QR-koodi, jonka voi painaa korttiin, esitteeseen tai näyttelyn teoskylttiin.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Oikeudet pidätetään</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Mieluiten lähellä otsikkoa (ilman aksentteja, isoja kirjaimia ja välilyöntejä). Muokattavissa lukkokuvakkeesta; uudelleenohjaus säilyttää hakukonenäkyvyyden.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Pikkukuva</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Otsikko</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Samettipintainen, 100-prosenttinen puuvillapaperi, jolle sopivat mustavalkokuvat, arkkitehtuuri ja pintarakenteet. Allekirjoitettavan vedoksen paperi.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Satiinipintainen valokuvapaperi, jonka kevyt helmiäishohde pitää kylläiset värit elävinä: jokapäiväinen vedos ja paras valinta ajoneuvoja, kukkia tai graffiteja esittäville kuville.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Matta taidepaperi ilman heijastuksia, joten mikään kuvassa ei katoa kiiltoon: hillitty, kehystettäväksi valmis vedos.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Sileä, 100-prosenttinen puuvillapaperi, taidepapereista varmin: se tuo hienot yksityiskohdat esiin eikä petä minkään aiheen kohdalla. Valitse tämä, jos epäröit.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>”%category%”, valokuva- ja videogalleria sivustolla %site%, selattavissa verkossa. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Kaikki sivuston %site% valokuva- ja videogalleriat, selattavissa verkossa galleria kerrallaan.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>”%media%” galleriasta ”%category%” sivustolla %site%, katsottavissa verkossa.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

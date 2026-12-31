@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Bildnachweis anwenden</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Ausblendung anwenden</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Verkaufseinstellung anwenden</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Rechtevorbehalt anwenden</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>In hoher Auflösung herunterladen</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Originale herunterladen</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Auswahl exportieren</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Katalog des Labors importieren</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Verschieben</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Auswahl verschieben</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Zertifikate</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>An das Labor senden</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Wiederherstellen</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Auswahl wiederherstellen</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Auswählen</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Alle auswählen</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Übersetzen</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Papierkorb</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Auswahl in den Papierkorb verschieben</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Auf der Website ansehen</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Die Galerie „%title%“ wird mit ihren Medien und allen zugehörigen Dateien endgültig gelöscht. Diese Aktion kann nicht rückgängig gemacht werden. Fortfahren?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Die Änderung des Slugs ändert die öffentliche URL des Mediums, eine Weiterleitung wird automatisch eingerichtet. Fortfahren?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Die Änderung des Titels ändert die URL der Kategorie (Slug), eine Weiterleitung wird automatisch eingerichtet. Fortfahren?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Eine Galerie ist eine Medienkategorie: Geben Sie ihr einen Namen, legen Sie Ihre Fotos hinein, und sie ist online.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Eine Galerie ohne eigene Fotos: Sie versammelt, was die anderen gerade erhalten haben.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Alle Fotos der Website in einer einzigen Ansicht durchgehen: die zum Verkauf stehenden, die ausgeblendeten, die, die Besuchern gefallen haben.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Bildunterschrift, Bildnachweis und das Video, das sich aus einem Medium öffnen kann.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Ordnen Sie die Medien, wählen Sie das aus, das die Galerie repräsentiert, und bearbeiten Sie mehrere auf einmal.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Eine Auswahl wechselt mit ihren Dateien in eine andere Galerie, und ihre Seiten leiten an den neuen Ort weiter.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Die Website gibt die Originale in einem Archiv zurück und hat einen eigenen Papierkorb für Fotos.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Eine Bestellung lesen, ihre Zertifikate drucken und sie an das Labor senden.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Die Formate, ihre Preise und was anzukreuzen ist, damit ein Foto verkauft wird.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Die Reihenfolge wählen, in der die Fotos in den sozialen Netzwerken erscheinen.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Dieselbe Galerie in einer anderen Sprache: Titel und Zusammenfassung gehören ihr, jedes Medium wird in seiner eigenen Ansicht übersetzt.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Eine Galerie zu löschen nimmt sie nur von der Website: Ihr gesamter Inhalt wartet im Papierkorb.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Es gibt nichts zu veröffentlichen: Sie ist sichtbar, sobald sie existiert, und die Schaltfläche „Auf der Website ansehen“ öffnet sie.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Mehrere Dateien auf einmal, jede wird zu einem Medium der Galerie – die angegebenen Größen sind die, die der Server akzeptiert.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Was Besucher mit den Fotos tun dürfen. Behalten Sie im Zweifel „Alle Rechte vorbehalten“ bei: Mehr erlauben geht später immer, zurücknehmen nie.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Das Formular zum Erstellen nimmt auch den ersten Satz Medien auf: Die Galerie wird in einem Zug erstellt und gefüllt.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Hier sind alle Galerien der Website aufgelistet, in ihrer Anzeigereihenfolge.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Der Titel ist das, was die Website anzeigt, und aus ihm wird die Adresse der Galerie gebildet.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Jedes Medium des Satzes erhält diesen Namen, nummeriert – jedes lässt sich danach einzeln anpassen.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Die in den letzten Tagen hinzugefügten Medien, über alle Galerien hinweg; jedes Miniaturbild nennt die Galerie, zu der es tatsächlich gehört.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Zwei Einstellungen der Gruppe Galerie entscheiden darüber: wie viele Tage sie zurückreicht und wie viele Fotos sie höchstens zeigt. Findet sich in diesem Zeitraum nichts, greift sie auf den letzten Tag mit einer Ergänzung zurück.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Sie bietet weder Hochladen noch Umsortieren, noch ein Titelbild: Sie hat nichts Eigenes zu ordnen.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>„Zuletzt hinzugefügt“ ist darunter, von der Website beim ersten Anzeigen der Liste angelegt – eine Galerie wie die anderen, die sich umbenennen und verschieben lässt.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Bildnachweis, Rechte, Herunterladen und Papierkorb wirken auf die angekreuzten Fotos dort, wo sie sich befinden – so erhält alles, was an einem Tag hochgeladen wurde, auf einmal seinen Bildnachweis.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Unter jedem Miniaturbild: ob ausgeblendet, ob zum Verkauf, die Auflagenhöhe, wie vielen Besuchern es gefallen hat und ob ein soziales Netzwerk es reserviert oder veröffentlicht hat. Genug zum Sortieren, ohne ein einziges Foto zu öffnen.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Ein Miniaturbild öffnet das Foto zum Bearbeiten. Die Reihenfolge der Fotos und die Auswahl bleiben in der Ansicht der Galerie, zu der sie gehören.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Nach Galerie, nach Verkauf, nach Ausblendung, nach Rechtevorbehalt. So ist auf einen Blick zu sehen, was Käufern angeboten wird.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>In der linken Spalte, unter „Galerie“. Dort sind alle Fotos der Website vereint, über alle Galerien hinweg.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Die Suche durchsucht Titel, Bildunterschriften und Bildnachweise – nicht die Dateinamen, die niemand eintippt, um ein Foto wiederzufinden.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Eine Änderung hier verschiebt nur dieses eine Foto, seine Dateien folgen ihm – eine ganze Auswahl wird in der Ansicht der Galerie verschoben („Fotos in eine andere Galerie verschieben“).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Wird mit dem Medium auf der Website angezeigt – derselbe Wert lässt sich in der Galerie für eine ganze Auswahl eintragen.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Die Adresse des Mediums lässt sich nur hinter dem Schloss ändern, und die alte leitet weiterhin auf die neue weiter.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Ihre Medien sind unter ihrem Formular aufgelistet.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Ein Medium ist immer über die Galerie erreichbar, zu der es gehört.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Es öffnet die einzige Ansicht, die ein Medium hat – das Speichern bringt Sie hierher zurück.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Sie wird unter dem Medium angezeigt und ihm von Screenreadern vorgelesen; sie zu bearbeiten ändert keine Adresse.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Fügen Sie die Adresse der Seite ein, auf der Sie es angesehen haben, die Plattform wird automatisch erkannt; das Feld darunter lädt stattdessen eine eigene Kopie auf die Website hoch.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Das Medium, das die Galerie überall repräsentiert, wo sie erscheint – ohne Auswahl wird jedes Mal ein zufälliges Medium genommen.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Reihenfolge und Titelbild werden laufend gespeichert; nur die Felder der Galerie selbst erfordern die Schaltfläche zum Speichern.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Ihre Medien sind unter ihrem Formular aufgelistet, und dort findet alles Folgende statt.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Die zu ordnende Galerie ist eine davon – nicht „Zuletzt hinzugefügt“, die keine eigenen Fotos hat und nichts ordnet.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Kreuzen Sie die Medien an und tragen Sie dann für alle denselben Bildnachweis ein, versehen Sie sie mit einem Rechtevorbehalt, laden Sie sie in hoher Auflösung oder als Originale herunter oder verschieben Sie sie auf einmal in den Papierkorb.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Ziehen Sie ein Medium an seinem Griff: Die neue Reihenfolge wird beim Loslassen gespeichert, ohne weitere Bestätigung.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Ein Satz auf einmal, immer aus der Galerie heraus, zu der sie gehören – ein Medium wird nie für sich allein erstellt.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Die alte Seite jedes Fotos leitet auf seine neue Adresse weiter, die verlassene Galerie schließt die Lücke in ihrer Reihenfolge, und ihr Titelbild wird frei, wenn es eines der Fotos war.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Ihre Medien sind unter ihrem Formular aufgelistet, und von dort aus wird verschoben.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Die Dateien folgen in den eigenen Ordner der Zielgalerie, und die Fotos reihen sich hinter die dort bereits vorhandenen ein.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Gehen Sie von der Galerie aus, die die zu verschiebenden Fotos enthält, nicht von der, die sie aufnimmt.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Ein paar Fotos oder die ganze Galerie – sie werden in der Reihenfolge verschoben, in der das Raster sie zeigt.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Angeboten wird jede Galerie mit eigenen Fotos, außer der gerade geöffneten und „Zuletzt hinzugefügt“, die keine enthält. Der letzte Eintrag erstellt eine neue: Ihr Name wird direkt daneben abgefragt.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Leer gelassen, behalten die Fotos ihre bisherigen Titel; ausgefüllt, werden sie ab der letzten Nummer der Zielgalerie weiternummeriert – aus „Autos 12“ wird „Volvo 3“.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Ein ZIP für die Auswahl: die von der Website aufbewahrte hohe Auflösung oder die Originale, wie sie hochgeladen wurden, wenn die Galerie sie laut Einstellung behält. Eine Auswahl über 1 GB wird mit Angabe ihrer Größe abgelehnt.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Ihre Medien sind unter ihrem Formular aufgelistet.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Die Dateien werden aus der Galerie geholt, zu der sie gehören.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Die ganze Galerie auf einmal oder nur die paar Fotos, die Sie suchen.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Jede Galerie hat ihren eigenen, unter ihrem Formular, sobald ein Foto darin liegt: Dort werden dieselben Downloads angeboten, und „Wiederherstellen“ gibt die Fotos an die Galerie zurück, hinter die anderen.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Ein Blatt pro nummeriertem Exemplar, nur bei einer Bestellung aus einer limitierten Edition angeboten.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Die Exemplare, das Labor, seine Referenz und bei einer Ablehnung seine eigenen Worte.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Der Status rückt danach von selbst weiter, bis zum Versand.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Von der Kasse und vom Labor angelegt: Die Farbe eines Status sagt, was noch auf Sie wartet.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Nur bei einer Bestellung angeboten, die auf Sie wartet, auch nach einer Ablehnung.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Jetzt fehlt noch das Häkchen „Als Abzug verkäuflich“ bei den Fotos, die Sie verkaufen, und danach die Öffnung des Verkaufs: Solange „Verkauf von Abzügen“ deaktiviert ist, erinnert der Hinweis oben in diesen Ansichten daran.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Jedes Format wird in seiner eigenen Ansicht eingestellt.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Veröffentlicht Ihr Labor sein Sortiment, übernimmt diese Schaltfläche es auf einmal. Andernfalls erstellen Sie Ihre Formate von Hand.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Was der Shop anbietet: eine Größe, ein Papier, ein Preis. Solange diese Liste leer ist, wird nichts verkauft.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Der Preis, den der Kunde zahlt, einschließlich des Laborpreises und Ihrer Marge.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Ein nicht veröffentlichtes Format wird nirgends angeboten.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Das Gewicht des verpackten Abzugs in Gramm, für die Versandkosten.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Netzwerke und Rhythmus werden bei den sozialen Netzwerken eingestellt. Die Liste der Fotos zeigt danach die reservierten und die bereits veröffentlichten.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Die Schaltfläche zum Bearbeiten am Ende der Zeile.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Unter den Einstellungen der Galerie: die Reihenfolge, in der die Fotos veröffentlicht werden.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: zufällig unter den noch nicht veröffentlichten Fotos. oldest: vom ältesten zum neuesten.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Die Schaltfläche öffnet die Galerie direkt in der ersten zu übersetzenden Sprache. Sie erscheint nur, wenn die Website mehr als eine Sprache angibt.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Öffnen Sie ihre Seite unter der Adresse dieser Sprache: Der übersetzte Titel ersetzt dort den der Ausgangssprache.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Die Tabs wechseln von einer Sprache zur anderen, die erste ist die, in der die Galerie verfasst wurde.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Eine Übersetzung beginnt in der Liste der Galerien.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Die in sozialen Netzwerken geteilte Zusammenfassung wird in eckigen Klammern vorgeschlagen, und Donovan kann sie unter dem Feld umformulieren.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Der Titel in eckigen Klammern ist der in der Ausgangssprache: Er bleibt angezeigt, solange nichts eingegeben ist.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>„In den Papierkorb verschieben“ fragt nach einer Bestätigung und legt die Galerie dann in den Papierkorb: Ihre Medien, Dateien und ihre Adresse bleiben erhalten, nur ihre Seite antwortet nun, dass es sie nicht mehr gibt. Kreuzen Sie mehrere Galerien an, um sie zusammen dorthin zu verschieben.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Eine Galerie endgültig zu löschen ist die andere Schaltfläche des Papierkorbs, der Administration vorbehalten: Nur sie entfernt die Dateien vom Server. Kreuzen Sie mehrere an, um den Papierkorb auf einmal zu leeren.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Die, die die Website derzeit anzeigt.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Sie kehrt an ihren Platz zurück, mit ihren Medien und ihrer Position, und ihre Adresse antwortet wieder.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Die Schaltfläche über der Liste wechselt zwischen den Galerien, die online sind, und den beiseitegelegten – dieselbe Ansicht, nur die andere Seite.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Eine Bestellung aus einer Kunstedition wurde gerade bezahlt: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Drucken Sie die Zertifikate in der Ansicht der Abzugsbestellungen, unterschreiben Sie sie, geben Sie sie zur Post und geben Sie die Bestellung dann für das Labor frei.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Das zugehörige Echtheitszertifikat, von Hand unterschrieben und nummeriert, erhalten Sie separat per Post.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Ihr Abzug trägt die Nummer %numbers% der Edition.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Zertifikat prüfen</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Das Labor hat die Abzugsbestellung %number% storniert, sie wird nicht gedruckt.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Eine Abzugsbestellung wurde storniert</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Der Kunde hat bezahlt und wird nichts erhalten: Erstatten Sie ihm den Betrag oder lassen Sie dieselben Abzüge anderswo drucken.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Ein Kunstdruck zum Unterschreiben</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Ihr nummerierter Abzug</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Packen Sie den Abzug flach liegend aus und fassen Sie ihn an den Rändern an: Fine-Art-Papier verzeiht weder Knicke noch Fingerabdrücke.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Ihre Abzüge haben das Labor verlassen und sind unterwegs.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Ihre Abzüge sind unterwegs</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Galerie endgültig gelöscht</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Galerie wiederhergestellt</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Die Galerie „Nicht kategorisiert“ bleibt bestehen: Sie nimmt auf, was ohne Galerie hochgeladen wird.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Importierte, nicht veröffentlichte Formate: %count%. Legen Sie Ihre Preise fest und veröffentlichen Sie dann die, die Sie verkaufen.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Nichts zu importieren: Ihr Katalog enthält bereits alle vom Labor angebotenen Formate.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Aktualisierte, bereits vorhandene Formate: %count% (Beschreibung des Papiers oder Auflösung, wie der Katalog sie nun liefert).</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Die Referenzen konnten beim Labor nicht überprüft werden (API-Schlüssel fehlt oder Dienst nicht erreichbar). Prüfen Sie sie vor dem Veröffentlichen.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Dem Labor unbekannte, übersprungene Referenzen: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Testmodus der Abzüge deaktiviert</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Testmodus der Abzüge aktiviert</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Die Galerie bleibt im Backoffice, verschwindet aber von allen öffentlichen Seiten – Übersicht, Blöcke, Menüs, Sitemap – und ihre Fotos verlassen mit ihr die automatischen Galerien. Ausblenden heißt nicht schützen: Die Dateien bleiben in public/, und wer ihre Adresse kennt, kann sie weiterhin öffnen.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Was Besucher mit den Fotos dieser Galerie tun dürfen. Jedes Foto folgt der Lizenz seiner Galerie, auch in den automatischen Galerien. Eine Creative-Commons-Lizenz ist für ein bereits darunter verbreitetes Foto unwiderruflich: Im Zweifel „Alle Rechte vorbehalten“ beibehalten, mehr erlauben geht später immer.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Leer ist die Zahl der Abzüge unbegrenzt. Eine Zahl eröffnet eine nummerierte Edition und legt ihr Register an. Achtung: Einmal gespeichert, lässt sie sich nicht mehr ändern.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Das Foto bleibt im Backoffice, verschwindet aber von den öffentlichen Seiten. Besser als Löschen für alles, was aufbewahrt, aber nicht gezeigt werden soll. Ausblenden heißt nicht schützen: Die Datei bleibt in public/, und wer ihre Adresse kennt, kann sie weiterhin öffnen.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Bietet dieses Foto zur Bestellung an. Die angebotenen Formate ergeben sich aus dem Original: diejenigen, zu denen Proportionen und Pixelzahl passen.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 für einen Abzug, der aus der Nähe betrachtet wird. 200 genügt für ein großes Format an der Wand und macht den Verkauf auch für kleinere Dateien möglich.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Was der Kunde liest: Größe und Papier, zum Beispiel „30 × 45 cm, Hahnemühle Photo Rag“. Das Papier wird sonst nirgends angegeben.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Der Name des Papiers. Formate mit demselben Papier werden auf der Seite des Besuchers unter diesem Titel zusammengefasst.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Ein Satz dazu, wofür sich dieses Papier eignet, unter seinem Titel angezeigt. Er erklärt dem Kunden den Preisunterschied.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Länge der längsten Seite, die ein Original erreichen muss, um in diesem Format angeboten zu werden. Darunter wird das Foto in dieser Größe einfach nicht angeboten.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Der Code, den das Labor diesem Produkt gibt. Beim Wechsel des Labors ist nur diese Spalte neu zu schreiben.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Was eine bereits aufgegebene Bestellung von diesem Format behält. Eine Umbenennung ändert nichts an früheren Verkäufen, vermeiden Sie sie aber, sobald Abzüge verkauft sind.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Das Gewicht des verpackten Abzugs in Gramm, zur Berechnung der Versandkosten. Leer lassen, wenn Sie ihn nicht wiegen.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Kategorie auswählen</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Link zur Kategorie anzeigen</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galerie: Kategorien</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Raster der Galeriekategorien, ein Miniaturbild pro Kategorie.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galerie: Medien</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Raster der Fotos und Videos einer Kategorie.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Anzahl der Kategorien (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Anzahl der Medien (leer = alle)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Zufällig auswählen</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galerie</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Bildnachweis</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Eigene Felder der Website</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Beschreibung</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Neueste Fotos</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>In dieser Sprache (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Diese Texte gehören nur zu dieser Sprache. Die übrigen Felder – Datei, Slug, Abmessungen, Preis, Bildnachweis – sind überall gleich und werden in der Ansicht der Ausgangssprache geändert.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Datei</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galerie</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Gilt für alle Medien dieses Uploads</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Wählen Sie alle Dateien, die hinzugefügt werden sollen, auf einmal aus – höchstens %files% Dateien, je %size% MB, insgesamt %total% MB</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Die Originaldateien werden außerhalb der Website aufbewahrt, wie sie hochgeladen wurden</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Gemeinsamer, nummerierter Titel für alle Medien dieses Uploads. Bleibt das Feld leer, übernimmt jeder Titel den Dateinamen.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Bettet die Signatur der Website in eine Ecke jedes Fotos des Uploads ein. Die beiden Signaturen (heller und dunkler Hintergrund) werden unter Grafiken der Website hochgeladen.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Leer lassen, um die für die gesamte Website festgelegte Ecke zu verwenden.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Brotkrümelnavigation</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Kategorien</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Kategorie</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Diese Galerie löschen</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Ausgeblendet</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Titelbild</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Zufälliges Titelbild</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>%media% als Titelbild verwenden</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Bildnachweis: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Die Edition ist bereits eröffnet: Ihre Auflagenhöhe lässt sich nicht mehr ändern.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>URL des Videos</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Die Adresse der Seite, auf der das Video zu sehen ist, wie sie in der Adressleiste des Browsers steht – beim Speichern wird sie in eine datenschutzfreundliche Einbettungs-URL umgewandelt. YouTube, TikTok, Vimeo und Dailymotion werden erkannt; jede andere Einbettungs-URL bleibt unverändert.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Dateien</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galerie</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Die Galerie „%slug%“ enthält eine limitierte Edition oder einen verkauften Abzug: Sie wurde nicht importiert.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Originale aufbewahren</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Zuletzt hinzugefügt</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Lizenz der Fotos</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (gemeinfrei)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (Namensnennung)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (Namensnennung, nicht kommerziell)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (Namensnennung, nicht kommerziell, keine Bearbeitungen)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (Namensnennung, nicht kommerziell, Weitergabe unter gleichen Bedingungen)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (Namensnennung, keine Bearbeitungen)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (Namensnennung, Weitergabe unter gleichen Bedingungen)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Alle Rechte vorbehalten</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Medien</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Die Bildunterschrift, die auf der Seite des Mediums darunter steht – leer lassen, wenn es nichts zu sagen gibt</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Auflage von %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Auflagenhöhe</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Ausgeblendet</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>%count% „Gefällt mir“</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Zum Verkauf</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Als Abzug verkäuflich</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Bildet die öffentliche URL des Mediums. Beim Hochladen einmal gesetzt, folgt er dem Titel nicht mehr: Eine Änderung hier richtet eine Weiterleitung von der alten URL ein. Wird das Feld geleert, wird er aus dem Titel neu gebildet.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>d.m.</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Veröffentlicht am %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Vorgemerkt für den %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Dient als Titel der Seite und als Alternativtext des Bildes. Eine Änderung ändert die URL des Mediums nicht.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Typ</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Andere Plattform</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Foto</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Selbst gehostetes Video</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Gilt nur für eine oben neu hochgeladene Datei: Eine bereits gespeicherte Datei trägt die ihr aufgeprägte Signatur, und ein erneutes Aufprägen würde eine zweite über die erste setzen.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Medien</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Diese Medien werden in den Papierkorb verschoben: Sie verschwinden von der Website, aber ihre Dateien bleiben erhalten, und Sie können sie wiederherstellen. Fortfahren?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Die ausgewählten Medien und ihre Dateien endgültig löschen? Diese Aktion kann nicht rückgängig gemacht werden.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Medien endgültig gelöscht (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Keine Datei zum Herunterladen für diese Auswahl: Die Originale wurden beim Hochladen nicht aufbewahrt oder die Dateien sind nicht mehr auf dem Server</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Das Archiv konnte nicht auf den Server geschrieben werden: Versuchen Sie es erneut und informieren Sie die Administration, falls es wieder passiert</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Diese Auswahl ist %size% MB groß, mehr als die %limit% MB, die ein Archiv fassen kann: Wählen Sie weniger Fotos aus</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Reihenfolge und Titelbild konnten nicht gespeichert werden</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Keine Zielgalerie ausgewählt, es wurde nichts verschoben.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Eine Galerie hat bereits die Adresse „%slug%“: Wählen Sie einen anderen Namen.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Medien verschoben nach %category% (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Medien wiederhergestellt (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Medien in den Papierkorb verschoben (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Medien geändert (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Medien hinzugefügt</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Zielgalerie…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Neue Galerie…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Name der neuen Galerie</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Nächstes Medium</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galerie</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Vorheriges Medium</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Kunstdrucke</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Alle Rechte vorbehalten</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Architektur</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Landschaften</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Schwarz-Weiß</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>KI-generiertes Beispielfoto</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Überdachte Passage</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Porträt im Gegenlicht</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Buchenwald</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Ockerfarbene Fassade</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Zugefrorener See</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Glasdach</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Hände eines Töpfers</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Verlassener Kai</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Straße im Regen</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Bergkämme am Morgen</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Steintreppe</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Gewitter über dem Tal</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>In hoher Auflösung ansehen</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>%media% auswählen</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galerie: Kategorien</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Die Kategorien der Standardgalerie, je ein Miniaturbild.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galerie: Medien</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Die Fotos und Videos einer Kategorie im selben Raster.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Wird über dem Raster angezeigt und als Beschreibung der Seite für Suchmaschinen und soziale Netzwerke übernommen (für Letztere auf 150 Zeichen gekürzt).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Text zu lang (höchstens %max% Zeichen): Es wurde nichts geändert.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Titelstamm</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Nicht kategorisiert</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Der Upload überstieg die Kapazität des Servers, es wurde nichts hinzugefügt. Fügen Sie die Dateien in kleineren Mengen hinzu oder erhöhen Sie post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Die Auswahl ist %size% MB groß, das Limit liegt bei insgesamt %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Diese Galerie nimmt keine Fotos auf: Sie ist automatisch oder liegt im Papierkorb.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>%name% ist %size% MB groß, das Limit liegt bei %limit% MB pro Datei.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Medien hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Medien zu „%category%“ hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>%count% Dateien ausgewählt, höchstens %limit% auf einmal möglich – fügen Sie die übrigen in einem zweiten Upload hinzu.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Video</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Videodatei</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Ein von der Website gehostetes Video, vom Browser abgespielt: kein Dritter, also keine Einwilligung nötig. Formate mp4, webm oder ogg, höchstens %size% MB. Es hat Vorrang vor der URL oben, wenn beides angegeben ist.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Wasserzeichen anbringen</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Unten links</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Unten rechts</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Ecke des Wasserzeichens</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Für die Website festgelegte Ecke</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Oben links</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Oben rechts</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Eine Galerie erstellen und füllen</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Die Galerie der neuesten Medien</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Alle Fotos sortieren</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Ein Medium bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Eine Galerie ordnen</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Fotos in eine andere Galerie verschieben</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Die Fotodateien zurückholen</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Eine Abzugsbestellung bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Verkauf von Abzügen eröffnen</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Fotos in den Netzwerken veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Eine Galerie übersetzen</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Eine Galerie beiseitelegen und zurückholen</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Ihre Galerie ist online</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Fotos auswählen</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Lizenz wählen</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Eine Galerie hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Galerie benennen</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Satz benennen</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Eine Zwischenüberschrift pro Tag</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Wie weit sie zurückreicht</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Galerie öffnen</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Mit einem Upload-Tag arbeiten</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Badges lesen</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Das ist alles</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Filtern</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>„Medien“ öffnen</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Ein Motiv suchen</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Seine Galerie</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Urheber nennen</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Zurück zur Galerie</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Galerie öffnen</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Auf ein Miniaturbild klicken</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Bildunterschrift schreiben</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Ein Video verknüpfen</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Titelbild wählen</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Nichts mehr zu speichern</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Galerie öffnen</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Mehrere auf einmal bearbeiten</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Medien umsortieren</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Medien hinzufügen</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Unterwegs geht nichts verloren</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Galerie öffnen</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Auswahl verschieben</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Ankreuzen, was umzieht</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Zielgalerie auswählen</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Umbenennen oder nicht</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Dateien herunterladen</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Galerie öffnen</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Gewünschte Fotos ankreuzen</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Auch Fotos haben einen Papierkorb</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Zertifikate drucken</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Eine Bestellung öffnen</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Das Labor übernimmt</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Die Abzugsbestellungen</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Bestellung an das Labor senden</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Ein Foto zum Verkauf anbieten</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Ein Format öffnen</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Sortiment des Labors übernehmen</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Die Abzugsformate</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Preis festlegen</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Format veröffentlichen</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Gewicht angeben</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Die sozialen Netzwerke übernehmen</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Einstellung ändern</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Die Einstellung zur Veröffentlichung</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Reihenfolge wählen</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Sprachansicht öffnen</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Die Galerie ist in dieser Sprache lesbar</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Sprache wählen</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Speichern</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Zusammenfassung übersetzen</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Titel übersetzen</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Eine Galerie von der Website nehmen</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Mit einem Klick geht nichts verloren</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Galerien öffnen</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Wieder online stellen</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Papierkorb öffnen</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Medienkategorien: Sie bilden die Galerie der Website. „Nicht kategorisiert“ ist eine Auffangkategorie, die sich nicht löschen lässt. Erstellen oder bearbeiten Sie eine Kategorie und fügen Sie ihr Medien hinzu: Sie sind hier wie auf der Website alphabetisch aufgelistet. Eine Galerie in den Papierkorb zu verschieben nimmt sie nur von der Website: Die Schaltfläche über der Liste zeigt, was dort wartet, und holt es zurück.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Verschiebt die Galerie in den Papierkorb: Sie verschwindet sofort von der Website, aber ihre Fotos und deren Dateien bleiben unversehrt, und Sie können sie aus dem Papierkorb der Galerien wiederherstellen</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Medien der Kategorie: Klicken Sie auf eines, um seine Datei, seine Bildunterschrift oder seinen Bildnachweis zu ändern, oder kreuzen Sie mehrere an, um sie auf einmal zu löschen. Ziehen Sie sie, um sie umzusortieren, und wählen Sie das aus, das die Kategorie repräsentiert; gespeichert wird sofort.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>In den letzten Tagen über alle Galerien hinweg hinzugefügte Medien: %count%, nach Tagen gruppiert. Jedes Foto gehört zu der unter seinem Miniaturbild genannten Galerie: Bildnachweis, Rechte, Herunterladen und Papierkorb wirken dort, wo es sich befindet.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Noch keine Medien hinzugefügt: Diese Galerie füllt sich von selbst, sobald eine andere Fotos erhält.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Diese Kategorie enthält noch keine Medien.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>In den Papierkorb verschobene Medien: Sie sind nicht mehr auf der Website, aber ihre Dateien bleiben erhalten. Kreuzen Sie welche an, um sie wiederherzustellen oder endgültig zu löschen.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Der Papierkorb dieser Kategorie ist leer.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Ändern Sie Datei, Bildunterschrift, Bildnachweis, Art oder Position dieses Mediums oder verschieben Sie es in eine andere Kategorie.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Alle Fotos der Website, über alle Galerien hinweg: was zum Verkauf steht, was ausgeblendet ist, was Besuchern gefallen hat. Filtern Sie nach Galerie, Verkauf oder Ausblendung und klicken Sie auf ein Miniaturbild, um es zu öffnen.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Kein Foto entspricht diesen Filtern.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Wasserzeichen: Beim Hinzufügen mehrerer Medien können die Fotos die Signatur der Website erhalten, eingebettet in die Pixel jeder erzeugten Größe. Die beiden Signaturen (heller und dunkler Hintergrund) werden unter Grafiken der Website hochgeladen; Ecke, Breite und Rand werden in der Konfiguration eingestellt, Gruppe Allgemein (Wasserzeichen – Ecke, Breite, Rand).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Die zum Verkauf angebotenen Größen, ihr Preis und die Referenz des Labors</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Die bestellten Abzüge, die das Labor druckt oder die auf Ihre Unterschrift warten</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Der Verkauf von Abzügen ist für die Öffentlichkeit geschlossen: Noch kann kein Besucher bestellen. Sie können in der Zwischenzeit alles einrichten und testen.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Mehr Medien anzeigen</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Position</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Echtheitszertifikat</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Das unterschriebene Echtheitszertifikat wird Ihnen separat zugesandt.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Erworben am %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Diese Nummer steht im Register der Edition.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Verbleibende Exemplare dieser Edition: %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Die Edition ist vergriffen.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Die Edition war während der Zahlung vergriffen: Die Bestellung ist von Hand zu bearbeiten.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Abzugsformat</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Auflösung (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Höhe (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Bezeichnung</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Papier</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Beschreibung des Papiers</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Rang</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Preis</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Zum Verkauf angeboten</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Erforderliche Pixel</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Laborreferenz</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Kennung</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Dieses Format wird für dieses Foto nicht mehr angeboten.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>MwSt. (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Gewicht (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Breite (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Abzugsformate</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Ab %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Offene Edition</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Abzug bestellen</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Bestellung</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Exemplare</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Letzte Ablehnung</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Diese Bestellung enthält kein nummeriertes Exemplar.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Labor</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Laborreferenz</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Bestellung vor der Übermittlung an das Labor erstattet: storniert, ihre Nummern sind wieder in der Edition verfügbar.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Bestellung nach der Übermittlung an das Labor erstattet: beim Labor zu stornieren.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Die Bestellung wurde erneut an das Labor gesendet.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Gesendet am</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Versendet am</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Status</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Testbestellung: Es wird nichts gedruckt oder nummeriert.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Abzugsbestellungen</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Verbleibende Exemplare: %count% von %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Öffnen</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Testmodus der Abzüge: Keine Bestellung wird wirklich gedruckt oder versendet.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Testmodus der Abzüge deaktivieren</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Testmodus der Abzüge aktivieren</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Dieser Abzug wird nicht mehr angeboten.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Ein bezahlter Abzug steht nicht mehr zum Verkauf (Foto entfernt oder Format gelöscht): Die Bestellung ist von Hand zu bearbeiten.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-Code</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>Der QR-Code dieser Galerie, zum Druck auf eine Karte, einen Flyer oder ein Schild in einer Ausstellung.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Alle Rechte vorbehalten</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Möglichst nah am Titel (ohne Akzente, Großbuchstaben und Leerzeichen). Über das Schloss änderbar; eine Weiterleitung erhält die Auffindbarkeit in Suchmaschinen.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Miniaturbild</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titel</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Ein Papier aus 100 % Baumwolle mit samtiger Struktur für Schwarz-Weiß, Architektur und Materialität. Der signierte Abzug.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Ein seidenmattes Fotopapier, dessen leichter Perlglanz satte Farben hält: der Abzug für jeden Tag und der, der Fahrzeugen, Blumen oder Graffiti am besten steht.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Ein mattes Kunstpapier ohne jeden Reflex, damit nichts vom Bild im Glanz verloren geht: der schlichte Abzug, bereit zum Rahmen.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Ein glattes Papier aus 100 % Baumwolle, das sicherste aller Kunstpapiere: Es schmeichelt feinen Details und wird jedem Motiv gerecht. Das richtige, wenn man zögert.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%“, eine Galerie mit Fotos und Videos von %site%, online zu durchstöbern. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Alle Foto- und Videogalerien von %site%, online zu durchstöbern, Galerie für Galerie.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%“, aus der Galerie „%category%“ von %site%, online zu sehen.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

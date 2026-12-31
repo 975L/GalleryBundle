@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="it" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Larghezza del passe-partout che incornicia un file multimediale mostrato: "none" (nessuna cornice, la foto a filo), "thin" (10 px, predefinito) o "wide" (25 px). Il suo colore è quello dell'inchiostro del tema, bianco su una galleria scura e nero su una galleria chiara; si imposta a parte in questo gruppo.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Numero di giorni di calendario, oggi compreso, per i quali la galleria automatica mostra i file multimediali aggiunti. Se in questo periodo non è stato aggiunto nulla, ripiega sull'ultima giornata con un'aggiunta, così non è mai vuota finché esiste una foto. Se è vuoto o inferiore a 1, la galleria è chiusa: nessun valore viene applicato al suo posto.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Numero massimo di file multimediali mostrati dalla galleria automatica. Protegge la giornata in cui un'intera fototeca è entrata in un colpo solo - migrazione, importazione - che altrimenti riempirebbe la pagina di migliaia di miniature. Oltre questo numero vengono mostrati solo i più recenti. Se è vuoto o inferiore a 1, la galleria è chiusa.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Indirizzo della pagina che dice come possono essere usate le foto del sito e come chiederne il diritto (il modello legale «Licenza delle foto»), un percorso del sito come /pages/licence-photos o un URL completo. Viene pubblicato nei dati strutturati di ogni foto come sua licenza ("license") quando la sua galleria mantiene tutti i diritti riservati, e come pagina in cui ottenere una licenza ("acquireLicensePage") quando la foto non è proposta come stampa: è ciò che legge Google per mostrare il badge «Licenza» in Google Immagini. Se è vuoto, non viene pubblicato nulla, tranne la licenza Creative Commons di una galleria che ne ha scelta una.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Chiave fornita dal laboratorio, che autentica ogni ordine inviato. Inutile con «manual». Compilarla non apre il negozio: lo fa la casella «Vendita di stampe».</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Chiave dell'account sandbox, distinta da quella di produzione: con Prodigi uno stesso account le ha entrambe, con un segreto diverso per ciascuna. È questa a essere usata finché «Laboratorio in modalità test» è selezionato — le due si conservano fianco a fianco, senza dover incollare di nuovo un segreto per passare dall'una all'altra.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Un ordine di stampa numerata attende nel back office che tu ne abbia firmato il certificato, e parte per il laboratorio solo una volta sbloccato. Da deselezionare se gestisci il certificato per conto tuo: l'ordine parte allora come un'edizione aperta, e l'email che ti ricorda di firmare ti arriva comunque.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Apre il negozio di stampe: il pulsante d'ordine compare sotto le fotografie contrassegnate come «Vendibile come stampa», e gli ordini pagati partono per il laboratorio. Finché è deselezionato, tutto il resto può essere configurato e provato senza che nulla sia visibile al pubblico.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Nome del laboratorio che stampa — «prodigi» per la stampa su richiesta, «manual» per effettuare gli ordini di persona dal back office. Un sito che ha scritto il proprio driver ne inserisce qui il nome.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Invia gli ordini all'ambiente di test del laboratorio: vengono accettati, non viene stampato nulla e non viene addebitato nulla. Da deselezionare il giorno dell'apertura, e non prima — altrimenti ogni prova è una vera stampa pagata.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Percorso, a partire da public/, dell'immagine della firma apposta sui file di stampa. Viene ricomposta alla dimensione della stampa e non ripresa dall'immagine web, che risulterebbe sfocata una volta ingrandita. Se è vuoto, le stampe partono senza firma.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Numero massimo di foto mostrate dalla galleria delle stampe. Riunisce le foto contrassegnate «Vendibile come stampa», qualunque sia la loro galleria. Se è vuoto o inferiore a 1, la galleria è chiusa.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Mostra un cuore sotto una foto, su cui i visitatori fanno clic per dire che gli piace. Un solo gesto, nessun voto: la pagina indica a quante persone è piaciuta</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Primo segmento degli URL pubblici della galleria, es. "gallery" per /gallery/ma-categorie. La modifica è immediata, ma i vecchi URL danno una pagina non trovata: prevedi un reindirizzamento se sono indicizzati. Se è vuoto, viene applicato il prefisso "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: una foto estratta a caso tra quelle non ancora pubblicate sui social. oldest: dalla più vecchia alla più recente.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Stile pronto all'uso della galleria, applicato all'indice, alle categorie e a ogni file multimediale: "light" (pagina bianco sporco) o "dark" (pagina quasi nera). Lo stile ridefinisce i colori del sito solo per queste pagine — sfondo, testo, titoli, link, barra di navigazione e piè di pagina compresi — e prevale sulla modalità scura del sito. Se è vuoto, la galleria prende i colori del sito, come prima.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Disattivato (predefinito): la miniatura riempie il suo quadrato, ritagliata al centro, il che nasconde i bordi di una foto non quadrata. Attivato: la foto intera sta nel quadrato, e le fasce lasciate intorno prendono il colore del token --gallery-thumb-background. Il file della miniatura contiene la foto intera in entrambi i casi, cambia solo la visualizzazione: il passaggio è immediato e non rigenera nulla.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Colore che vela la pagina dietro l'alta risoluzione aperta. Se è vuoto: si applica rgba(0, 0, 0, 0.9). Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Sfondo del badge che contrassegna una miniatura che apre un lettore video. Se è vuoto: si applica rgba(0, 0, 0, 0.55). Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Colore del triangolo del badge video. Se è vuoto: si applica il bianco #fff. Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Colore del percorso di navigazione che apre ogni pagina della galleria. Se è vuoto: si applica color-mix(in srgb, var(--text) 60%, var(--background)). Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Colore dei crediti e dei diritti riservati mostrati sotto un file multimediale. Se è vuoto: si applica color-mix(in srgb, var(--text) 60%, var(--background)). Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Colore del passe-partout che incornicia un file multimediale mostrato; la sua larghezza si imposta a parte in questo gruppo. Se è vuoto: si applica var(--text), l'inchiostro del tema, bianco su una galleria scura e nero su una galleria chiara, perché una cornice del colore del suo sfondo è una cornice invisibile. Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Colore della punta delle frecce precedente/successivo poste sul file multimediale. Se è vuoto: si applica il bianco #fff, perché le frecce sono poste sulla foto e non sulla pagina. Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Sfondo del pulsante delle frecce precedente/successivo. Se è vuoto: si applica rgba(0, 0, 0, 0.55). Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Colore della punta delle frecce al passaggio del mouse e con il focus da tastiera. Se è vuoto: si applica var(--gallery-nav-color), il colore delle frecce. Un colore CSS: esadecimale con il suo # (#ff0000), rgb() o nome.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Cornice intorno ai file multimediali</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Galleria automatica: numero di giorni</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Galleria automatica: numero massimo di file multimediali</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galleria: pagina delle condizioni d'uso delle foto</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Chiave API del laboratorio</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Chiave API di test del laboratorio</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Trattieni le edizioni limitate fino alla firma</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Vendita di stampe</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorio</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorio in modalità test</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Firma delle stampe</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galleria delle stampe: numero massimo di foto</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Mi piace sui file multimediali</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefisso degli URL della galleria</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Ordine di pubblicazione delle foto</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stile della galleria</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniature che mostrano la foto intera</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galleria: sfondo della lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galleria: sfondo del badge video</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galleria: colore del badge video</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galleria: colore del percorso di navigazione</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galleria: colore dei crediti</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galleria: colore del passe-partout</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galleria: colore delle frecce</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galleria: sfondo delle frecce</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galleria: colore delle frecce al passaggio del mouse</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

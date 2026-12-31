@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.34.0
+
+Interface in seven more languages
+
+- Interface in Italian, German, Portuguese, Dutch, Swedish, Norwegian and Finnish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+- Guided projects and settings: menu, button and print options quoted under their real names (31/12/2026)
+
 ## v1.33.18
 
 Seeded e-mails follow the languages of the site

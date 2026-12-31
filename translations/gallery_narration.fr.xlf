@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="oQrN9MT">
                 <source>narration.guided_step_gallery_print_setup_done</source>
-                <target>Les formats sont prêts. Une photo ne se vend pourtant que si sa fiche porte la case « imprimable » : c'est là, média par média, que vous choisissez ce qui est offert au tirage.</target>
+                <target>Les formats sont prêts. Une photo ne se vend pourtant que si sa fiche porte la case « Vendable en tirage » : c'est là, média par média, que vous choisissez ce qui est offert au tirage.</target>
             </trans-unit>
             <trans-unit id="HM3EpkO">
                 <source>narration.guided_step_gallery_print_setup_edit</source>

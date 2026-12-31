@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="JKmprXw">
                 <source>description.gallery_print_api_key_test</source>
-                <target>Clé du compte bac à sable, distincte de celle de production : chez Prodigi un même compte a les deux, avec un secret différent pour chacun. C'est celle-ci qui est employée tant que « Bac à sable » est coché — les deux se gardent côte à côte, sans avoir à recoller un secret pour passer de l'une à l'autre.</target>
+                <target>Clé du compte bac à sable, distincte de celle de production : chez Prodigi un même compte a les deux, avec un secret différent pour chacun. C'est celle-ci qui est employée tant que « Laboratoire en mode test » est coché — les deux se gardent côte à côte, sans avoir à recoller un secret pour passer de l'une à l'autre.</target>
             </trans-unit>
             <trans-unit id="fP4OVMW">
                 <source>description.gallery_print_edition_hold</source>
@@ -32,7 +32,7 @@
             </trans-unit>
             <trans-unit id="wHk0mCF">
                 <source>description.gallery_print_enabled</source>
-                <target>Ouvre la boutique de tirages : le bouton de commande apparaît sous les photographies marquées « vendable », et les commandes payées partent au laboratoire. Tant que c'est décoché, tout le reste peut être configuré et testé sans que rien ne soit visible du public.</target>
+                <target>Ouvre la boutique de tirages : le bouton de commande apparaît sous les photographies marquées « Vendable en tirage », et les commandes payées partent au laboratoire. Tant que c'est décoché, tout le reste peut être configuré et testé sans que rien ne soit visible du public.</target>
             </trans-unit>
             <trans-unit id="PqaY5vi">
                 <source>description.gallery_print_provider</source>
@@ -48,7 +48,7 @@
             </trans-unit>
             <trans-unit id="ju2r8iI">
                 <source>description.gallery_printable_max</source>
-                <target>Nombre maximal de photos affichées par la galerie des tirages. Elle rassemble les photos cochées « à la vente », quelle que soit leur galerie. Vide ou en dessous de 1, la galerie est fermée.</target>
+                <target>Nombre maximal de photos affichées par la galerie des tirages. Elle rassemble les photos cochées « Vendable en tirage », quelle que soit leur galerie. Vide ou en dessous de 1, la galerie est fermée.</target>
             </trans-unit>
             <trans-unit id="wn2FpRV">
                 <source>description.gallery_rating</source>

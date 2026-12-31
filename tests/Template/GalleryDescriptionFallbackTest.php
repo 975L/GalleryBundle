@@ -42,7 +42,7 @@ class GalleryDescriptionFallbackTest extends TestCase
     // Both sentences exist in every language the bundle ships
     public function testBothSentencesAreTranslated(): void
     {
-        foreach (['fr', 'en', 'es'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
             $catalog = $this->read('translations/gallery.' . $locale . '.xlf');
 
             $this->assertStringContainsString('<source>text.meta_gallery</source>', $catalog, $locale);

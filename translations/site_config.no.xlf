@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="no" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Bredden på passepartouten rundt en mediefil som vises: "none" (ingen ramme, bildet rett på siden), "thin" (10 px, standard) eller "wide" (25 px). Fargen er tekstfargen i temaet, hvit i et mørkt galleri og svart i et lyst galleri; den stilles inn for seg i denne gruppen.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Antall kalenderdager, i dag medregnet, som det automatiske galleriet viser tilføyde mediefiler for. Er ingenting lagt til i perioden, bruker det i stedet den siste dagen noe ble lagt til, slik at det aldri er tomt så lenge det finnes et bilde. Er feltet tomt eller verdien under 1, er galleriet stengt: ingen annen verdi brukes i stedet.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Høyeste antall mediefiler det automatiske galleriet viser. Det beskytter mot dagen da en hel bildesamling kom inn på én gang - overføring, import - og ellers ville fylt siden med tusenvis av miniatyrbilder. Over dette vises bare de nyeste. Er feltet tomt eller verdien under 1, er galleriet stengt.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adressen til siden som forteller hvordan bildene på nettstedet kan brukes, og hvordan man ber om retten til det (den juridiske malen «Lisens for bildene»), en bane på nettstedet som /pages/licence-photos eller en fullstendig URL. Den publiseres i de strukturerte dataene til hvert bilde som lisensen ("license") når galleriet beholder alle rettigheter, og som siden der en lisens kan skaffes ("acquireLicensePage") når bildet ikke tilbys som trykk: det er dette Google leser for å vise merket «Lisensierbart» i Google Bilder. Er feltet tomt, publiseres ingenting, bortsett fra Creative Commons-lisensen til et galleri som har valgt en.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Nøkkel fra laboratoriet, som autentiserer hver bestilling som sendes. Unødvendig med «manual». Butikken åpnes ikke av at den fylles ut: det er avkrysningsboksen «Salg av trykk» som gjør det.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Nøkkelen til sandkassekontoen, en annen enn den for produksjon: hos Prodigi har én og samme konto begge, med hver sin hemmelighet. Det er denne som brukes så lenge «Laboratoriet i testmodus» er krysset av — de to oppbevares side om side, uten at en hemmelighet må limes inn på nytt for å bytte fra den ene til den andre.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>En bestilling av et nummerert trykk venter i administrasjonen til du har signert sertifikatet, og går ikke til laboratoriet før den er frigitt. Fjern avkrysningen hvis du ordner sertifikatet på egen hånd: bestillingen går da som et åpent opplag, og e-posten som minner deg på å signere, får du likevel.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Åpner butikken for trykk: bestillingsknappen vises under bildene som er merket «Kan selges som trykk», og betalte bestillinger går til laboratoriet. Så lenge det ikke er krysset av, kan alt annet settes opp og testes uten at noe er synlig for publikum.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Navnet på laboratoriet som trykker — «prodigi» for trykk på bestilling, «manual» for å legge inn bestillingene selv fra administrasjonen. Et nettsted som har skrevet sin egen driver, oppgir navnet på den.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Sender bestillingene til testmiljøet hos laboratoriet: de godtas, ingenting trykkes og ingenting belastes. Fjern avkrysningen den dagen du åpner, og ikke før — ellers er hvert forsøk et ekte, betalt trykk.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Banen, fra public/, til signaturbildet som legges på filene som skal trykkes. Den settes sammen på nytt i størrelsen til trykket, og hentes ikke fra nettbildet, som ville blitt uskarpt når det forstørres. Er feltet tomt, sendes trykkene uten signatur.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Høyeste antall bilder galleriet med trykk viser. Det samler bildene som er krysset av for salg, uansett galleri. Er feltet tomt eller verdien under 1, er galleriet stengt.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Viser et hjerte under et bilde, som de besøkende klikker på for å si at de liker det. Ett enkelt klikk, ingen karakter: siden oppgir hvor mange som har likt det</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Første ledd i de offentlige URL-ene til galleriet, f.eks. "gallery" for /gallery/ma-categorie. Endringen gjelder med en gang, men de gamle URL-ene gir en side som ikke finnes: sett opp en omdirigering hvis de er indeksert. Er feltet tomt, brukes prefikset "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: et bilde trukket tilfeldig blant dem som ikke er publisert på sosiale medier ennå. oldest: fra det eldste til det nyeste.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Ferdig stil for galleriet, brukt på oversikten, kategoriene og hver mediefil: "light" (brukket hvit side) eller "dark" (nesten svart side). Stilen setter nye verdier for nettstedets farger bare på disse sidene — bakgrunn, tekst, titler, lenker, navigasjonslinje og bunntekst medregnet — og går foran nettstedets mørke modus. Er feltet tomt, får galleriet nettstedets farger, som før.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Slått av (standard): miniatyrbildet fyller ruten, beskåret rundt midten, slik at kantene av et bilde som ikke er kvadratisk, skjules. Slått på: hele bildet får plass i ruten, og stripene rundt får fargen til tokenet --gallery-thumb-background. Miniatyrfilen inneholder hele bildet i begge tilfeller, bare visningen endres: byttet skjer med en gang og genererer ingenting på nytt.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Fargen som dekker siden bak det åpne bildet i høy oppløsning. Tomt: rgba(0, 0, 0, 0.9) brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Bakgrunnen til merket på et miniatyrbilde som åpner en videospiller. Tomt: rgba(0, 0, 0, 0.55) brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Fargen på trekanten i videomerket. Tomt: hvit #fff brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Fargen på brødsmulestien øverst på hver side i galleriet. Tomt: color-mix(in srgb, var(--text) 60%, var(--background)) brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Fargen på krediteringen og de forbeholdte rettighetene som vises under en mediefil. Tomt: color-mix(in srgb, var(--text) 60%, var(--background)) brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Fargen på passepartouten rundt en mediefil som vises; bredden stilles inn for seg i denne gruppen. Tomt: var(--text), tekstfargen i temaet, brukes, hvit i et mørkt galleri og svart i et lyst galleri, siden en ramme i samme farge som bakgrunnen er en usynlig ramme. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Fargen på vinkelen i pilene for forrige/neste som ligger over mediefilen. Tomt: hvit #fff brukes, siden pilene ligger på bildet og ikke på siden. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Bakgrunnen til knappen med pilene for forrige/neste. Tomt: rgba(0, 0, 0, 0.55) brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Fargen på vinkelen når pekeren holdes over, og ved tastaturfokus. Tomt: var(--gallery-nav-color), fargen på pilene, brukes. En CSS-farge: heksadesimal med # (#ff0000), rgb() eller navn.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Ramme rundt mediefilene</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatisk galleri: antall dager</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatisk galleri: høyeste antall mediefiler</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galleri: side med vilkår for bruk av bildene</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API-nøkkel til laboratoriet</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Test-API-nøkkel til laboratoriet</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Hold tilbake begrensede opplag til de er signert</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Salg av trykk</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorium</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratoriet i testmodus</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Signatur på trykk</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galleri med trykk: høyeste antall bilder</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Liker på mediefiler</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>URL-prefiks for galleriet</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Rekkefølge for publisering av bildene</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stil for galleriet</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniatyrbilder som viser hele bildet</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galleri: bakgrunn i lysboksen</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galleri: bakgrunn for videomerket</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galleri: farge på videomerket</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galleri: farge på brødsmulestien</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galleri: farge på krediteringen</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galleri: farge på passepartouten</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galleri: farge på pilene</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galleri: bakgrunn for pilene</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galleri: farge på pilene når pekeren holdes over</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

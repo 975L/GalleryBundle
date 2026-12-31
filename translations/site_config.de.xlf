@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="de" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Breite des Passepartouts, das ein angezeigtes Medium umrahmt: „none“ (kein Rahmen, das Foto randlos), „thin“ (10 px, Standard) oder „wide“ (25 px). Seine Farbe ist die der Schriftfarbe des Designs, weiß auf einer dunklen und schwarz auf einer hellen Galerie; sie wird in dieser Gruppe separat eingestellt.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Anzahl der Kalendertage, heute eingeschlossen, für die die automatische Galerie die hinzugefügten Medien zeigt. Wurde in diesem Zeitraum nichts hinzugefügt, greift sie auf den letzten Tag mit einer Ergänzung zurück, sodass sie nie leer ist, solange es ein Foto gibt. Leer oder unter 1 ist die Galerie geschlossen: Es wird kein Ersatzwert angewendet.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Höchstzahl der Medien, die die automatische Galerie anzeigt. Sie fängt den Tag ab, an dem ein ganzer Fotobestand auf einmal hinzukam – Übernahme, Import – und die Seite sonst mit Tausenden Miniaturbildern füllen würde. Darüber hinaus werden nur die neuesten gezeigt. Leer oder unter 1 ist die Galerie geschlossen.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adresse der Seite, die sagt, wie die Fotos der Website genutzt werden dürfen und wie man das Recht dazu anfragt (die Rechtstextvorlage „Lizenz der Fotos“), ein Pfad der Website wie /pages/licence-photos oder eine vollständige URL. Sie wird in den strukturierten Daten jedes Fotos als dessen Lizenz („license“) veröffentlicht, wenn seine Galerie alle Rechte vorbehält, und als Seite zum Erwerb einer Lizenz („acquireLicensePage“), wenn das Foto nicht als Abzug angeboten wird: Das liest Google, um das Badge „Lizenzierbar“ in Google Bilder anzuzeigen. Leer wird nichts veröffentlicht, außer der Creative-Commons-Lizenz einer Galerie, die eine gewählt hat.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Vom Labor bereitgestellter Schlüssel, der jede gesendete Bestellung authentifiziert. Bei „manual“ nicht nötig. Ihn einzutragen öffnet den Shop nicht: Das tut das Kontrollkästchen „Verkauf von Abzügen“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Schlüssel des Sandbox-Kontos, getrennt von dem der Produktivumgebung: Bei Prodigi hat ein und dasselbe Konto beide, mit je einem eigenen Geheimschlüssel. Dieser hier wird verwendet, solange „Labor im Testmodus“ angekreuzt ist – beide bleiben nebeneinander gespeichert, ohne dass beim Wechsel ein Schlüssel neu eingefügt werden muss.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Eine Bestellung eines nummerierten Abzugs wartet im Backoffice, bis Sie sein Zertifikat unterschrieben haben, und geht erst nach der Freigabe an das Labor. Deaktivieren, wenn Sie das Zertifikat selbst abwickeln: Die Bestellung geht dann wie eine offene Edition hinaus, und die E-Mail, die Sie an die Unterschrift erinnert, erreicht Sie trotzdem.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Öffnet den Shop für Abzüge: Die Bestellschaltfläche erscheint unter den Fotos, die als „Als Abzug verkäuflich“ markiert sind, und bezahlte Bestellungen gehen an das Labor. Solange dies deaktiviert ist, lässt sich alles Übrige einrichten und testen, ohne dass etwas öffentlich sichtbar ist.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Name des Labors, das druckt – „prodigi“ für Druck auf Bestellung, „manual“, um die Bestellungen selbst aus dem Backoffice aufzugeben. Eine Website mit eigenem Treiber trägt hier dessen Namen ein.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Sendet die Bestellungen an die Testumgebung des Labors: Sie werden angenommen, nichts wird gedruckt und nichts wird abgebucht. Am Tag der Eröffnung zu deaktivieren, und nicht vorher – sonst ist jeder Test ein echter, bezahlter Abzug.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Pfad, ab public/, des Signaturbildes, das auf die Druckdateien gesetzt wird. Es wird in der Größe des Abzugs neu eingefügt und nicht aus dem Webbild übernommen, das vergrößert unscharf wäre. Leer gehen die Abzüge ohne Signatur hinaus.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Höchstzahl der Fotos, die die Galerie der Abzüge anzeigt. Sie versammelt die als verkäuflich markierten Fotos, gleich in welcher Galerie sie liegen. Leer oder unter 1 ist die Galerie geschlossen.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Zeigt unter einem Foto ein Herz an, das Besucher anklicken, um zu sagen, dass es ihnen gefällt. Eine einzige Geste, keine Benotung: Die Seite nennt, wie vielen Personen es gefallen hat</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Erstes Segment der öffentlichen URLs der Galerie, z. B. „gallery“ für /gallery/ma-categorie. Die Änderung gilt sofort, aber die alten URLs führen zu einer nicht gefundenen Seite: Richten Sie eine Weiterleitung ein, wenn sie indexiert sind. Leer gilt das Präfix „gallery“.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: ein zufällig gezogenes Foto unter den noch nicht in den Netzwerken veröffentlichten. oldest: vom ältesten zum neuesten.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Fertiger Stil der Galerie, angewendet auf die Übersicht, die Kategorien und jedes Medium: „light“ (gebrochen weiße Seite) oder „dark“ (fast schwarze Seite). Der Stil legt die Farben der Website nur für diese Seiten neu fest – Hintergrund, Text, Titel, Links, Navigationsleiste und Fußzeile eingeschlossen – und hat Vorrang vor dem dunklen Modus der Website. Leer übernimmt die Galerie wie bisher die Farben der Website.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Deaktiviert (Standard): Das Miniaturbild füllt sein Quadrat, mittig zugeschnitten, was die Ränder eines nicht quadratischen Fotos verdeckt. Aktiviert: Das ganze Foto passt in das Quadrat, die Streifen ringsum nehmen die Farbe des Tokens --gallery-thumb-background an. Die Miniaturbilddatei enthält in beiden Fällen das ganze Foto, nur die Anzeige ändert sich: Die Umstellung wirkt sofort und erzeugt nichts neu.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Farbe, die die Seite hinter der geöffneten hohen Auflösung abdunkelt. Leer: rgba(0, 0, 0, 0.9) gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Hintergrund des Badges auf einem Miniaturbild, das einen Videoplayer öffnet. Leer: rgba(0, 0, 0, 0.55) gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Farbe des Dreiecks im Video-Badge. Leer: Weiß #fff gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Farbe der Brotkrümelnavigation am Anfang jeder Galerieseite. Leer: color-mix(in srgb, var(--text) 60%, var(--background)) gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Farbe von Bildnachweis und Rechtevorbehalt unter einem Medium. Leer: color-mix(in srgb, var(--text) 60%, var(--background)) gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Farbe des Passepartouts, das ein angezeigtes Medium umrahmt; seine Breite wird in dieser Gruppe separat eingestellt. Leer: var(--text), die Schriftfarbe des Designs, gilt, weiß auf einer dunklen und schwarz auf einer hellen Galerie, denn ein Rahmen in der Farbe seines Hintergrunds ist ein unsichtbarer Rahmen. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Farbe des Pfeilsymbols der Schaltflächen Zurück/Weiter auf dem Medium. Leer: Weiß #fff gilt, da die Pfeile auf dem Foto liegen und nicht auf der Seite. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Hintergrund der Pfeilschaltflächen Zurück/Weiter. Leer: rgba(0, 0, 0, 0.55) gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Farbe des Pfeilsymbols beim Überfahren mit der Maus und bei Tastaturfokus. Leer: var(--gallery-nav-color), die Farbe der Pfeile, gilt. Eine CSS-Farbe: hexadezimal mit # (#ff0000), rgb() oder Name.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Rahmen um die Medien</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatische Galerie: Anzahl der Tage</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatische Galerie: Höchstzahl der Medien</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerie: Seite mit den Nutzungsbedingungen der Fotos</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API-Schlüssel des Labors</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Test-API-Schlüssel des Labors</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Limitierte Editionen bis zur Unterschrift zurückhalten</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Verkauf von Abzügen</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Labor</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Labor im Testmodus</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Signatur der Abzüge</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galerie der Abzüge: Höchstzahl der Fotos</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>„Gefällt mir“ bei Medien</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>URL-Präfix der Galerie</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Reihenfolge der Fotoveröffentlichung</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stil der Galerie</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniaturbilder mit dem ganzen Foto</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerie: Hintergrund der Lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerie: Hintergrund des Video-Badges</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerie: Farbe des Video-Badges</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerie: Farbe der Brotkrümelnavigation</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerie: Farbe des Bildnachweises</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerie: Farbe des Passepartouts</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerie: Farbe der Pfeile</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerie: Hintergrund der Pfeile</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerie: Farbe der Pfeile beim Überfahren</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -17,6 +17,8 @@ use PHPUnit\Framework\TestCase;
 
 class GalleryGuidedProjectProviderTest extends TestCase
 {
+    private const array LOCALES = ['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+
     private function createAdminUrlGenerator(array &$controllers = []): AdminUrlGeneratorInterface
     {
         $generator = $this->createStub(AdminUrlGeneratorInterface::class);
@@ -247,8 +249,8 @@ class GalleryGuidedProjectProviderTest extends TestCase
     // A label or description with no translation reads as its own key in the panel, in whichever locale it is missing from
     public function testEveryLabelAndDescriptionIsTranslatedInEveryLocale(): void
     {
-        foreach (['en', 'fr', 'es'] as $locale) {
-            $translated = $this->translatedKeys($locale);
+        foreach (self::LOCALES as $locale) {
+            $translated = array_keys($this->translations($locale));
 
             foreach ($this->createProvider()->getGuidedProjects() as $project) {
                 foreach ([$project, ...$project['steps']] as $item) {
@@ -261,16 +263,28 @@ class GalleryGuidedProjectProviderTest extends TestCase
         }
     }
 
-    private function translatedKeys(string $locale): array
+    // A step quoting a menu or a box under another name sends its reader looking for something the screen does not show
+    public function testTheStepsQuoteTheLabelsShownOnScreen(): void
+    {
+        foreach (self::LOCALES as $locale) {
+            $translations = $this->translations($locale);
+
+            $this->assertStringContainsString($translations['label.gallery_medias'], $translations['label.guided_step_gallery_library_sorting_open'], $locale);
+            $this->assertStringContainsString($translations['label.gallery_media_printable'], $translations['description.guided_step_gallery_print_setup_done'], $locale);
+        }
+    }
+
+    /** @return array<string, string> */
+    private function translations(string $locale): array
     {
         $xliff = new \DOMDocument();
         $xliff->load(\dirname(__DIR__, 2) . '/translations/gallery.' . $locale . '.xlf');
 
-        $keys = [];
-        foreach ($xliff->getElementsByTagName('source') as $source) {
-            $keys[] = $source->textContent;
+        $translations = [];
+        foreach ($xliff->getElementsByTagName('trans-unit') as $unit) {
+            $translations[$unit->getElementsByTagName('source')->item(0)->textContent] = $unit->getElementsByTagName('target')->item(0)->textContent;
         }
 
-        return $keys;
+        return $translations;
     }
 }

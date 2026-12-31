@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="fi" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Näytettävää mediaa kehystävän paspartuurin leveys: ”none” (ei kehystä, valokuva sellaisenaan), ”thin” (10 px, oletus) tai ”wide” (25 px). Sen väri on teeman tekstiväri, tummassa galleriassa valkoinen ja vaaleassa musta; väri määritetään erikseen tässä ryhmässä.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Kalenteripäivien määrä kuluva päivä mukaan lukien, jolta automaattinen galleria näyttää lisätyt mediat. Jos mitään ei ole lisätty tänä aikana, se näyttää viimeisimmän päivän, jona jotakin lisättiin, joten se ei ole koskaan tyhjä, kun valokuvia on olemassa. Tyhjä tai alle 1: galleria on suljettu, eikä tilalla käytetä mitään muuta arvoa.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Automaattisen gallerian näyttämien medioiden enimmäismäärä. Se suojaa päivältä, jona koko valokuvakirjasto lisättiin kerralla (siirto, tuonti) ja joka muuten täyttäisi sivun tuhansilla pikkukuvilla. Rajan ylittyessä näytetään vain uusimmat. Tyhjä tai alle 1: galleria on suljettu.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Sen sivun osoite, joka kertoo, miten sivuston valokuvia saa käyttää ja miten käyttöoikeutta pyydetään (oikeudellinen malli ”Valokuvien lisenssi”): sivuston polku, kuten /pages/licence-photos, tai täydellinen URL-osoite. Se julkaistaan jokaisen valokuvan rakenteisessa datassa valokuvan lisenssinä (”license”), kun gallerian kaikki oikeudet on pidätetty, ja sivuna, jolta lisenssin saa (”acquireLicensePage”), kun valokuvaa ei tarjota vedoksena: tämän Google lukee näyttääkseen Google Imagesissa lisenssimerkin. Tyhjänä mitään ei julkaista, paitsi Creative Commons -lisenssi galleriasta, jolle sellainen on valittu.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Laboratorion antama avain, joka todentaa jokaisen lähetetyn tilauksen. Tarpeeton arvolla ”manual”. Avaimen syöttäminen ei avaa kauppaa: sen tekee valintaruutu ”Vedosten myynti”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Testitilin avain, eri kuin tuotantoavain: Prodigilla samalla tilillä on molemmat, ja kummallakin on oma salaisuutensa. Tätä käytetään niin kauan kuin ”Laboratorio testitilassa” on valittuna. Molemmat säilytetään rinnakkain, joten salaisuutta ei tarvitse liittää uudelleen vaihdettaessa toisesta toiseen.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Numeroidun vedoksen tilaus odottaa ylläpidossa, kunnes olet allekirjoittanut sen todistuksen, ja lähtee laboratorioon vasta vapautettuna. Poista valinta, jos hoidat todistuksen itse: tilaus lähtee silloin kuten avoin painos, ja saat silti sähköpostin, joka muistuttaa allekirjoituksesta.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Avaa vedoskaupan: tilauspainike ilmestyy niiden valokuvien alle, joilla on merkintä ”Myytävissä vedoksena”, ja maksetut tilaukset lähtevät laboratorioon. Niin kauan kuin tätä ei ole valittu, kaiken muun voi määrittää ja testata ilman, että yleisö näkee mitään.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Tulostavan laboratorion nimi: ”prodigi” tilauspohjaiseen tulostukseen, ”manual”, jos teet tilaukset itse ylläpidosta. Sivusto, jolle on kirjoitettu oma ajuri, käyttää sen nimeä.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Lähettää tilaukset laboratorion testiympäristöön: ne hyväksytään, mitään ei tulosteta eikä mitään veloiteta. Poista valinta avajaispäivänä, ei aiemmin, sillä muuten jokainen kokeilu on oikea, maksettu vedos.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Tulostustiedostoihin lisättävän signeerauskuvan polku kansiosta public/ alkaen. Kuva sovitetaan vedoksen kokoon eikä sitä oteta verkkokuvasta, joka olisi suurennettuna epätarkka. Tyhjänä vedokset lähtevät ilman signeerausta.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Vedosgallerian näyttämien valokuvien enimmäismäärä. Se kokoaa myyntiin valitut valokuvat, olivatpa ne missä galleriassa tahansa. Tyhjä tai alle 1: galleria on suljettu.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Näyttää valokuvan alla sydämen, jota napsauttamalla kävijä kertoo pitävänsä kuvasta. Yksi ele, ei arvosanaa: sivu kertoo, kuinka moni on pitänyt siitä</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Gallerian julkisten osoitteiden ensimmäinen osa, esim. ”gallery” osoitteessa /gallery/ma-categorie. Muutos tulee voimaan heti, mutta vanhat osoitteet johtavat sivulle, jota ei löydy: tee uudelleenohjaus, jos ne on indeksoitu. Tyhjänä käytetään etuliitettä ”gallery”.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: satunnaisesti valittu valokuva niistä, joita ei ole vielä julkaistu sosiaalisessa mediassa. oldest: vanhimmasta uusimpaan.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Gallerian valmis tyyli, jota käytetään hakemistossa, kategorioissa ja jokaisessa mediassa: ”light” (luonnonvalkoinen sivu) tai ”dark” (lähes musta sivu). Tyyli määrittää sivuston värit uudelleen vain näille sivuille – tausta, teksti, otsikot, linkit, navigointipalkki ja alatunniste mukaan lukien – ja ohittaa sivuston tumman tilan. Tyhjänä galleria käyttää sivuston värejä kuten ennenkin.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Pois käytöstä (oletus): pikkukuva täyttää neliönsä keskeltä rajattuna, jolloin muun kuin neliön muotoisen valokuvan reunat jäävät piiloon. Käytössä: koko valokuva mahtuu neliöön, ja sen ympärille jäävät kaistaleet saavat tokenin --gallery-thumb-background värin. Pikkukuvatiedosto sisältää koko valokuvan molemmissa tapauksissa, vain esitystapa muuttuu: vaihto tapahtuu heti eikä mitään luoda uudelleen.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Väri, joka peittää sivun avatun korkean tarkkuuden kuvan takana. Tyhjä: käytetään arvoa rgba(0, 0, 0, 0.9). CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Tausta merkille, joka osoittaa pikkukuvan avaavan videosoittimen. Tyhjä: käytetään arvoa rgba(0, 0, 0, 0.55). CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Videomerkin kolmion väri. Tyhjä: käytetään valkoista #fff. CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Gallerian jokaisen sivun alussa olevan murupolun väri. Tyhjä: käytetään arvoa color-mix(in srgb, var(--text) 60%, var(--background)). CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Median alla näkyvien tekijätietojen ja pidätettyjen oikeuksien väri. Tyhjä: käytetään arvoa color-mix(in srgb, var(--text) 60%, var(--background)). CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Näytettävää mediaa kehystävän paspartuurin väri; sen leveys määritetään erikseen tässä ryhmässä. Tyhjä: käytetään arvoa var(--text) eli teeman tekstiväriä, tummassa galleriassa valkoista ja vaaleassa mustaa, sillä taustansa värinen kehys olisi näkymätön. CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Median päällä olevien edellinen/seuraava-nuolten kärjen väri. Tyhjä: käytetään valkoista #fff, koska nuolet ovat valokuvan eivätkä sivun päällä. CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Edellinen/seuraava-nuolten painikkeen tausta. Tyhjä: käytetään arvoa rgba(0, 0, 0, 0.55). CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Nuolen kärjen väri, kun osoitin on sen päällä tai kun se on kohdistettu näppäimistöllä. Tyhjä: käytetään arvoa var(--gallery-nav-color) eli nuolten väriä. CSS-väri: #-alkuinen heksadesimaaliarvo (#ff0000), rgb() tai nimi.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Medioiden kehys</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automaattinen galleria: päivien määrä</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automaattinen galleria: medioiden enimmäismäärä</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galleria: valokuvien käyttöehtojen sivu</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Laboratorion API-avain</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Laboratorion testi-API-avain</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Pidätä rajoitetut painokset allekirjoitukseen asti</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Vedosten myynti</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorio</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorio testitilassa</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Vedosten signeeraus</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Vedosgalleria: valokuvien enimmäismäärä</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Tykkäykset medioissa</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Gallerian URL-etuliite</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Valokuvien julkaisujärjestys</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Gallerian tyyli</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Pikkukuvat näyttävät koko valokuvan</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galleria: suurennetun kuvan tausta</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galleria: videomerkin tausta</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galleria: videomerkin väri</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galleria: murupolun väri</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galleria: tekijätietojen väri</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galleria: paspartuurin väri</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galleria: nuolten väri</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galleria: nuolten tausta</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galleria: nuolten väri osoitettaessa</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

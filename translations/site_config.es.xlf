@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="JKmprXw">
                 <source>description.gallery_print_api_key_test</source>
-                <target>La clave de la cuenta de pruebas, distinta de la de producción: en Prodigi una misma cuenta tiene ambas, con un secreto diferente para cada una. Es la que se usa mientras «Entorno de pruebas» esté marcado — las dos se guardan juntas, sin tener que volver a pegar un secreto para cambiar.</target>
+                <target>La clave de la cuenta de pruebas, distinta de la de producción: en Prodigi una misma cuenta tiene ambas, con un secreto diferente para cada una. Es la que se usa mientras «Laboratorio en modo de prueba» esté marcado — las dos se guardan juntas, sin tener que volver a pegar un secreto para cambiar.</target>
             </trans-unit>
             <trans-unit id="fP4OVMW">
                 <source>description.gallery_print_edition_hold</source>
@@ -32,7 +32,7 @@
             </trans-unit>
             <trans-unit id="wHk0mCF">
                 <source>description.gallery_print_enabled</source>
-                <target>Abre la tienda de copias: el botón de pedido aparece bajo las fotografías marcadas como vendibles, y los pedidos pagados se envían al laboratorio. Mientras esté desmarcado, todo lo demás puede configurarse y probarse sin que nada se muestre al público.</target>
+                <target>Abre la tienda de copias: el botón de pedido aparece bajo las fotografías marcadas como «Vendible como copia», y los pedidos pagados se envían al laboratorio. Mientras esté desmarcado, todo lo demás puede configurarse y probarse sin que nada se muestre al público.</target>
             </trans-unit>
             <trans-unit id="PqaY5vi">
                 <source>description.gallery_print_provider</source>

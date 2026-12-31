@@ -24,7 +24,7 @@
             </trans-unit>
             <trans-unit id="JKmprXw">
                 <source>description.gallery_print_api_key_test</source>
-                <target>The sandbox account's key, separate from the production one: at Prodigi a single account holds both, with a different secret for each. This is the one used while "Sandbox" is ticked - the two are kept side by side, so switching never means pasting a secret again.</target>
+                <target>The sandbox account's key, separate from the production one: at Prodigi a single account holds both, with a different secret for each. This is the one used while "Lab in test mode" is ticked - the two are kept side by side, so switching never means pasting a secret again.</target>
             </trans-unit>
             <trans-unit id="fP4OVMW">
                 <source>description.gallery_print_edition_hold</source>
@@ -32,7 +32,7 @@
             </trans-unit>
             <trans-unit id="wHk0mCF">
                 <source>description.gallery_print_enabled</source>
-                <target>Opens the print shop: the order button appears under photographs marked as sellable, and paid orders go to the lab. While this is unchecked, everything else can be configured and tested without anything showing to visitors.</target>
+                <target>Opens the print shop: the order button appears under photographs marked "Sold as a print", and paid orders go to the lab. While this is unchecked, everything else can be configured and tested without anything showing to visitors.</target>
             </trans-unit>
             <trans-unit id="PqaY5vi">
                 <source>description.gallery_print_provider</source>

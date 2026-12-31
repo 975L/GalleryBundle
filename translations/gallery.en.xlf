@@ -340,7 +340,7 @@
             </trans-unit>
             <trans-unit id="vdrMdME">
                 <source>description.guided_step_gallery_print_setup_done</source>
-                <target>It remains to tick "printable" on the photographs you sell, then to open the sale: while "Print sales" is off, the warning at the top of these screens says so.</target>
+                <target>It remains to tick "Sold as a print" on the photographs you sell, then to open the sale: while "Print sales" is off, the warning at the top of these screens says so.</target>
             </trans-unit>
             <trans-unit id="mwwAUyV">
                 <source>description.guided_step_gallery_print_setup_edit</source>
@@ -408,7 +408,7 @@
             </trans-unit>
             <trans-unit id="vZywfgl">
                 <source>description.guided_step_gallery_trash_delete</source>
-                <target>"Move to trash" asks first, then moves the gallery to the trash: its media, its files and its address are all kept, and only its own page answers "gone" from then on. Tick several galleries to move them together.</target>
+                <target>"Move to the recycle bin" asks first, then moves the gallery to the trash: its media, its files and its address are all kept, and only its own page answers "gone" from then on. Tick several galleries to move them together.</target>
             </trans-unit>
             <trans-unit id="Pkkkoh1">
                 <source>description.guided_step_gallery_trash_done</source>
@@ -1240,7 +1240,7 @@
             </trans-unit>
             <trans-unit id="4hVNcWZ">
                 <source>label.guided_step_gallery_library_sorting_open</source>
-                <target>Open "Medias"</target>
+                <target>Open "Media"</target>
             </trans-unit>
             <trans-unit id="m4RzVfu">
                 <source>label.guided_step_gallery_library_sorting_search</source>

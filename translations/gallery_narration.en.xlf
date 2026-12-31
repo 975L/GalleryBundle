@@ -8,7 +8,7 @@
             </trans-unit>
             <trans-unit id="aZ.cWRr">
                 <source>narration.gallery_medias</source>
-                <target>In the left-hand column, open "Medias": every photograph on the site is gathered there, all galleries at once. The filters above the sheet single out the ones on sale, the masked ones, the ones of a given gallery.</target>
+                <target>In the left-hand column, open "Media": every photograph on the site is gathered there, all galleries at once. The filters above the sheet single out the ones on sale, the masked ones, the ones of a given gallery.</target>
             </trans-unit>
             <trans-unit id="BfIWVkl">
                 <source>narration.guided_step_gallery_creation_done</source>
@@ -76,7 +76,7 @@
             </trans-unit>
             <trans-unit id="wz38pX1">
                 <source>narration.guided_step_gallery_library_sorting_open</source>
-                <target>The panel takes you to "Medias", in the left-hand column, under "Gallery". Every photograph of the site is gathered there, whichever gallery holds it.</target>
+                <target>The panel takes you to "Media", in the left-hand column, under "Gallery". Every photograph of the site is gathered there, whichever gallery holds it.</target>
             </trans-unit>
             <trans-unit id="LHweaSJ">
                 <source>narration.guided_step_gallery_library_sorting_search</source>
@@ -216,7 +216,7 @@
             </trans-unit>
             <trans-unit id="oQrN9MT">
                 <source>narration.guided_step_gallery_print_setup_done</source>
-                <target>The formats are ready. A photograph is still only sold if its own screen carries the "printable" box: that is where, media by media, you choose what is offered as a print.</target>
+                <target>The formats are ready. A photograph is still only sold if its own screen carries the "Sold as a print" box: that is where, media by media, you choose what is offered as a print.</target>
             </trans-unit>
             <trans-unit id="HM3EpkO">
                 <source>narration.guided_step_gallery_print_setup_edit</source>
@@ -292,7 +292,7 @@
             </trans-unit>
             <trans-unit id="E66DXJx">
                 <source>narration.guided_step_gallery_trash_delete</source>
-                <target>Take one off the site. "Move to trash" asks first, then moves the gallery to the trash: its media, its files and its address are all kept, and only its own page answers gone from then on. Tick several galleries to move them together.</target>
+                <target>Take one off the site. "Move to the recycle bin" asks first, then moves the gallery to the trash: its media, its files and its address are all kept, and only its own page answers gone from then on. Tick several galleries to move them together.</target>
             </trans-unit>
             <trans-unit id="jkS92Sw">
                 <source>narration.guided_step_gallery_trash_done</source>
