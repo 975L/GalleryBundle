@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="pl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Szerokość passe-partout otaczającego wyświetlany element: „none” (bez ramki, samo zdjęcie), „thin” (10 px, domyślnie) lub „wide” (25 px). Jego kolor jest kolorem tekstu motywu, białym w ciemnej galerii i czarnym w jasnej; ustawia się go osobno w tej grupie.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Liczba dni kalendarzowych, łącznie z dzisiejszym, z których galeria automatyczna pokazuje dodane multimedia. Jeśli w tym okresie nic nie dodano, pokazuje ostatni dzień, w którym coś dodano, więc nigdy nie jest pusta, dopóki istnieje jakieś zdjęcie. Gdy puste lub poniżej 1, galeria jest zamknięta: nie jest stosowana żadna wartość zastępcza.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Maksymalna liczba multimediów wyświetlanych przez galerię automatyczną. Chroni przed dniem, w którym cała biblioteka zdjęć trafiła do witryny naraz - przejęcie, import - i w przeciwnym razie wypełniłaby stronę tysiącami miniatur. Powyżej tej liczby pokazywane są tylko najnowsze. Gdy puste lub poniżej 1, galeria jest zamknięta.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adres strony, która mówi, jak można korzystać ze zdjęć witryny i jak poprosić o prawo do nich (wzór prawny „Licencja na zdjęcia”): ścieżka w witrynie, jak /pages/licence-photos, lub pełny adres URL. Jest publikowany w danych strukturalnych każdego zdjęcia jako jego licencja („license”), gdy jego galeria zastrzega wszelkie prawa, oraz jako strona uzyskania licencji („acquireLicensePage”), gdy zdjęcie nie jest oferowane jako odbitka: to właśnie odczytuje Google, aby wyświetlić plakietkę „Licencja” w Grafice Google. Gdy puste, nic nie jest publikowane, poza licencją Creative Commons galerii, która taką wybrała.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Klucz dostarczony przez laboratorium, który uwierzytelnia każde wysłane zamówienie. Zbędny przy „manual”. Jego podanie nie otwiera sklepu: robi to pole „Sprzedaż odbitek”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Klucz konta w piaskownicy, inny niż produkcyjny: w Prodigi jedno konto ma oba, z innym sekretem dla każdego. To ten klucz jest używany, dopóki zaznaczone jest „Laboratorium w trybie testowym” — oba są przechowywane obok siebie, bez potrzeby ponownego wklejania sekretu przy przełączaniu.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Zamówienie numerowanej odbitki czeka w panelu administracyjnym na podpisanie jej certyfikatu i trafia do laboratorium dopiero po zwolnieniu. Odznacz, jeśli certyfikat obsługujesz po swojej stronie: zamówienie wychodzi wtedy jak edycja otwarta, a e-mail przypominający o podpisie i tak dociera.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Otwiera sklep z odbitkami: przycisk zamówienia pojawia się pod zdjęciami oznaczonymi „Dostępne jako odbitka”, a opłacone zamówienia trafiają do laboratorium. Dopóki pole nie jest zaznaczone, całą resztę można konfigurować i testować, a odwiedzający nic nie widzą.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Nazwa laboratorium, które drukuje — „prodigi” dla druku na żądanie, „manual”, aby składać zamówienia samodzielnie z panelu administracyjnego. Witryna, która ma własny sterownik, wpisuje tu jego nazwę.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Wysyła zamówienia do środowiska testowego laboratorium: są przyjmowane, nic nie jest drukowane i nic nie jest obciążane. Odznacz w dniu otwarcia, nie wcześniej — inaczej każda próba jest prawdziwą, płatną odbitką.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Ścieżka, licząc od public/, do obrazu podpisu umieszczanego na plikach do druku. Jest on tworzony na nowo w rozmiarze odbitki, a nie brany z obrazu internetowego, który po powiększeniu byłby rozmyty. Gdy puste, odbitki wychodzą bez podpisu.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Maksymalna liczba zdjęć wyświetlanych przez galerię odbitek. Zbiera ona zdjęcia z zaznaczonym polem „Dostępne jako odbitka”, bez względu na ich galerię. Gdy puste lub poniżej 1, galeria jest zamknięta.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Wyświetla pod zdjęciem serce, które odwiedzający klikają, aby powiedzieć, że im się podoba. Jeden gest, bez oceny: strona podaje, ile osób je polubiło</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Pierwszy segment publicznych adresów URL galerii, np. „gallery” dla /gallery/moja-kategoria. Zmiana działa od razu, ale poprzednie adresy zwracają stronę błędu 404: zaplanuj przekierowanie, jeśli są zaindeksowane. Gdy puste, stosowany jest prefiks „gallery”.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: zdjęcie wylosowane spośród tych, których jeszcze nie opublikowano w sieciach społecznościowych. oldest: od najstarszego do najnowszego.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Gotowy styl galerii, stosowany do spisu, kategorii i każdego elementu: „light” (strona w złamanej bieli) lub „dark” (strona prawie czarna). Styl zmienia kolory witryny tylko na tych stronach — tło, tekst, tytuły, linki, a także pasek nawigacji i stopkę — i ma pierwszeństwo przed trybem ciemnym witryny. Gdy puste, galeria przyjmuje kolory witryny, jak dotychczas.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Wyłączone (domyślnie): miniatura wypełnia swój kwadrat, przycięta do środka, co ukrywa brzegi zdjęcia, które nie jest kwadratowe. Włączone: całe zdjęcie mieści się w kwadracie, a pasy wokół przyjmują kolor tokenu --gallery-thumb-background. W obu przypadkach plik miniatury zawiera całe zdjęcie, zmienia się tylko wyświetlanie: przełączenie działa od razu i niczego nie generuje ponownie.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Kolor zasłaniający stronę za otwartym zdjęciem w wysokiej rozdzielczości. Puste = stosowany jest rgba(0, 0, 0, 0.9). Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Tło plakietki oznaczającej miniaturę, która otwiera odtwarzacz filmu. Puste = stosowany jest rgba(0, 0, 0, 0.55). Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Kolor trójkąta plakietki filmu. Puste = stosowana jest biel #fff. Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Kolor ścieżki nawigacji otwierającej każdą stronę galerii. Puste = stosowany jest color-mix(in srgb, var(--text) 60%, var(--background)). Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Kolor nazwisk autorów i informacji o zastrzeżonych prawach wyświetlanych pod elementem. Puste = stosowany jest color-mix(in srgb, var(--text) 60%, var(--background)). Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Kolor passe-partout otaczającego wyświetlany element; jego szerokość ustawia się osobno w tej grupie. Puste = stosowany jest var(--text), kolor tekstu motywu, biały w ciemnej galerii i czarny w jasnej, bo ramka w kolorze swojego tła jest niewidoczna. Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Kolor grotu strzałek poprzedni/następny umieszczonych na elemencie. Puste = stosowana jest biel #fff, bo strzałki leżą na zdjęciu, a nie na stronie. Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Tło przycisku strzałek poprzedni/następny. Puste = stosowany jest rgba(0, 0, 0, 0.55). Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Kolor grotu po najechaniu kursorem i przy fokusie z klawiatury. Puste = stosowany jest var(--gallery-nav-color), kolor strzałek. Kolor CSS: szesnastkowy ze znakiem # (#ff0000), rgb() lub nazwa.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Ramka wokół multimediów</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Galeria automatyczna: liczba dni</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Galeria automatyczna: maksymalna liczba multimediów</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galeria: strona warunków korzystania ze zdjęć</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Klucz API laboratorium</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Testowy klucz API laboratorium</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Wstrzymuj edycje limitowane do czasu podpisania</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Sprzedaż odbitek</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorium</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorium w trybie testowym</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Podpis na odbitkach</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galeria odbitek: maksymalna liczba zdjęć</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Polubienia multimediów</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefiks adresów URL galerii</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Kolejność publikowania zdjęć</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Styl galerii</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniatury pokazujące całe zdjęcie</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galeria: tło lightboxa</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galeria: tło plakietki filmu</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galeria: kolor plakietki filmu</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galeria: kolor ścieżki nawigacji</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galeria: kolor nazwisk autorów</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galeria: kolor passe-partout</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galeria: kolor strzałek</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galeria: tło strzałek</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galeria: kolor strzałek po najechaniu</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

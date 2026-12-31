@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
 
 class GalleryGuidedProjectProviderTest extends TestCase
 {
-    private const array LOCALES = ['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'];
+    private const array LOCALES = ['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'];
 
     private function createAdminUrlGenerator(array &$controllers = []): AdminUrlGeneratorInterface
     {

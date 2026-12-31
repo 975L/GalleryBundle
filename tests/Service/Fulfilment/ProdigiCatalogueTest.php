@@ -77,7 +77,7 @@ class ProdigiCatalogueTest extends TestCase
     {
         $ids = array_unique(array_map(static fn (PrintCatalogueEntry $entry): string => $entry->paperDescription, $this->catalogue()->getEntries()));
 
-        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
             $sentences = [];
 
             foreach (simplexml_load_file(\dirname(__DIR__, 3) . '/translations/gallery.' . $locale . '.xlf')->file->body->{'trans-unit'} as $unit) {

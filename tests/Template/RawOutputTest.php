@@ -46,7 +46,7 @@ class RawOutputTest extends TestCase
     // Masking is said to be no privacy in every language, on both fields
     public function testTheHelpOfHiddenSaysFilesStayInPublic(): void
     {
-        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
             $catalogue = (string) file_get_contents(\dirname(__DIR__, 2) . '/translations/gallery.' . $locale . '.xlf');
             foreach (['help.gallery_category_hidden', 'help.gallery_media_hidden'] as $key) {
                 $this->assertMatchesRegularExpression('#<source>' . preg_quote($key, '#') . '</source>\s*<target>[^<]*public/#', $catalogue, $locale . ' ' . $key);

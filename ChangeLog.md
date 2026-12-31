@@ -1,5 +1,11 @@
 # ChangeLog
 
+## v1.35.0
+
+Interface in Danish and Polish
+
+- Interface in Danish and Polish, the spoken narrations staying in English, French and Spanish (31/12/2026)
+
 ## v1.34.0
 
 Interface in seven more languages
