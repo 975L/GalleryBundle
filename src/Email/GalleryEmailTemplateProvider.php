@@ -10,15 +10,13 @@
 
 namespace c975L\GalleryBundle\Email;
 
+use c975L\ConfigBundle\Service\CatalogueLocalesInterface;
 use c975L\UiBundle\Contract\EmailTemplateProviderInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
 // Print order emails as admin-editable templates, not restating purchase and price, which the order confirmation already covers
 class GalleryEmailTemplateProvider implements EmailTemplateProviderInterface
 {
-    // Languages the bundle ships a catalogue for, not the site's locales, since the translator falls back to the default and would seed French as German
-    private const array LOCALES = ['fr', 'en', 'es'];
-
     // The name GalleryPrintEmail asks for when a numbered edition is sold
     public const TEMPLATE_EDITION_SOLD = 'gallery_edition_sold';
 
@@ -33,6 +31,7 @@ class GalleryEmailTemplateProvider implements EmailTemplateProviderInterface
 
     public function __construct(
         private readonly TranslatorInterface $translator,
+        private readonly CatalogueLocalesInterface $catalogueLocales,
     ) {
     }
 
@@ -40,7 +39,7 @@ class GalleryEmailTemplateProvider implements EmailTemplateProviderInterface
     {
         $templates = [];
 
-        foreach (self::LOCALES as $locale) {
+        foreach ($this->catalogueLocales->shipping('gallery') as $locale) {
             foreach ($this->structure($locale) as $name => $blocks) {
                 $templates[$name][$locale] = $blocks;
             }
