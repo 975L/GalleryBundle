@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hr" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Širina paspartua oko prikazane medijske datoteke: „none” (bez okvira, samo fotografija), „thin” (10 px, zadano) ili „wide” (25 px). Njegova je boja boja teksta teme, bijela u tamnoj galeriji i crna u svijetloj; podešava se zasebno u ovoj skupini.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Broj kalendarskih dana, uključujući današnji, za koje automatska galerija prikazuje dodane medijske datoteke. Ako u tom razdoblju ništa nije dodano, prikazuje zadnji dan u kojem je nešto dodano, pa nikad nije prazna dok postoji barem jedna fotografija. Ako je prazno ili manje od 1, galerija je zatvorena: umjesto toga ne primjenjuje se nijedna druga vrijednost.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Najveći broj medijskih datoteka koje prikazuje automatska galerija. Štiti od dana u kojem je cijela zbirka fotografija unesena odjednom – preuzimanje, uvoz – i koji bi inače stranicu ispunio tisućama minijatura. Iznad toga prikazuju se samo najnovije. Ako je prazno ili manje od 1, galerija je zatvorena.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adresa stranice koja objašnjava kako se fotografije s web-mjesta smiju upotrebljavati i kako zatražiti pravo na to (pravni predložak „Licencija za fotografije”): putanja na web-mjestu poput /pages/licence-photos ili potpuni URL. Objavljuje se u strukturiranim podacima svake fotografije kao njezina licencija („license”) kad njezina galerija zadržava sva prava te kao stranica za dobivanje licencije („acquireLicensePage”) kad fotografija nije dostupna kao otisak: Google to čita da bi u Google slikama prikazao oznaku za licenciju. Ako je prazno, ništa se ne objavljuje, osim licencije Creative Commons u galeriji koja ju je odabrala.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Ključ koji daje fotolaboratorij i kojim se potvrđuje svaka poslana narudžba. Nije potreban uz „manual”. Njegov unos ne otvara trgovinu: to čini okvir „Prodaja otisaka”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Ključ testnog računa, različit od produkcijskog: kod Prodigija isti račun ima oba, svaki s vlastitom tajnom. Ovaj se upotrebljava dok je označeno „Fotolaboratorij u testnom načinu” – oba se čuvaju usporedno, pa pri prelasku s jednog na drugi ne treba ponovno lijepiti tajnu.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Narudžba numeriranog otiska čeka u administracijskom sučelju dok ne potpišete njezinu potvrdu i odlazi u fotolaboratorij tek kad je pustite. Poništite oznaku ako potvrdu sređujete sami: narudžba tada odlazi kao otvorena naklada, a poruka e-pošte koja podsjeća na potpis ipak vam stiže.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Otvara trgovinu otisaka: gumb za narudžbu pojavljuje se ispod fotografija s oznakom „Dostupno kao otisak”, a plaćene narudžbe odlaze u fotolaboratorij. Dok nije označeno, sve se ostalo može konfigurirati i isprobati, a javnost ništa ne vidi.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Naziv fotolaboratorija koji ispisuje – „prodigi” za ispis na zahtjev, „manual” ako narudžbe šaljete sami iz administracijskog sučelja. Web-mjesto s vlastitim upravljačkim programom ovdje upisuje njegov naziv.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Šalje narudžbe u testno okruženje fotolaboratorija: prihvaćaju se, ništa se ne ispisuje i ništa se ne naplaćuje. Oznaku poništite na dan otvaranja, ne prije – inače je svaki pokušaj pravi, plaćeni otisak.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Putanja, počevši od public/, do slike potpisa koja se stavlja na datoteke za ispis. Potpis se ponovno slaže u veličini otiska, a ne preuzima s web-slike, koja bi uvećana bila mutna. Ako je prazno, otisci se šalju bez potpisa.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Najveći broj fotografija koje prikazuje galerija otisaka. Ona okuplja fotografije s oznakom „Dostupno kao otisak”, iz svih galerija. Ako je prazno ili manje od 1, galerija je zatvorena.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Prikazuje srce ispod fotografije, koje posjetitelji klikaju kad im se ona svidi. Samo jedan potez, bez ocjene: stranica pokazuje broj osoba kojima se svidjela</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Prvi dio javnih URL-ova galerije, npr. „gallery” za /gallery/ma-categorie. Promjena je trenutačna, ali stari URL-ovi vode na nepostojeću stranicu: predvidite preusmjeravanje ako su indeksirani. Ako je prazno, primjenjuje se prefiks „gallery”.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: fotografija nasumično odabrana među onima koje još nisu objavljene na društvenim mrežama. oldest: od najstarije do najnovije.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Gotov stil galerije, primijenjen na popis galerija, kategorije i svaku medijsku datoteku: „light” (gotovo bijela stranica) ili „dark” (gotovo crna stranica). Stil mijenja boje web-mjesta samo za te stranice – uključujući pozadinu, tekst, naslove, poveznice, navigacijsku traku i podnožje – i ima prednost pred tamnim načinom web-mjesta. Ako je prazno, galerija preuzima boje web-mjesta, kao i prije.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Isključeno (zadano): minijatura ispunjava svoj kvadrat, obrezana prema sredini, što skriva rubove fotografije koja nije kvadratna. Uključeno: cijela fotografija stane u kvadrat, a pruge oko nje dobivaju boju tokena --gallery-thumb-background. Datoteka minijature u oba slučaja sadrži cijelu fotografiju, mijenja se samo prikaz: promjena je trenutačna i ništa se ne izrađuje ponovno.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Boja koja zastire stranicu iza otvorene slike visoke razlučivosti. Ako je prazno, primjenjuje se rgba(0, 0, 0, 0.9). CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Pozadina oznake na minijaturi koja otvara videoreproduktor. Ako je prazno, primjenjuje se rgba(0, 0, 0, 0.55). CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Boja trokuta na oznaci videozapisa. Ako je prazno, primjenjuje se bijela #fff. CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Boja navigacijskog puta na vrhu svake stranice galerije. Ako je prazno, primjenjuje se color-mix(in srgb, var(--text) 60%, var(--background)). CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Boja podataka o autorima i pridržanim pravima ispod medijske datoteke. Ako je prazno, primjenjuje se color-mix(in srgb, var(--text) 60%, var(--background)). CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Boja paspartua oko prikazane medijske datoteke, čija se širina podešava zasebno u ovoj skupini. Ako je prazno, primjenjuje se var(--text), boja teksta teme, bijela u tamnoj galeriji i crna u svijetloj, jer je okvir u boji svoje pozadine nevidljiv. CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Boja strelica prethodno/sljedeće na medijskoj datoteci. Ako je prazno, primjenjuje se bijela #fff jer strelice stoje na fotografiji, a ne na stranici. CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Pozadina gumba sa strelicama prethodno/sljedeće. Ako je prazno, primjenjuje se rgba(0, 0, 0, 0.55). CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Boja strelica pri prelasku mišem i fokusu tipkovnicom. Ako je prazno, primjenjuje se var(--gallery-nav-color), boja strelica. CSS boja: heksadecimalna s # (#ff0000), rgb() ili naziv.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Okvir oko medijskih datoteka</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatska galerija: broj dana</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatska galerija: najveći broj medijskih datoteka</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerija: stranica s uvjetima uporabe fotografija</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API ključ fotolaboratorija</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Testni API ključ fotolaboratorija</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Zadrži ograničene naklade do potpisa</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Prodaja otisaka</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Fotolaboratorij</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Fotolaboratorij u testnom načinu</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Potpis na otiscima</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galerija otisaka: najveći broj fotografija</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>„Sviđa mi se” na medijskim datotekama</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefiks URL-ova galerije</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Redoslijed objavljivanja fotografija</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stil galerije</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Minijature s cijelom fotografijom</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerija: pozadina uvećanog prikaza</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerija: pozadina oznake videozapisa</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerija: boja oznake videozapisa</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerija: boja navigacijskog puta</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerija: boja podataka o autorima</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerija: boja paspartua</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerija: boja strelica</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerija: pozadina strelica</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerija: boja strelica pri prelasku mišem</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

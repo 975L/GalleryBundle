@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Прилагане на авторите</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Прилагане на скриването</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Прилагане на продажбата</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Прилагане на запазените права</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Изтегляне с висока резолюция</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Изтегляне на оригиналите</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Експортиране на избраното</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Импортиране на каталога на фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Преместване</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Преместване на избраното</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Сертификати</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Изпращане във фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Възстановяване</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Възстановяване на избраното</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Избиране</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Избиране на всички</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Превеждане</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Кошче</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Преместване на избраното в кошчето</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Преглед на сайта</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Галерията „%title%“ ще бъде изтрита окончателно заедно с медийното си съдържание и всички негови файлове. Това действие е необратимо. Да се продължи ли?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Промяната на слъга ще промени публичния URL адрес на медийния файл; автоматично ще се създаде пренасочване. Да се продължи ли?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Промяната на заглавието ще промени URL адреса на категорията (слъг); автоматично ще се създаде пренасочване. Да се продължи ли?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Галерията е категория медийни файлове: дайте ѝ име, качете снимките си в нея и тя е онлайн.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Една от галериите няма собствени снимки: тя събира току-що добавеното в останалите.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Преглед на всички снимки на сайта от един екран: тези в продажба, скритите и харесаните от посетителите.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Надпис, автори и видеоклипът, с който може да се отвори медиен файл.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Подредете медийните файлове, изберете този, който представя галерията, и редактирайте няколко наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Избраните снимки отиват в друга галерия с файловете си, а страниците им пренасочват към новото им място.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Сайтът връща оригиналите в един архив и пази отделно кошче за снимките.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Преглед на поръчка, отпечатване на сертификатите ѝ и изпращането ѝ във фотолабораторията.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Форматите, цените им и какво да отметнете, за да се продава една снимка.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Избор на реда, в който снимките излизат в социалните мрежи.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Същата галерия на друг език: заглавието и резюмето са нейни, а всеки медиен файл се превежда от собствения си екран.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Изтриването на галерия само я сваля от сайта: всичко в нея чака в кошчето.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Няма какво да се публикува: галерията е видима, щом съществува, и бутонът „Преглед на сайта“ я отваря.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Няколко файла наведнъж, всеки от които става медиен файл в галерията – посочените размери са това, което приема сървърът.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Какво могат да правят посетителите със снимките. Ако се колебаете, запазете „Всички права запазени“: винаги можете да разрешите повече по-късно, но никога да се върнете назад.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Формулярът за създаване съдържа и първата партида медийни файлове: галерията се създава и попълва наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Тук са изброени всички галерии на сайта в реда, в който се показват.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Сайтът показва заглавието и от него се съставя адресът на галерията.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Всеки медиен файл от партидата получава това име с номер – после всеки се коригира поотделно.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Медийните файлове, добавени през последните дни във всички галерии, като всяка миниатюра посочва галерията, към която наистина принадлежи.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Определят го две настройки от групата на галерията: колко дни назад обхваща и колко снимки показва най-много. Ако в този период няма нищо, тя показва последния ден, в който е добавяно нещо.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Тук няма нито качване, нито пренареждане, нито корица: галерията няма нищо свое за подреждане.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>„Последно добавени“ е сред тях, създадена от сайта при първото показване на списъка – тя е галерия като останалите и може да се преименува и мести.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Авторите, правата, изтеглянето и преместването в кошчето действат върху отметнатите снимки там, където се намират – така на всичко, качено за цял ден, се посочва авторът наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Под всяка миниатюра: скрита, в продажба, размер на тиража, броят на посетителите, които я харесват, и дали е запазена за социална мрежа или публикувана в нея. Достатъчно, за да сортирате, без да отваряте нито една снимка.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Миниатюрата отваря снимката, за да я коригирате. Редът на снимките и изборът на няколко остават на екрана на галерията, в която са.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>По галерия, по продажба, по скриване, по запазени права. Така с един поглед се вижда какво се предлага на купувачите.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>В лявата колона, под „Галерия“. Там са събрани всички снимки на сайта от всички галерии.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Търсенето обхваща заглавията, надписите и авторите – не и имената на файловете, които никой не въвежда, за да намери снимка.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Промяната ѝ тук премества само тази снимка заедно с файловете ѝ – няколко избрани снимки се преместват от екрана на галерията („Преместване на снимки в друга галерия“).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Показват се с медийния файл на сайта – същата стойност се записва за всички избрани от галерията.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Адресът на медийния файл се променя само зад катинара, а старият продължава да пренасочва към новия.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Медийните ѝ файлове са изброени под формуляра ѝ.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>До медиен файл винаги се стига от галерията, в която е.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Тя отваря единствения екран на медийния файл – запазването му ви връща тук.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Показва се под медийния файл и екранният четец я прочита на глас вместо него; корекцията ѝ не променя никой адрес.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Поставете адреса на страницата, на която сте гледали видеоклипа, и платформата се разпознава сама; полето отдолу вместо това качва копие на самия сайт.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Медийният файл, който представя галерията навсякъде, където се показва – ако не е избран, всеки път се взема случаен.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Редът и корицата се запазват в движение; само полетата на самата галерия изискват бутона за запазване.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Медийните ѝ файлове са изброени под формуляра ѝ и там се извършва всичко по-нататък.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Галерията за подреждане е една от тях – но не „Последно добавени“, която няма собствени снимки и не подрежда нищо.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Отметнете медийните файлове, след което запишете едни и същи автори за всички, отбележете ги със запазени права, изтеглете ги с висока резолюция или като оригинали или ги преместете в кошчето наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Плъзнете медиен файл за дръжката му: новият ред се запазва в мига, в който го пуснете, без да потвърждавате нищо.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>По една партида, винаги от галерията, която ги съдържа – медиен файл никога не се създава сам.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Старата страница на всяка снимка пренасочва към новия ѝ адрес, напуснатата галерия запълва празнината в реда си, а корицата ѝ се освобождава, ако е била една от преместените.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Медийните ѝ файлове са изброени под формуляра ѝ и преместването се прави оттам.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Файловете се прехвърлят в собствената папка на галерията получател, а снимките се нареждат след тези, които вече са в нея.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Започнете от галерията, в която са снимките за преместване, а не от тази, която ги получава.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Няколко снимки или цялата галерия – преместват се в реда, в който ги показва решетката.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Предлага се всяка галерия със собствени снимки, освен тази, която разглеждате, и „Последно добавени“, която няма свои. Последният ред създава нова: името ѝ се въвежда точно до него.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Ако полето е празно, снимките запазват заглавията си; ако е попълнено, номерацията им продължава оттам, докъдето е стигнала галерията получател – „Автомобили 12“ става „Волво 3“.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Един zip файл за избраното: снимките с висока резолюция, които сайтът пази, или оригиналите във вида, в който са качени, ако галерията е настроена да ги съхранява. Избор над 1 GB се отказва, като се посочва размерът му.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Медийните ѝ файлове са изброени под формуляра ѝ.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Файловете се изтеглят от галерията, в която са.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Цялата галерия наведнъж или само няколкото снимки, които търсите.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Всяка галерия има свое кошче, което се появява под формуляра ѝ, щом в него попадне снимка: там са същите изтегляния, а „Възстановяване“ връща снимките в галерията, след останалите.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>По един лист за всеки номериран екземпляр, само при поръчка от ограничен тираж.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Екземплярите, фотолабораторията, нейният номер на поръчката и точните ѝ думи при отказ.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Оттам нататък състоянието се променя само, чак до изпращането.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Записват ги касата и фотолабораторията: цветът на състоянието показва какво още чака вас.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Предлага се само при поръчка, която чака вашето решение, включително отказана.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Остава да поставите отметка „Предлага се като отпечатък“ на снимките, които продавате, и после да отворите продажбата: докато „Продажба на отпечатъци“ е изключена, предупреждението в горната част на тези екрани го напомня.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Всеки формат се настройва на собствения си екран.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Ако вашата фотолаборатория публикува асортимента си, този бутон го въвежда наведнъж. В противен случай създайте форматите си ръчно.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Това, което магазинът предлага: размер, хартия, цена. Докато този списък е празен, нищо не се продава.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Цената, която плаща клиентът, включително цената на фотолабораторията и вашият марж.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Непубликуван формат не се предлага никъде.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Теглото на опакования отпечатък в грамове, за разходите за доставка.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Мрежите и честотата се настройват в частта за социалните мрежи. След това списъкът със снимки показва кои са запазени и кои вече са публикувани.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Бутонът за редактиране в края на реда.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Сред настройките на галерията – редът, в който се публикуват снимките.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: произволно сред още непубликуваните снимки. oldest: от най-старата към най-новата.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Бутонът отваря галерията направо на първия език за превод. Показва се само ако сайтът има повече от един език.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Отворете страницата ѝ на адреса за този език: преведеното заглавие заменя там заглавието на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Разделите превключват между езиците, като първият е този, на който е написана галерията.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Преводът започва от списъка с галерии.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Резюмето за споделяне в социалните мрежи се предлага в квадратни скоби, а Donovan може да го преформулира под полето.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Заглавието в квадратни скоби е това на езика, на който е писано: то остава, докато не въведете нищо.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>„Преместване в кошчето“ иска потвърждение и премества галерията в кошчето: медийните ѝ файлове и адресът ѝ се запазват, само страницата ѝ вече отговаря, че не съществува. Отметнете няколко галерии, за да ги преместите заедно.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Окончателното изтриване на галерия е другият бутон в кошчето, запазен за администратора: само той премахва файловете от сървъра. Отметнете няколко, за да изпразните кошчето наведнъж.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Галериите, които сайтът показва в момента.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Тя се връща на мястото си, с медийните си файлове и позицията си, а адресът ѝ отново започва да отговаря.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Бутонът над списъка превключва между галериите онлайн и тези в кошчето – същият екран, само че от другата си страна.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Току-що е платена поръчка от художествен тираж: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Отпечатайте сертификатите от екрана с поръчки на отпечатъци, подпишете ги, изпратете ги по пощата и след това освободете поръчката към фотолабораторията.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Сертификатът за автентичност, подписан и номериран на ръка, ще получите отделно по пощата.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Номерът на вашия отпечатък в тиража е %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Проверка на сертификата</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Фотолабораторията отмени поръчката на отпечатъци %number% и тя няма да бъде отпечатана.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Отменена поръчка на отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Клиентът е платил и няма да получи нищо: възстановете му сумата или поръчайте същите отпечатъци другаде.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Художествен отпечатък за подпис</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Вашият номериран отпечатък</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Разопаковайте отпечатъка върху равна повърхност и го хващайте само за краищата: хартията fine art не прощава нито прегъване, нито следи от пръсти.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Вашите отпечатъци напуснаха фотолабораторията и са на път.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Вашите отпечатъци са изпратени</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Галерията е изтрита окончателно</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Галерията е възстановена</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Галерията „Без категория“ остава на мястото си: в нея отиват файловете, качени без избрана галерия.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Брой импортирани формати: %count%, непубликувани. Определете цените си и публикувайте тези, които продавате.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Няма нищо за импортиране: каталогът ви вече съдържа всички формати, предлагани от фотолабораторията.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Брой обновени съществуващи формати: %count% – описание на хартията или резолюция, каквито каталогът ги предоставя вече.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Номерата на продуктите не можаха да бъдат проверени във фотолабораторията (липсва API ключ или услугата е недостъпна). Проверете ги, преди да публикувате.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Номера на продукти, непознати за фотолабораторията и пропуснати: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Тестовият режим за отпечатъци е изключен</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Тестовият режим за отпечатъци е включен</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Галерията остава в административния панел, но изчезва от всички публични страници – индекса, блоковете, менютата, картата на сайта – а с нея и снимките ѝ напускат автоматичните галерии. Скриването не е защита: файловете остават в public/ и всеки, който знае адреса им, може да ги отвори.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Какво могат да правят посетителите със снимките от тази галерия. Всяка снимка следва лиценза на своята галерия, включително в автоматичните галерии. Лицензът Creative Commons е неотменим за снимка, която вече е разпространена под него: при съмнение оставете „Всички права запазени“, което винаги може да се отвори по-късно.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Ако е празно, отпечатъкът е без ограничение. Число открива номериран тираж и създава регистъра му. Внимание: след запазване то вече не може да се променя.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Снимката остава в административния панел, но изчезва от публичните страници. По-добре от изтриване за всичко, което си струва да се пази, без да се показва. Скриването не е защита: файлът остава в public/ и всеки, който знае адреса му, може да го отвори.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Предлага тази снимка за поръчка. Предлаганите формати зависят от оригинала ѝ: тези, за които има нужните пропорции и пиксели.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 за отпечатък, който се гледа отблизо. 200 е достатъчно за голям формат на стена и допуска до продажба и по-малки файлове.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Това, което клиентът чете: размерът и хартията, например „30 × 45 cm, Hahnemühle Photo Rag“. Хартията не се изписва никъде другаде.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Името на хартията. Форматите с една и съща хартия се групират под това заглавие на страницата за посетителя.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Едно изречение за какво е подходяща тази хартия, показано под заглавието ѝ. То обяснява на клиента разликата в цената.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Дължина на най-дългата страна, която оригиналът трябва да има, за да се предлага в този формат. Под нея снимката просто не се предлага в този размер.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Кодът, който фотолабораторията дава на този продукт. Единствената колона за промяна, ако смените фотолабораторията.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>По това вече направена поръчка разпознава формата. Преименуването не засяга старите продажби, но го избягвайте, след като има продадени отпечатъци.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Теглото на отпечатъка след опаковане, в грамове, за изчисляване на разходите за доставка. Оставете празно, ако не го претегляте.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Категория</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Избор на категория</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Показване на линка към категорията</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Галерия: категории</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Решетка с категориите на галерията, по една миниатюра за категория.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Галерия: медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Решетка със снимките и видеоклиповете от една категория.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Брой категории (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Брой медийни файлове (празно = всички)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Избиране на случаен принцип</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Галерия</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Автори и благодарности</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Собствени полета на сайта</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Описание</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Последни снимки</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>На този език (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Тези текстове се отнасят само за този език. Останалите полета – файл, slug, размери, цена, автори – са еднакви навсякъде и се редактират на екрана на изходния език.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Файл</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Галерия</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Прилага се за всички медийни файлове от това качване</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Изберете наведнъж всички файлове за добавяне – най-много %files% файла, по %size% MB всеки, общо %total% MB</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Оригиналните файлове се пазят извън сайта, точно както са качени</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Общо заглавие с номер за всеки медиен файл от това качване. Ако е празно, за заглавие се взема името на файла.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Поставя подписа на сайта в ъгъла на всяка снимка от качването. Двата подписа (за светъл и за тъмен фон) се качват от „Графика на сайта“.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Оставете празно, за да се използва ъгълът, зададен за целия сайт.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Навигационна пътека</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Категории</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Категория</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Изтриване на тази галерия</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Скрита</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Корица</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Случайна корица</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Използване на %media% като корица</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Автори: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Тиражът вече е открит: размерът му не може да се променя.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>URL адрес на видеото</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Адресът на страницата, на която се гледа видеото, както се вижда в адресната лента на браузъра – при запазване се превръща в URL адрес за вграждане, който щади личните данни. Разпознават се YouTube, TikTok, Vimeo и Dailymotion; всеки друг URL адрес за вграждане се запазва непроменен.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Файлове</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Галерия</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Галерията „%slug%“ съдържа ограничен тираж или продаден отпечатък и затова не е импортирана.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Запазване на оригиналите</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Последно добавени</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Лиценз за снимките</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (обществено достояние)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (признание)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (признание, некомерсиално)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (признание, некомерсиално, без производни)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (признание, некомерсиално, споделяне на споделеното)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (признание, без производни)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (признание, споделяне на споделеното)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Всички права запазени</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Медия</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Надписът под медийния файл на страницата му – оставете празно, ако няма какво да се каже</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Тираж: %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Размер на тиража</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Скрита</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Харесвания: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>В продажба</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Предлага се като отпечатък</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Образува публичния URL адрес на медийния файл. Задава се веднъж при качването и после не следва заглавието: промяната му тук създава пренасочване от стария URL адрес. Ако се изтрие, се създава наново от заглавието.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>d.m</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Публикувана на %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Запазена за %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Служи за заглавие на страницата и за алтернативен текст на изображението. Промяната му не променя URL адреса на медийния файл.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Тип</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Друга платформа</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Снимка</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Видео, хоствано на сайта</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Отнася се само за нов файл, качен по-горе: вече съхраненият файл носи поставения му подпис и ново поставяне би добавило втори върху първия.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Медия</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Тези медийни файлове ще бъдат преместени в кошчето: няма да се виждат на сайта, но файловете им се пазят и ще можете да ги възстановите. Да се продължи ли?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Да се изтрият ли окончателно избраните медийни обекти заедно с файловете им? Това действие е необратимо.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Окончателно изтрити медийни файлове (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Няма файл за изтегляне при този избор: оригиналите не са запазени при качването или файловете вече не са на сървъра</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Архивът не можа да бъде записан на сървъра: опитайте отново и уведомете администратора, ако това се повтори</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Избраното е %size% MB, над границата от %limit% MB за един архив: изберете по-малко снимки</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Редът и корицата не можаха да бъдат запазени</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Не е избрана галерия получател, нищо не е преместено.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Вече има галерия с адрес „%slug%“: изберете друго име.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Медийни файлове, преместени в %category% (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Възстановени медийни файлове (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Медийни файлове, преместени в кошчето (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Променени медийни файлове (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Медийните файлове са добавени</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Галерия получател…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Нова галерия…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Име на новата галерия</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Следващ медиен файл</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Галерия</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Предишен медиен файл</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Художествени отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Всички права запазени</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Архитектура</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Пейзажи</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Черно-бяло</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Примерна снимка, създадена с ИИ</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Покрит пасаж</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Портрет в контражур</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Букова гора</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Фасада в цвят охра</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Замръзнало езеро</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Стъклен покрив</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Ръце на грънчар</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Безлюден кей</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Улица под дъжда</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Планински хребети сутрин</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Каменно стълбище</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Буря над долината</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Преглед във висока резолюция</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Избиране на %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Галерия: категории</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Категориите на галерията по подразбиране, по една миниатюра за всяка.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Галерия: медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Снимките и видеоклиповете от една категория в същата решетка.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Показва се над решетката и служи за описание на страницата в търсачките и социалните мрежи (за тях се съкращава до 150 знака).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Текстът е твърде дълъг (най-много %max% знака): нищо не е променено.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Основа на заглавията</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Без категория</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Качените наведнъж файлове надхвърлиха капацитета на сървъра и нищо не е добавено. Добавете ги на по-малки части или увеличете post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Избраното е %size% MB, а ограничението е общо %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Тази галерия не приема снимки: тя е автоматична или е в кошчето.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>%name% е %size% MB, а ограничението е %limit% MB на файл.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Добавяне на медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Добавяне на медийни файлове в „%category%“</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>Избрани файлове: %count%, най-много %limit% наведнъж – добавете останалите с второ качване.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Видео</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Видеофайл</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Видео, което се хоства от сайта и се възпроизвежда от браузъра: няма трета страна, значи няма нужда от съгласие. Формати mp4, webm или ogg, най-много %size% MB. Ако са попълнени и двете, то има предимство пред URL адреса по-горе.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Поставяне на воден знак</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Долу вляво</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Долу вдясно</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Ъгъл на водния знак</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Ъгълът, зададен за сайта</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Горе вляво</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Горе вдясно</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Създаване и попълване на галерия</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Галерията с последно добавените</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Сортиране на цялата фототека</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Редактиране на медиен файл</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Подреждане на галерия</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Преместване на снимки в друга галерия</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Изтегляне на файловете на снимките</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Обработване на поръчка на отпечатък</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Отваряне на продажбата на отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Публикуване на снимките в социалните мрежи</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Превеждане на галерия</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Сваляне на галерия от сайта и връщането ѝ</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Галерията ви е онлайн</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Избор на снимките</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Избор на лиценз</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Добавяне на галерия</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Име на галерията</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Общо име на снимките</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>По едно подзаглавие на ден</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Колко назад стига</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Отваряне на галерията</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Работа с едно качване</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Какво показват значките</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Това е всичко</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Филтриране</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Отваряне на „Медия“</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Търсене по тема</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Галерията на снимката</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Посочване на автора</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Обратно в галерията</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Отваряне на галерията</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Щракване върху миниатюра</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Писане на надписа</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Прикачване на видео</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Избор на корица</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Няма нужда от запазване</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Отваряне на галерията</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Работа с няколко наведнъж</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Промяна на реда</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Добавяне на медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Нищо не се губи по пътя</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Отваряне на галерията</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Преместване на избраното</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Отмятане на това, което се мести</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Избор на галерията получател</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Преименуване, ако желаете</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Изтегляне на файловете</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Отваряне на галерията</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Отмятане на нужното</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>И снимките си имат кошче</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Отпечатване на сертификатите</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Отваряне на поръчка</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Фотолабораторията поема нататък</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Поръчките на отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Изпращане на поръчката във фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Пускане на снимка в продажба</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Отваряне на формат</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Въвеждане на асортимента на фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Форматите за отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Определяне на цената</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Публикуване на формата</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Въвеждане на теглото</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Социалните мрежи поемат нататък</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Редактиране на настройката</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Настройката за публикуване</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Избор на ред</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Отваряне на екрана за езика</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Галерията се чете на този език</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Избор на език</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Запазване</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Превод на резюмето</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Превод на заглавието</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Сваляне на галерия от сайта</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Нищо не се губи с едно щракване</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Отваряне на галериите</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Връщане онлайн</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Отваряне на кошчето</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Категориите на медийните файлове са галерията на сайта. „Без категория“ е резервна категория и не може да се изтрие. Създайте или редактирайте категория и добавете в нея медийни файлове: категориите са подредени по азбучен ред и тук, и на сайта. Преместването на галерия в кошчето само я сваля от сайта: бутонът над списъка показва какво чака там и позволява да се върне.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Премества галерията в кошчето: тя напуска сайта веднага, но снимките ѝ и техните файлове остават непокътнати и можете да я възстановите от кошчето на галериите</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Медийните файлове в категорията. Щракнете върху някой от тях, за да промените файла, надписа или авторите, или отметнете няколко, за да ги изтриете наведнъж. Плъзнете ги, за да промените реда, и изберете този, който представя категорията – запазването е незабавно.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Медийни файлове, добавени през последните дни във всички галерии: %count%, групирани по дни. Всяка снимка принадлежи на галерията, посочена под миниатюрата ѝ: авторите, правата, изтеглянето и преместването в кошчето се прилагат там, където се намира тя.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Засега няма добавени медийни файлове: тази галерия се попълва сама, щом друга получи снимки.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>В тази категория още няма медийни файлове.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Медийни файлове, преместени в кошчето: вече не са на сайта, но файловете им се пазят. Отметнете някои, за да ги възстановите или да ги изтриете окончателно.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Кошчето на тази категория е празно.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Променете файла, надписа, авторите, типа или позицията на този медиен файл или го преместете в друга категория.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Всички снимки на сайта, от всички галерии: какво се продава, какво е скрито, какво са харесали посетителите. Филтрирайте по галерия, по продажба или по скриване и щракнете върху миниатюра, за да я отворите.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Няма снимка, която да отговаря на тези филтри.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Воден знак: при добавяне на медийни файлове снимките могат да получат подписа на сайта, вграден в пикселите на всеки генериран размер. Двата подписа (за светъл и за тъмен фон) се качват от „Графика на сайта“; ъгълът, ширината и отстоянието се задават в „Конфигурация“, група „Общи“ (Воден знак – ъгъл, ширина, отстояние).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Размерите, предлагани за продажба, цените им и продуктовите номера от фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Поръчаните отпечатъци: тези, които фотолабораторията печата, и тези, които чакат вашия подпис</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Продажбата на отпечатъци е затворена за посетителите: още никой не може да поръчва. Междувременно можете да настроите и изпробвате всичко.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Още медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Позиция</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Сертификат за автентичност</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Подписаният сертификат за автентичност ще ви бъде изпратен отделно.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Придобит на %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Този номер фигурира в регистъра на тиража.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Оставащи екземпляри от този тираж: само %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Тиражът е изчерпан.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Тиражът се изчерпа по време на плащането: поръчката трябва да се обработи ръчно.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Формат за отпечатък</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Резолюция (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Височина (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Наименование</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Хартия</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Описание на хартията</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Пореден номер</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Цена</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Предлага се за продажба</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Необходими пиксели</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Продуктов номер във фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Идентификатор</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Този формат вече не се предлага за тази снимка.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>ДДС (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Тегло (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Ширина (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Формати за отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>От %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Неограничен тираж</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Поръчка на отпечатък</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Поръчка</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Екземпляри</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Дата</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Последен отказ</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>В тази поръчка няма номериран екземпляр.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Фотолаборатория</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Продуктов номер във фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Сумата е възстановена преди изпращането във фотолабораторията: поръчката е отменена, а номерата ѝ са върнати в тиража.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Сумата е възстановена след изпращането във фотолабораторията: поръчката трябва да се отмени при нея.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Поръчката отново е изпратена във фотолабораторията.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Изпратена на</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Експедирана на</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Състояние</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Тестова поръчка: нищо не се печата и не се номерира.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Поръчки на отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Оставащи екземпляри: %count% от %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Отваряне на продажбата</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Тестов режим за отпечатъци: никоя поръчка няма реално да бъде отпечатана или изпратена.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Изключване на тестовия режим за отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Включване на тестовия режим за отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Този отпечатък вече не се предлага.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Платен отпечатък вече не се продава (снимката е свалена или форматът е изтрит): поръчката трябва да се обработи ръчно.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR код</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>QR кодът на тази галерия, за отпечатване върху картичка, флаер или табелка на изложба.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Всички права запазени</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>За предпочитане близък до заглавието (без ударения, главни букви и интервали). Променя се чрез катинарчето; пренасочване запазва позициите в търсачките.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Миниатюра</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Заглавие</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Хартия от 100% памук с кадифена зърнистост, върху която оживяват черно-бялото, архитектурата и материята. Отпечатъкът за подпис.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Сатенирана фотохартия, чийто лек седефен блясък задържа наситените цветове: отпечатъкът за всеки ден и най-подходящият за снимка на автомобил, цвете или графит.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Матова художествена хартия без никакви отблясъци, за да не се губи нищо от изображението: семплият отпечатък, готов за рамка.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Гладка хартия от 100% памук, най-сигурната от художествените хартии: подчертава фините детайли и подхожда на всеки сюжет. Изберете нея, ако се колебаете.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%“ – галерия със снимки и видеоклипове на %site% за разглеждане онлайн. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Всички галерии със снимки и видеоклипове на %site% за разглеждане онлайн, една след друга.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%“ от галерията „%category%“ на %site%, за разглеждане онлайн.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sl" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Uporabi avtorje slik</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Uporabi skrivanje</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Uporabi prodajo</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Uporabi pridržane pravice</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Prenesi v visoki ločljivosti</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Prenesi izvirnike</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Izvozi izbrano</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Uvozi katalog laboratorija</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Premakni</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Premakni izbrano</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Certifikati</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Pošlji v laboratorij</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Obnovi</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Obnovi izbrano</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Izberi</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Izberi vse</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Prevedi</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Koš</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Premakni izbrano v koš</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Prikaži na spletnem mestu</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Galerija „%title%“ bo trajno izbrisana, skupaj s predstavnostmi in vsemi njihovimi datotekami. Tega dejanja ni mogoče razveljaviti. Želite nadaljevati?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Sprememba sluga bo spremenila javni URL predstavnostne datoteke, preusmeritev bo nastavljena samodejno. Želite nadaljevati?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Sprememba naslova bo spremenila URL kategorije (slug), preusmeritev bo nastavljena samodejno. Želite nadaljevati?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Galerija je kategorija predstavnosti: poimenujte jo, vanjo naložite svoje fotografije in že je objavljena.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Ena od galerij nima nobene svoje fotografije: zbira, kar so druge pravkar prejele.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Na enem samem zaslonu preglejte vse fotografije spletnega mesta: tiste, ki so naprodaj, tiste, ki so skrite, in tiste, ki so obiskovalcem všeč.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Napis, avtorji slike in videoposnetek, ki ga lahko predstavnostna datoteka odpre.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Razvrstite predstavnosti, izberite tisto, ki predstavlja galerijo, in jih spremenite več hkrati.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Izbor gre v drugo galerijo skupaj s svojimi datotekami, njegove strani pa preusmerijo na novo mesto.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Spletno mesto vrne izvirnike v enem arhivu in ima poseben koš za fotografije.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Preglejte naročilo, natisnite njegove certifikate in ga pošljite v laboratorij.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Formati, njihove cene in kaj je treba potrditi, da se fotografija prodaja.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Izberite vrstni red, v katerem gredo fotografije na družbena omrežja.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Ista galerija v drugem jeziku: svoja ima naslov in povzetek, vsaka predstavnostna datoteka pa se prevede na svojem zaslonu.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Brisanje galerije jo samo umakne s spletnega mesta: vse, kar vsebuje, čaka v košu.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Ničesar ni treba objaviti: galerija je vidna takoj, ko obstaja, odpre pa jo gumb „prikaži na spletnem mestu“.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Več datotek naenkrat, vsaka postane predstavnostna datoteka galerije – navedene velikosti so tiste, ki jih sprejme strežnik.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Kaj bodo obiskovalci smeli početi s fotografijami. Če ste v dvomih, obdržite „Vse pravice pridržane“: pozneje jih je vedno mogoče sprostiti, nazaj pa ne gre več.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Obrazec za ustvarjanje sprejme tudi prvi sklop predstavnosti: galerija se ustvari in napolni naenkrat.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Tukaj so navedene vse galerije spletnega mesta v vrstnem redu prikaza.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Naslov je tisto, kar prikaže spletno mesto, in iz njega se sestavi naslov strani galerije.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Vsaka predstavnostna datoteka sklopa dobi to ime s številko – vsako nato popravite posebej, eno za drugo.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Predstavnosti, dodane v zadnjih dneh, iz vseh galerij skupaj, vsaka sličica pa navede galerijo, ki ji zares pripada.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>O tem odločata dve nastavitvi skupine za galerijo: koliko dni nazaj sega in koliko fotografij največ prikaže. Če v tem obdobju ni ničesar, prikaže zadnji dan, ko je bilo kaj dodano.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Ne ponuja ne nalaganja, ne razvrščanja, ne naslovne slike: nima ničesar svojega, kar bi bilo treba urediti.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>„Nazadnje dodano“ je med njimi, spletno mesto jo zapiše ob prvem prikazu seznama – je galerija kot druge, lahko jo preimenujete in premaknete.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Navedba avtorjev, pravice, prenos in premik v koš veljajo za potrjene fotografije tam, kjer so – tako celemu dnevu naloženih fotografij naenkrat pripišete avtorje.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Pod vsako sličico: ali je skrita, ali je naprodaj, velikost izdaje, koliko obiskovalcem je všeč in ali jo je katero od družbenih omrežij rezerviralo ali objavilo. Dovolj za razvrščanje, ne da bi odprli eno samo fotografijo.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Sličica odpre fotografijo, da jo popravite. Vrstni red fotografij in izbor ostaneta na zaslonu galerije, v kateri so.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Po galeriji, prodaji, skritosti in pridržanih pravicah. Tako na en pogled vidite, kaj je na voljo kupcem.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>V levem stolpcu, pod „Galerija“. Tam so zbrane vse fotografije spletnega mesta, iz vseh galerij skupaj.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Iskanje zajame naslove, napise in avtorje slik – ne pa imen datotek, ki jih nihče ne vpisuje, da bi našel fotografijo.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Če jo spremenite tukaj, premaknete samo to fotografijo, njene datoteke ji sledijo – celoten izbor premaknete na zaslonu galerije („Premikanje fotografij v drugo galerijo“).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Prikazani skupaj s predstavnostno datoteko na spletnem mestu – iste navedbe lahko v galeriji zapišete pri celotnem izboru.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Naslov predstavnostne datoteke lahko spremenite samo za ključavnico, stari naslov pa še naprej preusmerja na novega.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Njene predstavnosti so navedene pod njenim obrazcem.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Do predstavnostne datoteke vedno pridete prek galerije, ki jo vsebuje.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Odpre edini zaslon, ki ga ima predstavnostna datoteka – po shranjevanju se vrnete sem.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Napis se prikaže pod predstavnostno datoteko, bralnik zaslona pa ga prebere namesto nje; če ga popravite, se noben naslov strani ne spremeni.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Prilepite naslov strani, na kateri ste videoposnetek gledali, platforma se iz njega prepozna sama; polje pod njim pa namesto tega pošlje kopijo spletnega mesta.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Predstavnostna datoteka, ki predstavlja galerijo povsod, kjer je prikazana – če ni izbrana, se vsakič vzame naključna.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Vrstni red in naslovna slika se shranjujeta sproti; gumb za shranjevanje je potreben samo za polja same galerije.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Njene predstavnosti so navedene pod njenim obrazcem in tam poteka vse, kar sledi.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Galerija, ki jo želite urediti, je ena od njih – ne „Nazadnje dodano“, ki nima nobene svoje fotografije in ničesar ne ureja.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Potrdite predstavnosti, nato vsem hkrati zapišite iste avtorje, jih označite s pridržanimi pravicami, prenesite v visoki ločljivosti ali kot izvirnike ali jih premaknite v koš.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Predstavnostno datoteko povlecite za ročico: novi vrstni red se shrani v trenutku, ko jo spustite, brez potrjevanja.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>En sklop naenkrat, vedno iz galerije, ki predstavnosti vsebuje – predstavnostna datoteka se nikoli ne ustvari sama zase.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Stara stran vsake fotografije preusmeri na njen novi naslov, zapuščena galerija zapolni vrzel v svojem vrstnem redu, naslovna slika pa se sprosti, če je bila ena od premaknjenih.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Njene predstavnosti so navedene pod njenim obrazcem, premik pa se izvede od tam.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Datoteke se premaknejo v mapo ciljne galerije, fotografije pa se uvrstijo za tistimi, ki jih galerija že vsebuje.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Začnite v galeriji, ki vsebuje fotografije za premik, in ne v tisti, ki jih bo prejela.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Nekaj fotografij ali celotna galerija – premaknejo se v vrstnem redu, v katerem jih kaže mreža.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Ponujene so vse galerije z lastnimi fotografijami, razen tiste, ki jo gledate, in galerije „Nazadnje dodano“, ki nima nobene. Zadnji vnos ustvari novo galerijo: njeno ime vpišete takoj zraven.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Če polje pustite prazno, fotografije obdržijo dosedanje naslove; če ga izpolnite, se oštevilčijo od tam, kjer se ciljna galerija konča – „Avtomobili 12“ postane „Volvo 3“.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Ena datoteka ZIP za celoten izbor: visoka ločljivost, ki jo hrani spletno mesto, ali izvirniki, kakršni so bili naloženi, če je galerija nastavljena tako, da jih ohrani. Izbor, večji od 1 GB, je zavrnjen z navedbo velikosti.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Njene predstavnosti so navedene pod njenim obrazcem.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Datoteke prenesete iz galerije, ki jih vsebuje.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Celotno galerijo naenkrat ali samo tistih nekaj fotografij, ki jih iščete.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Vsaka galerija ima svoj koš, ki se pokaže pod njenim obrazcem, takoj ko vanj premaknete kakšno fotografijo: na voljo so isti prenosi, „Obnovi“ pa fotografije vrne v galerijo, za vse druge.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>En list za vsak oštevilčen izvod, na voljo samo pri naročilu z omejeno izdajo.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Izvodi, laboratorij, njegova referenca in njegova lastna obrazložitev ob zavrnitvi.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Stanje se nato spreminja samo, vse do odpošiljanja.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Zapišeta jih blagajna in laboratorij: barva stanja pove, kaj še čaka na vas.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Na voljo samo pri naročilu, ki čaka na vas, tudi pri zavrnjenem.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Preostane vam, da pri fotografijah, ki jih prodajate, potrdite „Na voljo kot odtis“, nato pa odprete prodajo: dokler je „Prodaja odtisov“ izklopljena, vas na to opominja opozorilo na vrhu teh zaslonov.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Vsak format nastavite na njegovem lastnem zaslonu.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Če vaš laboratorij objavlja svojo ponudbo, jo ta gumb prevzame naenkrat. Sicer formate ustvarite ročno.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Kar ponuja trgovina: velikost, papir, cena. Dokler je ta seznam prazen, se nič ne prodaja.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Cena, ki jo plača stranka, vključno s ceno laboratorija in vašo maržo.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Neobjavljen format ni ponujen nikjer.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Teža zapakiranega odtisa v gramih, za izračun poštnine.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Omrežja in pogostost nastavite na strani družbenih omrežij. Seznam fotografij nato pokaže, katere so rezervirane ali že objavljene.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Gumb za urejanje na koncu vrstice.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Med nastavitvami galerije: vrstni red objavljanja fotografij.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: naključno med fotografijami, ki še niso objavljene. oldest: od najstarejše do najnovejše.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Gumb odpre galerijo neposredno v prvem jeziku, v katerega jo je treba prevesti. Prikaže se samo, če ima spletno mesto določenih več jezikov.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Odprite njeno stran na naslovu tega jezika: prevedeni naslov tam nadomesti naslov v izvirnem jeziku.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Z zavihki preklapljate med jeziki; prvi je tisti, v katerem je bila galerija napisana.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Prevod se začne na seznamu galerij.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Povzetek, ki se deli na družbenih omrežjih, je predlagan v oglatih oklepajih, Donovan pa ga lahko pod poljem preoblikuje.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Naslov v oglatih oklepajih je v izvirnem jeziku: prikazan ostane, dokler ne vnesete ničesar.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>„Premakni v koš“ zahteva potrditev, nato galerijo premakne v koš: njene predstavnosti, datoteke in naslov se ohranijo, le njena stran odslej odgovarja, da ne obstaja več. Če potrdite več galerij, jih premaknete skupaj.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Dokončno zavreči galerijo omogoča drugi gumb v košu, ki je pridržan skrbniku: samo ta odstrani datoteke s strežnika. Če jih potrdite več, koš izpraznite naenkrat.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Galerije, ki jih spletno mesto trenutno prikazuje.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Galerija se vrne na svoje mesto, s svojimi predstavnostmi in položajem, njen naslov pa spet deluje.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Gumb nad seznamom preklaplja med objavljenimi galerijami in tistimi, ki ste jih dali na stran – isti zaslon, ki pokaže drugo plat.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Pravkar je bilo plačano naročilo umetniške izdaje: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Na zaslonu naročil odtisov natisnite certifikate, jih podpišite, pošljite po pošti in nato sprostite naročilo laboratoriju.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Certifikat o pristnosti, ročno podpisan in oštevilčen, prejmete ločeno po pošti.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Vaš odtis ima v izdaji številko %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Preveri certifikat</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Laboratorij je preklical naročilo odtisov %number%, ki ne bo natisnjeno.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Naročilo odtisov je preklicano</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Stranka je plačala in ne bo prejela ničesar: vrnite ji denar ali dajte iste odtise natisniti drugje.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Umetniški odtis čaka na podpis</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Vaš oštevilčeni odtis</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Odtis razpakirajte na ravni površini in ga prijemajte za robove: umetniški papir ne odpušča ne pregibov ne prstnih odtisov.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Vaši odtisi so zapustili laboratorij in so na poti.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Vaši odtisi so na poti</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Galerija je trajno izbrisana</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Galerija je obnovljena</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Galerija „Nerazvrščeno“ ostane na svojem mestu: sprejema datoteke, naložene brez izbrane galerije.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Število uvoženih formatov: %count%. Niso objavljeni: določite cene in nato objavite tiste, ki jih prodajate.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Ni ničesar za uvoz: vaš katalog že vsebuje vse formate, ki jih ponuja laboratorij.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Število posodobljenih obstoječih formatov: %count%. Opis papirja ali ločljivost zdaj ustrezata podatkom v katalogu.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Referenc pri laboratoriju ni bilo mogoče preveriti (ni ključa API ali pa storitev ni dosegljiva). Preverite jih pred objavo.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Reference, ki jih laboratorij ne pozna in so bile izpuščene: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Preizkusni način odtisov je izklopljen</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Preizkusni način odtisov je vklopljen</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Galerija ostane v skrbništvu, vendar izgine z vseh javnih strani – iz kazala, blokov, menijev in zemljevida spletnega mesta – z njo pa tudi njene fotografije iz samodejnih galerij. Skriti ne pomeni zaščititi: datoteke ostanejo v mapi public/ in kdor pozna njihov naslov, jih lahko še vedno odpre.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Kaj smejo obiskovalci početi s fotografijami te galerije. Za vsako fotografijo velja licenca njene galerije, tudi v samodejnih galerijah. Licenca Creative Commons je za fotografijo, ki je bila pod njo že objavljena, nepreklicna: če ste v dvomih, obdržite „Vse pravice pridržane“, saj lahko to pozneje še vedno sprostite.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Če je polje prazno, je odtis neomejen. Število odpre oštevilčeno izdajo in ustvari njen register. Pozor: ko ga shranite, ga ni več mogoče spremeniti.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Fotografija ostane v skrbništvu, vendar izgine z javnih strani. Boljša izbira od izbrisa za vse, kar je vredno ohraniti, ne pa tudi pokazati. Skriti ne pomeni zaščititi: datoteka ostane v mapi public/ in kdor pozna njen naslov, jo lahko še vedno odpre.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>To fotografijo ponudi v naročilo. Formati, ki so na voljo, so odvisni od njenega izvirnika: ponujeni so tisti, ki jim ustreza po razmerju stranic in številu slikovnih pik.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 za odtis, ki ga gledamo od blizu. 200 zadošča za velik format na steni in omogoča prodajo tudi manjših datotek.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Kar prebere stranka: velikost in papir, na primer „30 × 45 cm, Hahnemühle Photo Rag“. Papir ni zapisan nikjer drugje.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Ime papirja. Formati z istim papirjem so na strani za obiskovalce združeni pod tem naslovom.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>En stavek o tem, čemu je ta papir namenjen, prikazan pod njegovim naslovom. Prav ta stranki pojasni razliko v ceni.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Dolžina daljše stranice, ki jo mora doseči izvirnik, da je ponujen v tem formatu. Če je krajša, fotografija v tej velikosti preprosto ni na voljo.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Koda, ki jo laboratorij dodeli temu izdelku. To je edini stolpec, ki ga je treba prepisati, če zamenjate laboratorij.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Po tem že oddano naročilo prepozna ta format. Preimenovanje ne vpliva na pretekle prodaje, vendar se mu izogibajte, ko so odtisi že prodani.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Teža zapakiranega odtisa v gramih, za izračun poštnine. Pustite prazno, če ga ne tehtate.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Izberite kategorijo</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Prikaži povezavo do kategorije</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galerija: kategorije</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Mreža kategorij galerije, ena sličica na kategorijo.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galerija: predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Mreža fotografij in videoposnetkov ene kategorije.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Število kategorij (prazno = vse)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Število predstavnosti (prazno = vse)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Izberi jih naključno</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Avtorstvo</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Lastna polja spletnega mesta</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Opis</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Najnovejše fotografije</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>V tem jeziku (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Ta besedila veljajo samo za ta jezik. Druga polja – datoteka, slug, mere, cena, avtorji slike – so povsod enaka in jih uredite na zaslonu izvirnega jezika.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Datoteka</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Uporabljeno za vse predstavnosti tega nalaganja</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Naenkrat izberite vse datoteke, ki jih želite dodati – največ datotek: %files%, največ %size% MB na datoteko, skupaj največ %total% MB</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Izvirne datoteke se hranijo zunaj spletnega mesta, natanko takšne, kot ste jih poslali</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Skupni naslov, oštevilčen za vsako predstavnost tega nalaganja. Če je polje prazno, vsak naslov prevzame ime datoteke.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>V kot vsake fotografije tega nalaganja vtisne podpis spletnega mesta. Oba podpisa (za svetlo in temno ozadje) naložite na zaslonu Grafike spletnega mesta.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Pustite prazno, če želite uporabiti kot, določen za celotno spletno mesto.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Pot do strani</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Kategorije</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Izbriši to galerijo</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Skrito</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Naslovna slika</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Naključna naslovna slika</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Uporabi %media% kot naslovno sliko</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Avtorji slike: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Izdaja je že odprta: njene velikosti ni več mogoče spremeniti.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>URL videoposnetka</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Naslov strani, na kateri si je videoposnetek mogoče ogledati, kot je prikazan v naslovni vrstici brskalnika – ob shranjevanju se pretvori v URL za vdelavo, ki spoštuje zasebnost. Prepoznani so YouTube, TikTok, Vimeo in Dailymotion; vsak drug URL za vdelavo se ohrani nespremenjen.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Datoteke</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Galerija „%slug%“ vsebuje omejeno izdajo ali prodan odtis, zato ni bila uvožena.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Ohrani izvirnike</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Nazadnje dodano</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Licenca fotografij</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (javna domena)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (priznanje avtorstva)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (priznanje avtorstva, nekomercialno)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (priznanje avtorstva, nekomercialno, brez predelav)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (priznanje avtorstva, nekomercialno, deljenje pod enakimi pogoji)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (priznanje avtorstva, brez predelav)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (priznanje avtorstva, deljenje pod enakimi pogoji)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Vse pravice pridržane</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Napis, ki ga obiskovalec prebere pod predstavnostjo na njeni strani – pustite prazno, če ni kaj povedati</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Število izvodov v izdaji: %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Velikost izdaje</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Skrito</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Všečki: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Naprodaj</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Na voljo kot odtis</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Tvori javni URL predstavnosti. Določi se enkrat ob nalaganju in nato ne sledi več naslovu: če ga tu spremenite, se vzpostavi preusmeritev s starega URL-ja. Če ga izpraznite, se znova sestavi iz naslova.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>j. n.</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Objavljeno %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Rezervirano %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Uporablja se kot naslov strani in nadomestno besedilo slike. Sprememba ne vpliva na URL predstavnosti.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Vrsta</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Druga platforma</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Fotografija</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Lastno gostovani videoposnetek</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Velja samo za novo datoteko, naloženo zgoraj: že shranjena datoteka nosi podpis, ki ji je bil dodan, ponovni vtis pa bi čez prvega postavil še drugega.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Te predstavnosti bodo premaknjene v koš: s spletnega mesta bodo izginile, njihove datoteke pa se ohranijo in jih boste lahko obnovili. Želite nadaljevati?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Želite trajno izbrisati izbrane predstavnosti in njihove datoteke? Tega dejanja ni mogoče razveljaviti.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Predstavnosti so trajno izbrisane (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Za ta izbor ni datotek za prenos: izvirniki ob nalaganju niso bili ohranjeni ali pa datotek ni več na strežniku</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Arhiva ni bilo mogoče zapisati na strežnik: poskusite znova in obvestite skrbnika, če se to ponovi</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Ta izbor obsega %size% MB, kar presega omejitev %limit% MB za en arhiv: izberite manj fotografij</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Vrstnega reda in naslovne slike ni bilo mogoče shraniti</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Ciljna galerija ni izbrana, nič ni bilo premaknjeno.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Naslov „%slug%“ že uporablja druga galerija: izberite drugo ime.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Predstavnosti so premaknjene v galerijo %category% (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Predstavnosti so obnovljene (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Predstavnosti so premaknjene v koš (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Predstavnosti so spremenjene (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Predstavnosti so dodane</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Ciljna galerija …</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Nova galerija …</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Ime nove galerije</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Naslednja predstavnost</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Prejšnja predstavnost</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Umetniški odtisi</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Vse pravice pridržane</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Arhitektura</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Pokrajine</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Črno-belo</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Vzorčna fotografija, ustvarjena z umetno inteligenco</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Pokrita pasaža</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Portret v protisvetlobi</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Bukov gozd</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Fasada v barvi okre</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Zamrznjeno jezero</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Steklena streha</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Lončarjeve roke</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Prazen pomol</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Ulica v dežju</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Grebeni ob zori</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Kamnito stopnišče</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Nevihta nad dolino</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Poglej v visoki ločljivosti</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Izberi %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galerija: kategorije</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Kategorije privzete galerije, za vsako ena sličica.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galerija: predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Fotografije in videoposnetki ene kategorije v isti mreži.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Prikazano nad mrežo in uporabljeno kot opis strani za iskalnike in družbena omrežja (za slednja skrajšano na 150 znakov).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Besedilo je predolgo (največ znakov: %max%): nič ni bilo spremenjeno.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Osnova naslovov</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Nerazvrščeno</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Nalaganje je preseglo zmogljivost strežnika, nič ni bilo dodano. Datoteke dodajte v manjših skupinah ali povečajte post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Izbor obsega %size% MB, omejitev pa je skupaj %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Ta galerija ne sprejema fotografij: je samodejna ali v košu.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Datoteka %name% obsega %size% MB, omejitev pa je %limit% MB na datoteko.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Dodaj predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Dodaj predstavnosti v galerijo „%category%“</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>Število izbranih datotek: %count%, največ naenkrat: %limit% – druge dodajte v drugem nalaganju.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Videoposnetek</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Videodatoteka</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Videoposnetek, ki ga gosti spletno mesto in predvaja brskalnik: brez tretje osebe, zato ni treba prositi za privolitev. Oblike mp4, webm ali ogg, največ %size% MB. Če sta izpolnjena oba podatka, ima prednost pred zgornjim URL-jem.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Dodaj vodni žig</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Spodaj levo</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Spodaj desno</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Kot vodnega žiga</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Kot, določen za spletno mesto</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Zgoraj levo</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Zgoraj desno</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Ustvarjanje in polnjenje galerije</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Galerija nazadnje dodanih fotografij</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Urejanje celotne fototeke</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Popravljanje predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Razporejanje galerije</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Premikanje fotografij v drugo galerijo</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Prenos datotek fotografij</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Obdelava naročila odtisa</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Odprtje prodaje odtisov</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Objavljanje fotografij na družbenih omrežjih</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Prevajanje galerije</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Umik in vrnitev galerije</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Vaša galerija je objavljena</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Izberite fotografije</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Izberite licenco</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Dodajte galerijo</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Shranite</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Poimenujte jo</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Poimenujte skupino fotografij</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>En mednaslov na dan</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Kako daleč nazaj sega</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Odprite jo</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Delajte z enim nalaganjem</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Preberite oznake</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>To je vse</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Filtrirajte</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Odprite „Predstavnosti“</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Poiščite motiv</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Njena galerija</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Navedite avtorja</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Nazaj v galerijo</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Odprite galerijo</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Shranite</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Kliknite sličico</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Napišite napis</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Priložite videoposnetek</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Izberite naslovno sliko</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Ničesar ni treba shraniti</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Odprite galerijo</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Delajte z več predstavnostmi hkrati</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Spremenite vrstni red</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Dodajte predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Med potjo se nič ne izgubi</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Odprite galerijo</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Premaknite izbor</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Potrdite, kar želite premakniti</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Izberite ciljno galerijo</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Po želji jih preimenujte</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Prenesite jih</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Odprite galerijo</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Potrdite, kar želite</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Tudi fotografije imajo koš</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Natisnite certifikate</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Odprite naročilo</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Nadaljuje laboratorij</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Naročila odtisov</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Pošljite naročilo laboratoriju</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Ponudite fotografijo naprodaj</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Odprite format</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Prevzemite ponudbo laboratorija</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Formati odtisov</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Določite ceno</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Objavite format</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Vpišite težo</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Nadaljujejo družbena omrežja</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Uredite nastavitev</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Nastavitev objavljanja</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Shranite</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Izberite vrstni red</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Odprite zaslon za jezik</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Galerijo je mogoče brati v tem jeziku</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Izberite jezik</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Shranite</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Prevedite povzetek</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Prevedite naslov</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Umaknite galerijo s spletnega mesta</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Z enim klikom se nič ne izgubi</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Odprite svoje galerije</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Znova jo objavite</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Odprite koš</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Kategorije predstavnosti sestavljajo galerijo spletnega mesta. „Nerazvrščeno“ je rezervna kategorija, ki je ni mogoče izbrisati. Ustvarite ali uredite kategorijo in vanjo dodajte predstavnosti: kategorije so tu in na spletnem mestu razvrščene po abecedi. Premik galerije v koš jo samo umakne s spletnega mesta: gumb nad seznamom pokaže, kaj tam čaka, in omogoči vrnitev.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Galerijo premakne v koš: s spletnega mesta izgine takoj, njene fotografije in datoteke pa ostanejo nedotaknjene in jo lahko obnovite iz koša galerij</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Predstavnosti te kategorije: kliknite katero od njih, da spremenite njeno datoteko, napis ali avtorje, ali jih potrdite več, da jih izbrišete naenkrat. Z vlečenjem spremenite vrstni red in izberite tisto, ki predstavlja kategorijo; oboje se shrani takoj.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Število predstavnosti, dodanih v zadnjih dneh v vseh galerijah skupaj: %count%. Združene so po dnevih. Vsaka fotografija pripada galeriji, navedeni pod njeno sličico: avtorji, pravice, prenos in premik v koš veljajo tam, kjer fotografija dejansko je.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Za zdaj ni dodanih predstavnosti: ta galerija se napolni sama, takoj ko katera druga prejme fotografije.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Ta kategorija še nima predstavnosti.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Predstavnosti v košu: na spletnem mestu jih ni več, njihove datoteke pa so ohranjene. Potrdite tiste, ki jih želite obnoviti ali trajno izbrisati.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Koš te kategorije je prazen.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Spremenite datoteko, napis, avtorje, vrsto ali položaj te predstavnosti ali jo premaknite v drugo kategorijo.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Vse fotografije spletnega mesta iz vseh galerij: kaj je naprodaj, kaj je skrito, kaj je bilo všeč obiskovalcem. Filtrirajte po galeriji, prodaji ali skritosti in kliknite sličico, da jo odprete.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Tem filtrom ne ustreza nobena fotografija.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Vodni žig: ob dodajanju skupine predstavnosti lahko fotografije prejmejo podpis spletnega mesta, vtisnjen v slikovne pike vsake ustvarjene velikosti. Oba podpisa (za svetlo in temno ozadje) naložite na zaslonu Grafike spletnega mesta; kot, širino in rob nastavite v razdelku Konfiguracija, skupina Splošno (Vodni žig – Kot, Širina, Rob).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Velikosti, ki so naprodaj, njihove cene in reference laboratorija</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Naročeni odtisi: tisti, ki jih laboratorij tiska, in tisti, ki čakajo na vaš podpis</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Prodaja odtisov je za javnost zaprta: noben obiskovalec še ne more naročati. Medtem lahko vse nastavite in preizkusite.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Prikaži več predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Položaj</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Certifikat o pristnosti</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Podpisani certifikat o pristnosti vam bo poslan ločeno.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Datum nakupa: %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Ta številka je vpisana v register izdaje.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Število preostalih izvodov te izdaje: %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Izdaja je razprodana.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Izdaja je bila razprodana med plačilom: naročilo je treba obdelati ročno.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Format odtisa</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Ločljivost (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Višina (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Ime</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Papir</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Opis papirja</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Zaporedje</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Cena</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Naprodaj</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Potrebne slikovne pike</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Referenca laboratorija</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Identifikator</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Ta format za to fotografijo ni več na voljo.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>DDV (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Teža (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Širina (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Formati odtisov</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Od %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Odprta izdaja</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Naroči odtis</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Naročilo</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Izvodi</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Datum</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Zadnja zavrnitev</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>To naročilo ne vsebuje nobenega oštevilčenega izvoda.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Laboratorij</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Referenca laboratorija</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Denar za naročilo je bil vrnjen pred pošiljanjem v laboratorij: naročilo je preklicano, njegove številke so vrnjene v izdajo.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Denar za naročilo je bil vrnjen po pošiljanju v laboratorij: naročilo je treba preklicati pri laboratoriju.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Naročilo je znova na poti v laboratorij.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Poslano</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Odposlano</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Stanje</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Preizkusno naročilo: nič se ne natisne in ne oštevilči.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Naročila odtisov</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Število preostalih izvodov: %count% od %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Odpri prodajo</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Preizkusni način odtisov: nobeno naročilo ne bo zares natisnjeno ali odposlano.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Izklopi preizkusni način odtisov</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Vklopi preizkusni način odtisov</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Ta odtis ni več na voljo.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Plačan odtis ni več naprodaj (fotografija je umaknjena ali format odstranjen): naročilo je treba obdelati ročno.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>Koda QR</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>Koda QR te galerije za tisk na kartico, letak ali napisno tablico na razstavi.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Vse pravice pridržane</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Najbolje je, da je podoben naslovu (brez šumnikov, velikih črk in presledkov). Spremenite ga lahko s klikom na ključavnico; preusmeritev ohrani uvrstitev v iskalnikih.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Sličica</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Naslov</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Stoodstotno bombažni papir z žametno teksturo, na katerem zaživijo črno-bele fotografije, arhitektura in materiali. Odtis za podpis.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Satiniran fotografski papir, katerega rahel biserni sijaj ohrani nasičene barve: odtis za vsak dan, ki najbolje služi fotografijam vozil, cvetja ali grafitov.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Mat umetniški papir brez vsakega odseva, da se nobena podrobnost slike ne izgubi v lesku: zadržan odtis, pripravljen za okvir.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Gladek stoodstotno bombažni papir, najzanesljivejši med umetniškimi papirji: poudari drobne podrobnosti in ustreza vsakemu motivu. Prava izbira, kadar oklevate.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%“, galerija fotografij in videoposnetkov na spletnem mestu %site%, za ogled na spletu. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Vse galerije fotografij in videoposnetkov na spletnem mestu %site%, za ogled na spletu, galerija za galerijo.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%“ iz galerije „%category%“ na spletnem mestu %site%, za ogled na spletu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

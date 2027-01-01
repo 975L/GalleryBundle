@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Εφαρμογή των συντελεστών</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Εφαρμογή της απόκρυψης</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Εφαρμογή της διάθεσης προς πώληση</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Εφαρμογή της επιφύλαξης δικαιωμάτων</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Λήψη σε υψηλή ανάλυση</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Λήψη των πρωτοτύπων</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Εξαγωγή επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Εισαγωγή του καταλόγου του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Μετακίνηση</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Μετακίνηση επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Πιστοποιητικά</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Αποστολή στο εργαστήριο</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Επαναφορά</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Επαναφορά επιλεγμένων</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Επιλογή</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Επιλογή όλων</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Μετάφραση</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Κάδος</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Μετακίνηση επιλεγμένων στον κάδο</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Προβολή στον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Η γκαλερί «%title%» θα διαγραφεί οριστικά, με τα πολυμέσα της και όλα τα αρχεία τους. Αυτή η ενέργεια είναι μη αναστρέψιμη. Συνέχεια;</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Η τροποποίηση του slug θα αλλάξει τη δημόσια διεύθυνση URL του αρχείου πολυμέσων και θα δημιουργηθεί αυτόματα μια ανακατεύθυνση. Συνέχεια;</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Η τροποποίηση του τίτλου θα αλλάξει τη διεύθυνση URL της κατηγορίας (slug) και θα δημιουργηθεί αυτόματα μια ανακατεύθυνση. Συνέχεια;</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Μια γκαλερί είναι μια κατηγορία πολυμέσων: δώστε της όνομα, ανεβάστε σε αυτήν τις φωτογραφίες σας και είναι δημοσιευμένη.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Μία γκαλερί δεν έχει καμία δική της φωτογραφία: συγκεντρώνει όσα μόλις έλαβαν οι άλλες.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Έλεγχος όλων των φωτογραφιών του ιστότοπου από μία μόνο οθόνη: όσες είναι σε πώληση, όσες είναι κρυφές, όσες άρεσαν στους επισκέπτες.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Λεζάντα, συντελεστές και το βίντεο στο οποίο μπορεί να ανοίγει ένα αρχείο πολυμέσων.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Βάλτε τα πολυμέσα σε σειρά, επιλέξτε εκείνο που αντιπροσωπεύει την γκαλερί και τροποποιήστε πολλά μαζί.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Μια επιλογή φεύγει για άλλη γκαλερί με τα αρχεία της, και οι σελίδες της ανακατευθύνουν στη νέα της θέση.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Ο ιστότοπος επιστρέφει τα πρωτότυπα σε ένα συμπιεσμένο αρχείο και διατηρεί έναν κάδο μόνο για τις φωτογραφίες.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Ανάγνωση μιας παραγγελίας, εκτύπωση των πιστοποιητικών της και αποστολή της στο εργαστήριο.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Οι μορφές, οι τιμές τους και τι πρέπει να επιλέξετε για να πωλείται μια φωτογραφία.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Επιλογή της σειράς με την οποία οι φωτογραφίες αναρτώνται στα κοινωνικά δίκτυα.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Η ίδια γκαλερί σε άλλη γλώσσα: ο τίτλος και η περίληψη ανήκουν σε αυτήν, ενώ κάθε αρχείο πολυμέσων μεταφράζεται από τη δική του οθόνη.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Η διαγραφή μιας γκαλερί απλώς την αποσύρει από τον ιστότοπο: όλα όσα περιέχει περιμένουν στον κάδο.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Δεν χρειάζεται δημοσίευση: είναι ορατή από τη στιγμή που υπάρχει, και ανοίγει με το κουμπί «Προβολή στον ιστότοπο».</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Πολλά αρχεία μαζί, και καθένα γίνεται ένα αρχείο πολυμέσων της γκαλερί. Τα μεγέθη που αναφέρονται είναι όσα δέχεται ο διακομιστής.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Τι θα μπορούν να κάνουν οι επισκέπτες με τις φωτογραφίες. Σε περίπτωση αμφιβολίας, κρατήστε «Με επιφύλαξη παντός δικαιώματος»: μπορείτε πάντα να δώσετε περισσότερα δικαιώματα αργότερα, ποτέ να τα πάρετε πίσω.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Η φόρμα δημιουργίας περιλαμβάνει και την πρώτη παρτίδα πολυμέσων: η γκαλερί δημιουργείται και γεμίζει με μία κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Όλες οι γκαλερί του ιστότοπου παρατίθενται εδώ, με τη σειρά εμφάνισής τους.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Ο τίτλος είναι αυτό που εμφανίζει ο ιστότοπος, και από αυτόν σχηματίζεται η διεύθυνση της γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Κάθε αρχείο πολυμέσων της παρτίδας παίρνει αυτό το όνομα, με αρίθμηση. Έπειτα μπορείτε να τα επεξεργαστείτε ένα ένα.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Τα πολυμέσα που προστέθηκαν τις τελευταίες ημέρες, από όλες τις γκαλερί μαζί, και κάθε μικρογραφία αναφέρει την γκαλερί στην οποία ανήκει πραγματικά.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Το καθορίζουν δύο ρυθμίσεις της ομάδας «Γκαλερί»: πόσες ημέρες πίσω φτάνει και πόσες φωτογραφίες δείχνει το πολύ. Αν σε αυτό το διάστημα δεν βρεθεί τίποτα, δείχνει την τελευταία ημέρα με κάποια προσθήκη.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Δεν προσφέρει ούτε μεταφόρτωση, ούτε αλλαγή σειράς, ούτε εξώφυλλο: δεν έχει τίποτα δικό της για να οργανώσει.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>Οι «Τελευταίες προσθήκες» βρίσκονται ανάμεσά τους, δημιουργημένες από τον ιστότοπο με την πρώτη εμφάνιση της λίστας: είναι μια γκαλερί όπως οι άλλες, που μπορεί να μετονομαστεί και να μετακινηθεί.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Οι συντελεστές, τα δικαιώματα, η λήψη και η μετακίνηση στον κάδο εφαρμόζονται στις επιλεγμένες φωτογραφίες εκεί όπου βρίσκονται: έτσι συμπληρώνετε μονομιάς τους συντελεστές για όσα μεταφορτώθηκαν σε μια ολόκληρη ημέρα.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Κάτω από κάθε μικρογραφία: αν είναι κρυφή, αν είναι σε πώληση, το μέγεθος της έκδοσης, σε πόσους επισκέπτες άρεσε και αν ένα κοινωνικό δίκτυο τη δέσμευσε ή τη δημοσίευσε. Ό,τι χρειάζεται για ταξινόμηση χωρίς να ανοίξετε ούτε μία φωτογραφία.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Μια μικρογραφία ανοίγει τη φωτογραφία για επεξεργασία. Η σειρά των φωτογραφιών και η επιλογή μένουν στην οθόνη της γκαλερί που τις περιέχει.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Ανά γκαλερί, ανά διάθεση προς πώληση, ανά απόκρυψη, ανά επιφύλαξη δικαιωμάτων. Έτσι βλέπετε με μια ματιά τι προσφέρεται στους αγοραστές.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>Στην πλευρική στήλη, κάτω από την «Γκαλερί». Εκεί βρίσκονται συγκεντρωμένες όλες οι φωτογραφίες του ιστότοπου, από όλες τις γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Η αναζήτηση γίνεται στους τίτλους, στις λεζάντες και στους συντελεστές, όχι στα ονόματα αρχείων, που κανείς δεν πληκτρολογεί για να βρει μια φωτογραφία.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Αν την αλλάξετε εδώ, μετακινείται μόνο αυτή η φωτογραφία, μαζί με τα αρχεία της. Μια ολόκληρη επιλογή μετακινείται από την οθόνη της γκαλερί («Μετακίνηση φωτογραφιών σε άλλη γκαλερί»).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Εμφανίζονται μαζί με το αρχείο πολυμέσων στον ιστότοπο. Η ίδια τιμή μπορεί να γραφτεί σε μια ολόκληρη επιλογή από την γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Η διεύθυνση του αρχείου πολυμέσων αλλάζει μόνο πίσω από το λουκέτο, και η παλιά συνεχίζει να ανακατευθύνει στη νέα.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Τα πολυμέσα της παρατίθενται κάτω από τη φόρμα της.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Σε ένα αρχείο πολυμέσων φτάνετε πάντα από την γκαλερί που το περιέχει.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Ανοίγει τη μοναδική οθόνη που έχει ένα αρχείο πολυμέσων. Η αποθήκευση σας φέρνει πίσω εδώ.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Εμφανίζεται κάτω από το αρχείο πολυμέσων και ένας αναγνώστης οθόνης τη διαβάζει φωναχτά στη θέση του. Η επεξεργασία της δεν αλλάζει καμία διεύθυνση.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Επικολλήστε τη διεύθυνση της σελίδας όπου το βλέπατε, η πλατφόρμα αναγνωρίζεται από αυτήν. Το πεδίο από κάτω μεταφορτώνει αντίθετα το αντίγραφο του ιστότοπου.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Το αρχείο πολυμέσων που αντιπροσωπεύει την γκαλερί όπου κι αν εμφανίζεται. Αν δεν επιλέξετε κάποιο, κάθε φορά λαμβάνεται ένα στην τύχη.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Η σειρά και το εξώφυλλο αποθηκεύονται αμέσως. Μόνο τα πεδία της ίδιας της γκαλερί χρειάζονται το κουμπί αποθήκευσης.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Τα πολυμέσα της παρατίθενται κάτω από τη φόρμα της, και εκεί γίνονται όλα όσα ακολουθούν.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Η γκαλερί που θα οργανώσετε είναι μία από αυτές, όχι οι «Τελευταίες προσθήκες», που δεν έχουν καμία δική τους φωτογραφία και δεν οργανώνουν τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Επιλέξτε τα πολυμέσα και έπειτα γράψτε τους ίδιους συντελεστές σε όλα, σημειώστε τα με επιφύλαξη δικαιωμάτων, κατεβάστε τα σε υψηλή ανάλυση ή ως πρωτότυπα, ή μετακινήστε τα στον κάδο με μία κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Σύρετε ένα αρχείο πολυμέσων από τη λαβή του: η νέα σειρά αποθηκεύεται τη στιγμή που το αφήνετε, χωρίς καμία επιβεβαίωση.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Μία παρτίδα κάθε φορά, πάντα από την γκαλερί που τα περιέχει: ένα αρχείο πολυμέσων δεν δημιουργείται ποτέ μόνο του.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Η παλιά σελίδα κάθε φωτογραφίας ανακατευθύνει στη νέα της διεύθυνση, η γκαλερί που άφησε κλείνει το κενό στη σειρά της, και το εξώφυλλό της ελευθερώνεται αν ήταν μία από αυτές.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Τα πολυμέσα της εμφανίζονται κάτω από τη φόρμα της, και η μετακίνηση γίνεται από εκεί.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Τα αρχεία μεταφέρονται στον φάκελο της γκαλερί προορισμού, και οι φωτογραφίες μπαίνουν μετά από όσες περιέχει ήδη.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Ξεκινήστε από την γκαλερί που περιέχει τις φωτογραφίες προς μετακίνηση, όχι από εκείνη που θα τις δεχτεί.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Λίγες φωτογραφίες ή ολόκληρη η γκαλερί: μετακινούνται με τη σειρά που εμφανίζονται στο πλέγμα.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Προτείνεται κάθε γκαλερί που έχει δικές της φωτογραφίες, εκτός από αυτήν που βλέπετε και από τις «Τελευταίες προσθήκες», που δεν έχουν καμία. Η τελευταία επιλογή δημιουργεί νέα γκαλερί: το όνομά της ζητείται ακριβώς δίπλα.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Αν μείνει κενό, οι φωτογραφίες κρατούν τους τίτλους που είχαν. Αν συμπληρωθεί, αριθμούνται από εκεί που σταματά η γκαλερί προορισμού: το «Αυτοκίνητα 12» γίνεται «Volvo 3».</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Ένα αρχείο zip για όλη την επιλογή: οι εικόνες υψηλής ανάλυσης που κρατά ο ιστότοπος, ή τα πρωτότυπα όπως στάλθηκαν, αν η γκαλερί έχει ρυθμιστεί να τα διατηρεί. Επιλογή μεγαλύτερη από 1 GB απορρίπτεται, με ένδειξη του μεγέθους της.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Τα πολυμέσα της παρατίθενται κάτω από τη φόρμα της.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Τα αρχεία ανακτώνται από την γκαλερί που τα περιέχει.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Ολόκληρη η γκαλερί μαζί, ή μόνο οι λίγες φωτογραφίες που ψάχνετε.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Κάθε γκαλερί έχει τον δικό της κάδο, κάτω από τη φόρμα της, μόλις μπει εκεί μια φωτογραφία. Προσφέρει τις ίδιες λήψεις, και η «Επαναφορά» επιστρέφει τις φωτογραφίες στην γκαλερί, μετά από τις υπόλοιπες.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Ένα φύλλο για κάθε αριθμημένο αντίτυπο, μόνο σε παραγγελίες περιορισμένης έκδοσης.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Τα αντίτυπα, το εργαστήριο, ο κωδικός αναφοράς του, και τα δικά του λόγια σε περίπτωση απόρριψης.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Από εκεί και πέρα η κατάσταση προχωρά μόνη της, μέχρι την αποστολή.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Τις καταχωρίζουν το ταμείο και το εργαστήριο: το χρώμα μιας κατάστασης δείχνει τι περιμένει ακόμη από εσάς.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Εμφανίζεται μόνο σε παραγγελία που περιμένει δική σας ενέργεια, ακόμη και μετά από απόρριψη.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Μένει να επιλέξετε «Διατίθεται σε εκτύπωση» στις φωτογραφίες που πουλάτε και μετά να ανοίξετε την πώληση: όσο η «Πώληση εκτυπώσεων» είναι απενεργοποιημένη, η προειδοποίηση στο πάνω μέρος αυτών των οθονών το υπενθυμίζει.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Κάθε μορφή ρυθμίζεται στη δική της οθόνη.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Αν το εργαστήριό σας δημοσιεύει την γκάμα του, αυτό το κουμπί την εισάγει με μία κίνηση. Διαφορετικά, δημιουργήστε τις μορφές σας με το χέρι.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Όσα προσφέρει το κατάστημα: ένα μέγεθος, ένα χαρτί, μια τιμή. Τίποτα δεν πωλείται όσο αυτή η λίστα είναι κενή.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Η τιμή που πληρώνει ο πελάτης, μαζί με την τιμή του εργαστηρίου και το περιθώριο κέρδους σας.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Μια μη δημοσιευμένη μορφή δεν προσφέρεται πουθενά.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Το βάρος της συσκευασμένης εκτύπωσης, σε γραμμάρια, για τα έξοδα αποστολής.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Τα δίκτυα και ο ρυθμός ορίζονται στην πλευρά των κοινωνικών δικτύων. Η λίστα των φωτογραφιών δείχνει έπειτα ποιες είναι δεσμευμένες ή έχουν ήδη αναρτηθεί.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Το κουμπί επεξεργασίας, στο τέλος της γραμμής.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Ανάμεσα στις ρυθμίσεις της γκαλερί, η σειρά ανάρτησης των φωτογραφιών.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: τυχαία, ανάμεσα στις φωτογραφίες που δεν έχουν αναρτηθεί ακόμη. oldest: από την παλαιότερη στην πιο πρόσφατη.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Το κουμπί ανοίγει την γκαλερί κατευθείαν στην πρώτη γλώσσα προς μετάφραση. Εμφανίζεται μόνο αν ο ιστότοπος δηλώνει περισσότερες από μία γλώσσες.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Ανοίξτε τη σελίδα της στη διεύθυνση αυτής της γλώσσας: εκεί ο μεταφρασμένος τίτλος παίρνει τη θέση του αρχικού.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Οι καρτέλες σάς πηγαίνουν από τη μία γλώσσα στην άλλη. Η πρώτη είναι η γλώσσα στην οποία γράφτηκε η γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Η μετάφραση ξεκινά από τη λίστα με τις γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Η περίληψη που κοινοποιείται στα κοινωνικά δίκτυα προτείνεται μέσα σε αγκύλες, και ο Donovan μπορεί να την αναδιατυπώσει κάτω από το πεδίο.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Ο τίτλος μέσα σε αγκύλες είναι εκείνος της γλώσσας συγγραφής: εμφανίζεται όσο δεν έχει συμπληρωθεί τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>Η «Μετακίνηση στον κάδο» ζητά επιβεβαίωση και έπειτα βάζει την γκαλερί στον κάδο: τα πολυμέσα, τα αρχεία και η διεύθυνσή της διατηρούνται, και μόνο η σελίδα της απαντά πλέον ότι δεν υπάρχει. Επιλέξτε πολλές γκαλερί για να τις μετακινήσετε μαζί.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Η οριστική διαγραφή μιας γκαλερί είναι το άλλο κουμπί του κάδου, μόνο για τον διαχειριστή: είναι το μόνο που αφαιρεί τα αρχεία από τον διακομιστή. Επιλέξτε πολλές για να αδειάσετε τον κάδο με μία κίνηση.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Όσες εμφανίζει ο ιστότοπος αυτή τη στιγμή.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Επιστρέφει στη θέση της, με τα πολυμέσα και τη σειρά της, και η διεύθυνσή της απαντά ξανά.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Το κουμπί πάνω από τη λίστα εναλλάσσει τις δημοσιευμένες γκαλερί με εκείνες που έχουν μπει στην άκρη: η ίδια οθόνη, από την άλλη της πλευρά.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Μόλις πληρώθηκε μια παραγγελία καλλιτεχνικής έκδοσης: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Εκτυπώστε τα πιστοποιητικά από την οθόνη των παραγγελιών εκτυπώσεων, υπογράψτε τα, ταχυδρομήστε τα και έπειτα αποδεσμεύστε την παραγγελία προς το εργαστήριο.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Το πιστοποιητικό γνησιότητας, υπογεγραμμένο και αριθμημένο στο χέρι, θα σας έρθει ξεχωριστά με το ταχυδρομείο.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Η εκτύπωσή σας φέρει τον αριθμό %numbers% της έκδοσης.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Έλεγχος του πιστοποιητικού</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Το εργαστήριο ακύρωσε την παραγγελία εκτυπώσεων %number%, η οποία δεν θα τυπωθεί.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Ακυρώθηκε μια παραγγελία εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Ο πελάτης έχει πληρώσει και δεν θα λάβει τίποτα: επιστρέψτε του τα χρήματα ή τυπώστε τις ίδιες εκτυπώσεις αλλού.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Μια καλλιτεχνική εκτύπωση προς υπογραφή</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Η αριθμημένη εκτύπωσή σας</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Ξετυλίξτε την εκτύπωση σε επίπεδη επιφάνεια και πιάστε την από τις άκρες: το χαρτί fine art δεν συγχωρεί ούτε τσακίσεις ούτε δαχτυλιές.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Οι εκτυπώσεις σας έφυγαν από το εργαστήριο και είναι καθ' οδόν.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Οι εκτυπώσεις σας στάλθηκαν</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Η γκαλερί διαγράφηκε οριστικά</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Η γκαλερί επαναφέρθηκε</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Η γκαλερί «Χωρίς κατηγορία» μένει στη θέση της: δέχεται όσα αρχεία στέλνονται χωρίς γκαλερί.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Πλήθος μορφών που εισήχθησαν χωρίς να δημοσιευτούν: %count%. Ορίστε τις τιμές σας και έπειτα δημοσιεύστε όσες πουλάτε.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Δεν υπάρχει τίποτα για εισαγωγή: ο κατάλογός σας περιέχει ήδη όλες τις μορφές του εργαστηρίου.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Πλήθος υπαρχουσών μορφών που ενημερώθηκαν: %count%. Άλλαξε η περιγραφή του χαρτιού ή η ανάλυση, σύμφωνα με τον τρέχοντα κατάλογο.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Δεν ήταν δυνατός ο έλεγχος των κωδικών αναφοράς στο εργαστήριο (λείπει το κλειδί API ή η υπηρεσία δεν απαντά). Ελέγξτε τους πριν από τη δημοσίευση.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Κωδικοί αναφοράς άγνωστοι στο εργαστήριο, που παραλείφθηκαν: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Η δοκιμαστική λειτουργία των εκτυπώσεων απενεργοποιήθηκε</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Η δοκιμαστική λειτουργία των εκτυπώσεων ενεργοποιήθηκε</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Η γκαλερί μένει στο περιβάλλον διαχείρισης αλλά εξαφανίζεται από όλες τις δημόσιες σελίδες (ευρετήριο, μπλοκ, μενού, χάρτης ιστότοπου), και οι φωτογραφίες της φεύγουν μαζί της από τις αυτόματες γκαλερί. Η απόκρυψη δεν είναι προστασία: τα αρχεία μένουν στο public/ και όποιος γνωρίζει τη διεύθυνσή τους μπορεί πάντα να τα ανοίξει.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Τι μπορούν να κάνουν οι επισκέπτες με τις φωτογραφίες αυτής της γκαλερί. Κάθε φωτογραφία ακολουθεί την άδεια της γκαλερί της, ακόμη και στις αυτόματες γκαλερί. Μια άδεια Creative Commons είναι αμετάκλητη για φωτογραφία που έχει ήδη διατεθεί με αυτήν: αν έχετε αμφιβολία, κρατήστε «Με επιφύλαξη παντός δικαιώματος», που μπορείτε πάντα να χαλαρώσετε αργότερα.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Αν μείνει κενό, η εκτύπωση είναι απεριόριστη. Ένας αριθμός ανοίγει αριθμημένη έκδοση και δημιουργεί το μητρώο της. Προσοχή: μετά την αποθήκευση δεν αλλάζει πια.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Η φωτογραφία μένει στο περιβάλλον διαχείρισης αλλά εξαφανίζεται από τις δημόσιες σελίδες. Προτιμότερο από τη διαγραφή, για ό,τι αξίζει να διατηρηθεί χωρίς να φαίνεται. Η απόκρυψη δεν είναι προστασία: το αρχείο μένει στο public/ και όποιος γνωρίζει τη διεύθυνσή του μπορεί πάντα να το ανοίξει.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Διαθέτει αυτή τη φωτογραφία για παραγγελία. Οι μορφές που προσφέρονται εξαρτώνται από το πρωτότυπο: όσες ταιριάζουν στις αναλογίες και στα pixel του.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 για εκτύπωση που κοιτάζει κανείς από κοντά. Το 200 αρκεί για μεγάλο μέγεθος στον τοίχο και επιτρέπει την πώληση από μικρότερα αρχεία.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Αυτό που διαβάζει ο πελάτης: το μέγεθος και το χαρτί, για παράδειγμα «30 × 45 cm, Hahnemühle Photo Rag». Το χαρτί δεν γράφεται πουθενά αλλού.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Το όνομα του χαρτιού. Οι μορφές με το ίδιο χαρτί ομαδοποιούνται κάτω από αυτόν τον τίτλο στη σελίδα του επισκέπτη.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Μια πρόταση που λέει για τι είναι αυτό το χαρτί, κάτω από τον τίτλο του. Αυτή δικαιολογεί τη διαφορά τιμής στα μάτια του πελάτη.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Το μήκος που πρέπει να έχει η μεγάλη πλευρά ενός πρωτοτύπου για να προσφερθεί σε αυτή τη μορφή. Κάτω από αυτό, η φωτογραφία απλώς δεν διατίθεται σε αυτό το μέγεθος.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Ο κωδικός που δίνει το εργαστήριο σε αυτό το προϊόν. Είναι η μόνη στήλη που χρειάζεται αλλαγή αν αλλάξετε εργαστήριο.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Αυτό που κρατά για τη μορφή μια παραγγελία που έχει ήδη γίνει. Η μετονομασία δεν επηρεάζει τις παλιές πωλήσεις, αλλά αποφύγετέ την αφού πουληθούν εκτυπώσεις.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Το βάρος της εκτύπωσης μετά τη συσκευασία, σε γραμμάρια, για τον υπολογισμό των εξόδων αποστολής. Αφήστε το κενό αν δεν τη ζυγίζετε.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Επιλογή κατηγορίας</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Εμφάνιση του συνδέσμου προς την κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Γκαλερί: κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Πλέγμα με τις κατηγορίες της γκαλερί, μία μικρογραφία ανά κατηγορία.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Γκαλερί: πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Πλέγμα με τις φωτογραφίες και τα βίντεο μιας κατηγορίας.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Πλήθος κατηγοριών (κενό = όλες)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Πλήθος πολυμέσων (κενό = όλα)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Τυχαία επιλογή</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Συντελεστές</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Πεδία αυτού του ιστότοπου</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Περιγραφή</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Τελευταίες φωτογραφίες</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Σε αυτή τη γλώσσα (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Αυτά τα κείμενα ανήκουν μόνο σε αυτή τη γλώσσα. Τα άλλα πεδία (αρχείο, slug, διαστάσεις, τιμή, συντελεστές) είναι ίδια παντού και αλλάζουν στην οθόνη της αρχικής γλώσσας.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Αρχείο</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Ισχύει για όλα τα πολυμέσα αυτής της αποστολής</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Επιλέξτε μαζί όλα τα αρχεία που θέλετε να προσθέσετε: έως %files% αρχεία, %size% MB το καθένα, %total% MB συνολικά</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Τα αρχικά αρχεία διατηρούνται εκτός ιστότοπου, ακριβώς όπως στάλθηκαν</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Κοινός αριθμημένος τίτλος για κάθε αρχείο αυτής της αποστολής. Αν μείνει κενό, κάθε τίτλος παίρνει το όνομα του αρχείου.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Ενσωματώνει την υπογραφή του ιστότοπου σε μια γωνία κάθε φωτογραφίας της παρτίδας. Οι δύο υπογραφές (για ανοιχτό και για σκούρο φόντο) ανεβαίνουν από την οθόνη «Γραφικά ιστότοπου».</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Αφήστε το κενό για να χρησιμοποιηθεί η γωνία που έχει οριστεί για όλο τον ιστότοπο.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Διαδρομή πλοήγησης</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Διαγραφή αυτής της γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Σε απόκρυψη</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Τυχαίο εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Χρήση ως εξώφυλλο: %media%</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Συντελεστές: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Η έκδοση έχει ήδη ανοίξει: το μέγεθός της δεν αλλάζει πια.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>URL του βίντεο</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Η διεύθυνση της σελίδας όπου παίζει το βίντεο, όπως φαίνεται στη γραμμή του προγράμματος περιήγησης. Κατά την αποθήκευση μετατρέπεται σε URL ενσωμάτωσης που σέβεται το απόρρητο. Αναγνωρίζονται τα YouTube, TikTok, Vimeo και Dailymotion. Κάθε άλλο URL ενσωμάτωσης διατηρείται ως έχει.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Αρχεία</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Η γκαλερί «%slug%» περιέχει περιορισμένη έκδοση ή πουλημένη εκτύπωση: δεν έγινε εισαγωγή της.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Διατήρηση των πρωτοτύπων</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Τελευταίες προσθήκες</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Άδεια χρήσης φωτογραφιών</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (κοινό κτήμα)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (αναφορά δημιουργού)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (αναφορά δημιουργού, μη εμπορική χρήση)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (αναφορά δημιουργού, μη εμπορική χρήση, όχι παράγωγα έργα)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (αναφορά δημιουργού, μη εμπορική χρήση, παρόμοια διανομή)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (αναφορά δημιουργού, όχι παράγωγα έργα)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (αναφορά δημιουργού, παρόμοια διανομή)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Με επιφύλαξη παντός δικαιώματος</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Η λεζάντα που διαβάζεται κάτω από το αρχείο στη σελίδα του. Αφήστε την κενή αν δεν υπάρχει κάτι να πείτε</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Έκδοση %count% αντιτύπων</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Μέγεθος της έκδοσης</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Σε απόκρυψη</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>%count% «Μου αρέσει»</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Σε πώληση</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Διατίθεται σε εκτύπωση</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Σχηματίζει το δημόσιο URL του αρχείου. Ορίζεται μία φορά κατά την αποστολή και δεν ακολουθεί πια τον τίτλο: αν το αλλάξετε εδώ, δημιουργείται ανακατεύθυνση από το παλιό URL. Αν το αδειάσετε, σχηματίζεται ξανά από τον τίτλο.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>d/m</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Δημοσιεύτηκε: %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Δεσμεύτηκε: %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Χρησιμεύει ως τίτλος της σελίδας και ως εναλλακτικό κείμενο της εικόνας. Η αλλαγή του δεν αλλάζει το URL του αρχείου.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Τύπος</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Άλλη πλατφόρμα</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Φωτογραφία</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Βίντεο στον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Ισχύει μόνο για νέο αρχείο που στέλνεται από πάνω: ένα αποθηκευμένο αρχείο φέρει ήδη την υπογραφή που του δόθηκε, και μια νέα εφαρμογή θα έβαζε δεύτερη πάνω στην πρώτη.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Αυτά τα πολυμέσα θα μπουν στον κάδο: θα φύγουν από τον ιστότοπο, αλλά τα αρχεία τους διατηρούνται και θα μπορείτε να τα επαναφέρετε. Να συνεχιστεί;</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Να διαγραφούν οριστικά τα επιλεγμένα πολυμέσα και τα αρχεία τους; Η ενέργεια δεν αναιρείται.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Τα πολυμέσα διαγράφηκαν οριστικά (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Δεν υπάρχει αρχείο προς λήψη για αυτή την επιλογή: τα πρωτότυπα δεν διατηρήθηκαν κατά την αποστολή, ή τα αρχεία δεν βρίσκονται πια στον διακομιστή</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Δεν ήταν δυνατή η δημιουργία του συμπιεσμένου αρχείου στον διακομιστή: δοκιμάστε ξανά, και ειδοποιήστε τον διαχειριστή αν επαναληφθεί</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Η επιλογή έχει μέγεθος %size% MB, πάνω από τα %limit% MB που χωρά ένα συμπιεσμένο αρχείο: επιλέξτε λιγότερες φωτογραφίες</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Δεν ήταν δυνατή η αποθήκευση της σειράς και του εξωφύλλου</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Δεν επιλέχθηκε γκαλερί προορισμού, δεν μετακινήθηκε τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Η διεύθυνση «%slug%» χρησιμοποιείται ήδη από άλλη γκαλερί: επιλέξτε άλλο όνομα.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Τα πολυμέσα μετακινήθηκαν στην γκαλερί «%category%» (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Τα πολυμέσα επαναφέρθηκαν (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Τα πολυμέσα μετακινήθηκαν στον κάδο (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Τα πολυμέσα τροποποιήθηκαν (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Τα πολυμέσα προστέθηκαν</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Γκαλερί προορισμού…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Νέα γκαλερί…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Όνομα της νέας γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Επόμενο αρχείο</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Προηγούμενο αρχείο</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Καλλιτεχνικές εκτυπώσεις</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Με επιφύλαξη παντός δικαιώματος</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Αρχιτεκτονική</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Τοπία</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Ασπρόμαυρο</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Δείγμα φωτογραφίας από τεχνητή νοημοσύνη</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Σκεπαστή στοά</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Πορτρέτο κόντρα στο φως</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Δάσος με οξιές</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Πρόσοψη σε χρώμα ώχρας</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Παγωμένη λίμνη</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Γυάλινη οροφή</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Χέρια αγγειοπλάστη</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Έρημη αποβάθρα</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Δρόμος στη βροχή</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Κορυφογραμμές το πρωί</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Πέτρινη σκάλα</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Καταιγίδα στην κοιλάδα</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Προβολή σε υψηλή ανάλυση</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Επιλογή: %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Γκαλερί: κατηγορίες</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Οι κατηγορίες της προεπιλεγμένης γκαλερί, με μία μικρογραφία η καθεμία.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Γκαλερί: πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Οι φωτογραφίες και τα βίντεο μιας κατηγορίας, στο ίδιο πλέγμα.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Εμφανίζεται πάνω από το πλέγμα και χρησιμεύει ως περιγραφή της σελίδας για τις μηχανές αναζήτησης και τα κοινωνικά δίκτυα (για τα τελευταία κόβεται στους 150 χαρακτήρες).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Το κείμενο είναι πολύ μεγάλο (έως %max% χαρακτήρες): δεν άλλαξε τίποτα.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Κοινός τίτλος</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Χωρίς κατηγορία</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Η παρτίδα ξεπερνούσε τη χωρητικότητα του διακομιστή και δεν προστέθηκε τίποτα. Προσθέστε τα αρχεία σε μικρότερες παρτίδες ή αυξήστε το post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Η επιλογή έχει μέγεθος %size% MB, ενώ το όριο είναι %limit% MB συνολικά.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Αυτή η γκαλερί δεν δέχεται φωτογραφίες: είναι αυτόματη ή βρίσκεται στον κάδο.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Το αρχείο %name% έχει μέγεθος %size% MB, ενώ το όριο είναι %limit% MB ανά αρχείο.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Προσθήκη πολυμέσων</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Προσθήκη πολυμέσων στην γκαλερί «%category%»</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>Επιλεγμένα αρχεία: %count%, με όριο τα %limit% τη φορά. Προσθέστε τα υπόλοιπα σε δεύτερη αποστολή.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Βίντεο</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Αρχείο βίντεο</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Βίντεο που φιλοξενείται στον ιστότοπο και παίζει στο πρόγραμμα περιήγησης: δεν εμπλέκεται τρίτος, άρα δεν χρειάζεται συγκατάθεση. Μορφές mp4, webm ή ogg, έως %size% MB. Υπερισχύει του παραπάνω URL αν συμπληρωθούν και τα δύο.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Προσθήκη υδατογραφήματος</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Κάτω αριστερά</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Κάτω δεξιά</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Γωνία του υδατογραφήματος</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Γωνία που έχει οριστεί για τον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Πάνω αριστερά</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Πάνω δεξιά</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Δημιουργία και γέμισμα μιας γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Η γκαλερί με τις τελευταίες προσθήκες</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Ταξινόμηση όλης της φωτοθήκης</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Επεξεργασία ενός αρχείου πολυμέσων</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Οργάνωση μιας γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Μετακίνηση φωτογραφιών σε άλλη γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Ανάκτηση των αρχείων των φωτογραφιών</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Διεκπεραίωση μιας παραγγελίας εκτύπωσης</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Άνοιγμα της πώλησης εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Ανάρτηση των φωτογραφιών στα κοινωνικά δίκτυα</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Μετάφραση μιας γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Απόσυρση και επαναφορά μιας γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Η γκαλερί σας δημοσιεύτηκε</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Επιλέξτε τις φωτογραφίες σας</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Επιλέξτε την άδειά της</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Προσθέστε μια γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Δώστε της όνομα</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Ονομάστε την παρτίδα</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Ένας υπότιτλος ανά ημέρα</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Πόσο πίσω φτάνει</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Ανοίξτε την</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Δουλέψτε πάνω σε μια αποστολή αρχείων</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Διαβάστε τα σήματα</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Αυτό ήταν όλο</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Φιλτράρετε</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Ανοίξτε τα «Πολυμέσα»</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Αναζητήστε ένα θέμα</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Η γκαλερί του</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Αναφέρετε τον δημιουργό του</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Επιστροφή στην γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Ανοίξτε την γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Κάντε κλικ σε μια μικρογραφία</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Γράψτε τη λεζάντα του</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Επισυνάψτε ένα βίντεο</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Επιλέξτε το εξώφυλλο</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Δεν χρειάζεται αποθήκευση</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Ανοίξτε την γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Επεξεργαστείτε πολλά μαζί</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Αλλάξτε τη σειρά τους</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Προσθέστε πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Τίποτα δεν χάνεται στη διαδρομή</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Ανοίξτε την γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Μετακινήστε την επιλογή</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Επιλέξτε ό,τι θα φύγει</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Επιλέξτε την γκαλερί προορισμού</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Μετονομάστε τις, αν θέλετε</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Κατεβάστε τα</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Ανοίξτε την γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Επιλέξτε ό,τι θέλετε</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Και οι φωτογραφίες έχουν κάδο</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Εκτυπώστε τα πιστοποιητικά</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Ανοίξτε μια παραγγελία</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Το εργαστήριο αναλαμβάνει τη συνέχεια</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Οι παραγγελίες εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Στείλτε την παραγγελία στο εργαστήριο</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Βάλτε μια φωτογραφία σε πώληση</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Ανοίξτε μια μορφή</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Εισαγάγετε την γκάμα του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Οι μορφές εκτύπωσης</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Ορίστε την τιμή</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Δημοσιεύστε τη μορφή</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Συμπληρώστε το βάρος</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Τα κοινωνικά δίκτυα αναλαμβάνουν τη συνέχεια</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Αλλάξτε τη ρύθμιση</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Η ρύθμιση της ανάρτησης</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Επιλέξτε τη σειρά</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Ανοίξτε την οθόνη γλώσσας</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Η γκαλερί διαβάζεται σε αυτή τη γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Επιλέξτε τη γλώσσα</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Αποθηκεύστε</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Μεταφράστε την περίληψη</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Μεταφράστε τον τίτλο</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Αποσύρετε μία από τον ιστότοπο</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Τίποτα δεν χάνεται με ένα κλικ</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Ανοίξτε τις γκαλερί σας</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Δημοσιεύστε την ξανά</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Ανοίξτε τον κάδο</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Οι κατηγορίες των πολυμέσων είναι η γκαλερί του ιστότοπου. Η «Χωρίς κατηγορία» είναι εφεδρική και δεν διαγράφεται. Δημιουργήστε ή τροποποιήστε μια κατηγορία και προσθέστε πολυμέσα: οι κατηγορίες εμφανίζονται αλφαβητικά, εδώ όπως και στον ιστότοπο. Η μετακίνηση μιας γκαλερί στον κάδο απλώς την αποσύρει από τον ιστότοπο: το κουμπί πάνω από τη λίστα δείχνει όσες περιμένουν εκεί και τις επαναφέρει.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Βάζει την γκαλερί στον κάδο: φεύγει αμέσως από τον ιστότοπο, αλλά οι φωτογραφίες και τα αρχεία τους μένουν ανέπαφα και μπορείτε να την επαναφέρετε από τον κάδο των γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Τα πολυμέσα της κατηγορίας. Κάντε κλικ σε ένα για να αλλάξετε το αρχείο, τη λεζάντα ή τους συντελεστές του, ή επιλέξτε πολλά για να τα διαγράψετε με μία κίνηση. Σύρετέ τα για να αλλάξετε τη σειρά τους και επιλέξτε εκείνο που αντιπροσωπεύει την κατηγορία: η αποθήκευση γίνεται αμέσως.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Πλήθος πολυμέσων που προστέθηκαν τις τελευταίες ημέρες: %count%, από όλες τις γκαλερί, ομαδοποιημένα ανά ημέρα. Κάθε φωτογραφία ανήκει στην γκαλερί που αναφέρεται κάτω από τη μικρογραφία της: οι συντελεστές, τα δικαιώματα, η λήψη και η μετακίνηση στον κάδο ισχύουν εκεί όπου βρίσκεται.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Δεν έχουν προστεθεί ακόμη πολυμέσα: αυτή η γκαλερί γεμίζει μόνη της μόλις κάποια άλλη δεχτεί φωτογραφίες.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Αυτή η κατηγορία δεν έχει ακόμη πολυμέσα.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Πολυμέσα στον κάδο: δεν εμφανίζονται πια στον ιστότοπο, αλλά τα αρχεία τους διατηρούνται. Επιλέξτε όσα θέλετε για να τα επαναφέρετε ή να τα διαγράψετε οριστικά.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Ο κάδος αυτής της κατηγορίας είναι άδειος.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Αλλάξτε το αρχείο, τη λεζάντα, τους συντελεστές, τον τύπο ή τη θέση αυτού του αρχείου πολυμέσων, ή μετακινήστε το σε άλλη κατηγορία.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Όλες οι φωτογραφίες του ιστότοπου, από κάθε γκαλερί: όσες πωλούνται, όσες είναι κρυφές, όσες άρεσαν στους επισκέπτες. Φιλτράρετε ανά γκαλερί, διάθεση προς πώληση ή απόκρυψη, και κάντε κλικ σε μια μικρογραφία για να την ανοίξετε.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Καμία φωτογραφία δεν αντιστοιχεί σε αυτά τα φίλτρα.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Υδατογράφημα: κατά την προσθήκη μιας παρτίδας πολυμέσων, οι φωτογραφίες μπορούν να πάρουν την υπογραφή του ιστότοπου, ενσωματωμένη στα pixel κάθε μεγέθους που δημιουργείται. Οι δύο υπογραφές (για ανοιχτό και για σκούρο φόντο) ανεβαίνουν από την οθόνη «Γραφικά ιστότοπου». Η γωνία, το πλάτος και το περιθώριο ορίζονται στη Διαμόρφωση, ομάδα Γενικά (Υδατογράφημα - Γωνία, Πλάτος, Περιθώριο).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Τα μεγέθη που πωλούνται, η τιμή τους και ο κωδικός αναφοράς του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Οι εκτυπώσεις που παραγγέλθηκαν, όσες τυπώνει το εργαστήριο και όσες περιμένουν την υπογραφή σας</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Η πώληση εκτυπώσεων είναι κλειστή για το κοινό: κανένας επισκέπτης δεν μπορεί ακόμη να παραγγείλει. Στο μεταξύ μπορείτε να ρυθμίσετε και να δοκιμάσετε τα πάντα.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Περισσότερα πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Θέση</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Πιστοποιητικό γνησιότητας</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Το πιστοποιητικό γνησιότητας, υπογεγραμμένο, θα σας σταλεί ξεχωριστά.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Ημερομηνία απόκτησης: %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Αυτός ο αριθμός υπάρχει στο μητρώο της έκδοσης.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Διαθέσιμα αντίτυπα αυτής της έκδοσης: μόνο %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Η έκδοση έχει εξαντληθεί.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Η έκδοση εξαντλήθηκε κατά τη διάρκεια της πληρωμής: η παραγγελία πρέπει να διεκπεραιωθεί με το χέρι.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Μορφή εκτύπωσης</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Ανάλυση (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Ύψος (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Ονομασία</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Χαρτί</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Περιγραφή του χαρτιού</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Σειρά</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Τιμή πώλησης</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Διατίθεται προς πώληση</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Απαιτούμενα pixel</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Κωδικός εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Αναγνωριστικό</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Αυτή η μορφή δεν διατίθεται πια για αυτή τη φωτογραφία.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>ΦΠΑ (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Βάρος (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Πλάτος (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Μορφές εκτύπωσης</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Από %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Ανοιχτή έκδοση</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Παραγγελία εκτύπωσης</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Παραγγελία</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Αντίτυπα</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Ημερομηνία</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Τελευταία απόρριψη</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Αυτή η παραγγελία δεν περιλαμβάνει αριθμημένο αντίτυπο.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Εργαστήριο</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Κωδικός εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Τα χρήματα επιστράφηκαν πριν από την αποστολή στο εργαστήριο: η παραγγελία ακυρώθηκε και οι αριθμοί της επέστρεψαν στην έκδοση.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Τα χρήματα επιστράφηκαν μετά την αποστολή στο εργαστήριο: ακυρώστε την παραγγελία εκεί.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Η παραγγελία στάλθηκε ξανά στο εργαστήριο.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Διαβιβάστηκε στις</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Απεστάλη στις</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Κατάσταση</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Δοκιμαστική παραγγελία: τίποτα δεν τυπώνεται ούτε αριθμείται.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Παραγγελίες εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Διαθέσιμα αντίτυπα: %count% από %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Άνοιγμα της πώλησης</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Δοκιμαστική λειτουργία εκτυπώσεων: καμία παραγγελία δεν θα τυπωθεί ούτε θα αποσταλεί πραγματικά.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Απενεργοποίηση της δοκιμαστικής λειτουργίας εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Ενεργοποίηση της δοκιμαστικής λειτουργίας εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Αυτή η εκτύπωση δεν διατίθεται πια.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Μια πληρωμένη εκτύπωση δεν πωλείται πια (η φωτογραφία αποσύρθηκε ή η μορφή διαγράφηκε): η παραγγελία πρέπει να διεκπεραιωθεί με το χέρι.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>Κωδικός QR</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>Ο κωδικός QR αυτής της γκαλερί, για εκτύπωση σε κάρτα, φυλλάδιο ή λεζάντα έκθεσης.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Με επιφύλαξη δικαιωμάτων</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Ιδανικά, κοντά στον τίτλο (χωρίς τόνους, κεφαλαία ή κενά). Τροποποιείται μέσω του λουκέτου. Μια ανακατεύθυνση διατηρεί τη θέση στις μηχανές αναζήτησης.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Μικρογραφία</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Τίτλος</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Χαρτί από 100% βαμβάκι με βελούδινη υφή, ιδανικό για ασπρόμαυρο, αρχιτεκτονική και υλικά με υφή. Η εκτύπωση που υπογράφεται.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Σατινέ φωτογραφικό χαρτί, με ελαφριά περλέ λάμψη που κρατά τα έντονα χρώματα: η εκτύπωση για κάθε μέρα, και αυτή που ταιριάζει καλύτερα σε φωτογραφία οχήματος, λουλουδιού ή γκράφιτι.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Ματ καλλιτεχνικό χαρτί, χωρίς καμία αντανάκλαση, ώστε τίποτα από την εικόνα να μη χάνεται στη γυαλάδα: η λιτή εκτύπωση, έτοιμη για κορνίζα.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Λείο χαρτί από 100% βαμβάκι, το πιο σίγουρο από τα καλλιτεχνικά χαρτιά: αναδεικνύει τη λεπτομέρεια και δεν αδικεί κανένα θέμα. Αυτό να πάρετε όταν διστάζετε.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>«%category%», μια γκαλερί φωτογραφιών και βίντεο στον ιστότοπο %site%, για online περιήγηση. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Όλες οι γκαλερί φωτογραφιών και βίντεο στον ιστότοπο %site%, για online περιήγηση, η μία μετά την άλλη.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>«%media%», από την γκαλερί «%category%» του ιστότοπου %site%, για online προβολή.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

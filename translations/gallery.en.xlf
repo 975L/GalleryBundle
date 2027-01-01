@@ -144,7 +144,7 @@
             </trans-unit>
             <trans-unit id="nkC0lr6">
                 <source>description.guided_step_gallery_creation_done</source>
-                <target>It has nothing to publish: it is visible the moment it exists, and the view on site button opens it.</target>
+                <target>It has nothing to publish: it is visible the moment it exists, and the "view on site" button opens it.</target>
             </trans-unit>
             <trans-unit id="1CJpteY">
                 <source>description.guided_step_gallery_creation_files</source>

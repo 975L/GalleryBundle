@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="el" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Πλάτος του πασπαρτού γύρω από το αρχείο πολυμέσων που προβάλλεται: «none» (χωρίς πλαίσιο, σκέτη η φωτογραφία), «thin» (10 px, προεπιλογή) ή «wide» (25 px). Το χρώμα του είναι το χρώμα κειμένου του θέματος, λευκό σε σκούρα γκαλερί και μαύρο σε ανοιχτή. Ορίζεται χωριστά σε αυτή την ομάδα.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Πλήθος ημερολογιακών ημερών, μαζί με τη σημερινή, για τις οποίες η αυτόματη γκαλερί δείχνει τα πολυμέσα που προστέθηκαν. Αν δεν προστέθηκε τίποτα σε αυτό το διάστημα, δείχνει την τελευταία ημέρα με προσθήκη, οπότε δεν είναι ποτέ άδεια όσο υπάρχει έστω μία φωτογραφία. Αν είναι κενό ή κάτω από 1, η γκαλερί είναι κλειστή: δεν εφαρμόζεται καμία άλλη τιμή στη θέση του.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Μέγιστο πλήθος πολυμέσων που εμφανίζει η αυτόματη γκαλερί. Προστατεύει από την ημέρα που μπήκε μονομιάς ολόκληρη φωτοθήκη (μεταφορά, εισαγωγή), η οποία θα γέμιζε τη σελίδα με χιλιάδες μικρογραφίες. Πάνω από αυτό, εμφανίζονται μόνο τα πιο πρόσφατα. Αν είναι κενό ή κάτω από 1, η γκαλερί είναι κλειστή.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Διεύθυνση της σελίδας που λέει πώς μπορούν να χρησιμοποιηθούν οι φωτογραφίες του ιστότοπου και πώς ζητείται το δικαίωμα (το πρότυπο νομικού κειμένου «Άδεια χρήσης φωτογραφιών»): μια διαδρομή του ιστότοπου, όπως /pages/licence-photos, ή ένα πλήρες URL. Δημοσιεύεται στα δομημένα δεδομένα κάθε φωτογραφίας ως άδειά της («license») όταν η γκαλερί της διατηρεί όλα τα δικαιώματα, και ως σελίδα απόκτησης άδειας («acquireLicensePage») όταν η φωτογραφία δεν διατίθεται σε εκτύπωση: αυτό διαβάζει η Google για να δείξει το σήμα άδειας στις Εικόνες Google. Αν μείνει κενό, δεν δημοσιεύεται τίποτα, εκτός από την άδεια Creative Commons μιας γκαλερί που έχει επιλέξει μία.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Το κλειδί που δίνει το εργαστήριο και πιστοποιεί κάθε παραγγελία που στέλνεται. Δεν χρειάζεται με το «manual». Η συμπλήρωσή του δεν ανοίγει το κατάστημα: αυτό το κάνει το πλαίσιο «Πώληση εκτυπώσεων».</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Το κλειδί του δοκιμαστικού λογαριασμού, διαφορετικό από το κλειδί παραγωγής: στην Prodigi ο ίδιος λογαριασμός έχει και τα δύο, με ξεχωριστό μυστικό κλειδί για το καθένα. Αυτό χρησιμοποιείται όσο είναι επιλεγμένο το «Εργαστήριο σε δοκιμαστική λειτουργία». Τα δύο φυλάσσονται δίπλα δίπλα, χωρίς να χρειάζεται νέα επικόλληση για να περάσετε από το ένα στο άλλο.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Μια παραγγελία αριθμημένης εκτύπωσης περιμένει στο περιβάλλον διαχείρισης ώσπου να υπογράψετε το πιστοποιητικό της, και φεύγει για το εργαστήριο μόνο όταν αποδεσμευτεί. Αποεπιλέξτε το αν χειρίζεστε το πιστοποιητικό μόνοι σας: τότε η παραγγελία φεύγει όπως μια ανοιχτή έκδοση, και το email που σας θυμίζει να υπογράψετε έρχεται ούτως ή άλλως.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Ανοίγει το κατάστημα εκτυπώσεων: το κουμπί παραγγελίας εμφανίζεται κάτω από τις φωτογραφίες με την ένδειξη «Διατίθεται σε εκτύπωση», και οι πληρωμένες παραγγελίες φεύγουν για το εργαστήριο. Όσο δεν είναι επιλεγμένο, όλα τα άλλα μπορούν να ρυθμιστούν και να δοκιμαστούν χωρίς να φαίνεται τίποτα στο κοινό.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Όνομα του εργαστηρίου που τυπώνει: «prodigi» για εκτύπωση κατά παραγγελία, «manual» για να δίνετε εσείς τις παραγγελίες από το περιβάλλον διαχείρισης. Ένας ιστότοπος με δικό του πρόγραμμα οδήγησης γράφει εδώ το όνομά του.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Στέλνει τις παραγγελίες στο δοκιμαστικό περιβάλλον του εργαστηρίου: γίνονται δεκτές, τίποτα δεν τυπώνεται και τίποτα δεν χρεώνεται. Αποεπιλέξτε το την ημέρα του ανοίγματος και όχι νωρίτερα, αλλιώς κάθε δοκιμή είναι μια πραγματική πληρωμένη εκτύπωση.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Διαδρομή, από το public/, της εικόνας υπογραφής που μπαίνει στα αρχεία εκτύπωσης. Σχεδιάζεται ξανά στο μέγεθος της εκτύπωσης και δεν λαμβάνεται από την εικόνα του ιστού, που θα ήταν θολή σε μεγέθυνση. Αν μείνει κενό, οι εκτυπώσεις φεύγουν χωρίς υπογραφή.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Μέγιστο πλήθος φωτογραφιών που εμφανίζει η γκαλερί των εκτυπώσεων. Συγκεντρώνει τις φωτογραφίες με επιλεγμένο το «Διατίθεται σε εκτύπωση», σε όποια γκαλερί κι αν ανήκουν. Αν είναι κενό ή κάτω από 1, η γκαλερί είναι κλειστή.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Δείχνει μια καρδιά κάτω από τη φωτογραφία, που οι επισκέπτες πατούν για να πουν ότι τους αρέσει. Μία κίνηση, χωρίς βαθμολογία: η σελίδα δείχνει σε πόσα άτομα άρεσε</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Πρώτο τμήμα των δημόσιων URL της γκαλερί, π.χ. «gallery» για το /gallery/i-katigoria-mou. Η αλλαγή ισχύει αμέσως, αλλά τα παλιά URL οδηγούν σε σελίδα που δεν βρέθηκε: προβλέψτε μια ανακατεύθυνση αν έχουν ευρετηριαστεί. Αν μείνει κενό, εφαρμόζεται το πρόθεμα «gallery».</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: μια τυχαία φωτογραφία από όσες δεν έχουν αναρτηθεί ακόμη στα κοινωνικά δίκτυα. oldest: από την παλαιότερη στην πιο πρόσφατη.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Έτοιμο στιλ της γκαλερί, που εφαρμόζεται στο ευρετήριο, στις κατηγορίες και σε κάθε αρχείο πολυμέσων: «light» (σχεδόν λευκή σελίδα) ή «dark» (σχεδόν μαύρη σελίδα). Το στιλ ορίζει εκ νέου τα χρώματα του ιστότοπου μόνο για αυτές τις σελίδες (φόντο, κείμενο, τίτλοι, σύνδεσμοι, ακόμη και η γραμμή πλοήγησης και το υποσέλιδο) και υπερισχύει της σκούρας λειτουργίας του ιστότοπου. Αν μείνει κενό, η γκαλερί παίρνει τα χρώματα του ιστότοπου, όπως πριν.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Ανενεργό (προεπιλογή): η μικρογραφία γεμίζει το τετράγωνό της, περικομμένη στο κέντρο, πράγμα που κρύβει τις άκρες μιας μη τετράγωνης φωτογραφίας. Ενεργό: ολόκληρη η φωτογραφία χωρά στο τετράγωνο, και οι λωρίδες γύρω της παίρνουν το χρώμα του token --gallery-thumb-background. Το αρχείο της μικρογραφίας περιέχει ολόκληρη τη φωτογραφία και στις δύο περιπτώσεις, αλλάζει μόνο η εμφάνιση: η εναλλαγή είναι άμεση και δεν δημιουργεί ξανά κανένα αρχείο.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Χρώμα που καλύπτει τη σελίδα πίσω από την ανοιχτή εικόνα υψηλής ανάλυσης. Αν είναι κενό, εφαρμόζεται το rgba(0, 0, 0, 0.9). Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Φόντο του σήματος σε μια μικρογραφία που ανοίγει βίντεο. Αν είναι κενό, εφαρμόζεται το rgba(0, 0, 0, 0.55). Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Χρώμα του τριγώνου στο σήμα βίντεο. Αν είναι κενό, εφαρμόζεται το λευκό #fff. Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Χρώμα της διαδρομής πλοήγησης στην αρχή κάθε σελίδας της γκαλερί. Αν είναι κενό, εφαρμόζεται το color-mix(in srgb, var(--text) 60%, var(--background)). Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Χρώμα των συντελεστών και των δικαιωμάτων που εμφανίζονται κάτω από ένα αρχείο πολυμέσων. Αν είναι κενό, εφαρμόζεται το color-mix(in srgb, var(--text) 60%, var(--background)). Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Χρώμα του πασπαρτού γύρω από το αρχείο πολυμέσων που προβάλλεται. Το πλάτος του ορίζεται χωριστά σε αυτή την ομάδα. Αν είναι κενό, εφαρμόζεται το var(--text), το χρώμα κειμένου του θέματος: λευκό σε σκούρα γκαλερί και μαύρο σε ανοιχτή, αφού ένα πλαίσιο στο χρώμα του φόντου του δεν φαίνεται. Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Χρώμα στα βέλη «προηγούμενο» και «επόμενο» πάνω στο αρχείο πολυμέσων. Αν είναι κενό, εφαρμόζεται το λευκό #fff, επειδή τα βέλη βρίσκονται πάνω στη φωτογραφία και όχι στη σελίδα. Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Φόντο του κουμπιού στα βέλη «προηγούμενο» και «επόμενο». Αν είναι κενό, εφαρμόζεται το rgba(0, 0, 0, 0.55). Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Χρώμα του βέλους όταν περνά ο δείκτης από πάνω ή όταν έχει την εστίαση του πληκτρολογίου. Αν είναι κενό, εφαρμόζεται το var(--gallery-nav-color), το χρώμα των βελών. Ένα χρώμα CSS: δεκαεξαδικό με το # του (#ff0000), rgb() ή όνομα.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Πλαίσιο γύρω από τα πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Αυτόματη γκαλερί: πλήθος ημερών</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Αυτόματη γκαλερί: μέγιστο πλήθος πολυμέσων</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Γκαλερί: σελίδα με τους όρους χρήσης των φωτογραφιών</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Κλειδί API του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Δοκιμαστικό κλειδί API του εργαστηρίου</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Κράτηση των περιορισμένων εκδόσεων μέχρι την υπογραφή</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Πώληση εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Εργαστήριο</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Εργαστήριο σε δοκιμαστική λειτουργία</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Υπογραφή των εκτυπώσεων</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Γκαλερί των εκτυπώσεων: μέγιστο πλήθος φωτογραφιών</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>«Μου αρέσει» στα πολυμέσα</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Πρόθεμα των URL της γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Σειρά ανάρτησης των φωτογραφιών</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Στιλ της γκαλερί</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Μικρογραφίες με ολόκληρη τη φωτογραφία</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Γκαλερί: φόντο του lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Γκαλερί: φόντο του σήματος βίντεο</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Γκαλερί: χρώμα του σήματος βίντεο</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Γκαλερί: χρώμα της διαδρομής πλοήγησης</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Γκαλερί: χρώμα των συντελεστών</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Γκαλερί: χρώμα του πασπαρτού</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Γκαλερί: χρώμα των βελών</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Γκαλερί: φόντο των βελών</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Γκαλερί: χρώμα των βελών κάτω από τον δείκτη</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>A megjelenített médiafájlt keretező paszpartu szélessége: „none” (nincs keret, a fénykép közvetlenül a felületen), „thin” (10 px, alapértelmezett) vagy „wide” (25 px). A színe a téma szövegszíne: sötét galériában fehér, világos galériában fekete; ebben a csoportban külön állítható be.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Az automatikus galéria ennyi naptári nap hozzáadott médiafájljait mutatja, a mai napot is beleértve. Ha ebben az időszakban semmi sem került fel, a galéria a legutolsó olyan napra tér vissza, amikor volt új fájl, így sosem üres, amíg legalább egy fénykép létezik. Ha üres vagy 1-nél kisebb, a galéria zárva van: semmilyen más érték nem lép a helyére.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Az automatikus galériában megjelenő médiafájlok legnagyobb száma. Azokra a napokra véd, amikor egy teljes fotótár egyszerre kerül be – átköltözéskor, importáláskor –, és több ezer bélyegkép töltené meg az oldalt. E fölött csak a legújabbak láthatók. Ha üres vagy 1-nél kisebb, a galéria zárva van.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Annak az oldalnak a címe, amely leírja, hogyan használhatók fel a webhely fényképei, és hogyan kérhető hozzá engedély (az „A fényképek licence” jogi sablon); lehet a webhely egy útvonala, például /pages/licence-photos, vagy teljes URL-cím. Minden fénykép strukturált adataiban megjelenik: licencként („license”), ha a galériájában minden jog fenntartva, és a licenc megszerzésének oldalaként („acquireLicensePage”), ha a fénykép nem kapható nyomatként. Ezt olvassa a Google, amikor a „Licencelhető” jelvényt megjeleníti a Google Képekben. Ha üres, semmi sem jelenik meg, kivéve a Creative Commons licencet azoknál a galériáknál, amelyekhez ilyet választottak.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>A fotólabor által adott kulcs, amely minden elküldött rendelést hitelesít. A „manual” beállításhoz nem szükséges. A megadása nem nyitja meg a boltot: arra a „Nyomatok értékesítése” jelölőnégyzet szolgál.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>A tesztfiók kulcsa, amely nem azonos az éles fiókéval: a Prodiginél egyazon fiókhoz mindkettő tartozik, külön titkos kulccsal. Amíg a „Fotólabor tesztüzemmódban” be van jelölve, a rendszer ezt használja – a kettő egymás mellett megőrizhető, így váltáskor nem kell újra beillesztenie a titkos kulcsot.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>A számozott nyomatra szóló rendelés az adminisztrációs felületen vár, amíg alá nem írja az igazolást, és csak a továbbengedése után jut el a fotólaborhoz. Törölje a jelölést, ha az igazolást külön intézi: a rendelés ekkor úgy indul el, mint egy nyitott kiadás, az aláírásra emlékeztető e-mailt pedig így is megkapja.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Megnyitja a nyomatok boltját: a rendelés gombja megjelenik a „Nyomatként megvásárolható” jelölésű fényképek alatt, a kifizetett rendelések pedig eljutnak a fotólaborhoz. Amíg nincs bejelölve, minden más beállítható és kipróbálható anélkül, hogy a nyilvánosság bármit látna belőle.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>A nyomtatást végző fotólabor neve – „prodigi” az igény szerinti nyomtatáshoz, „manual”, ha Ön adja le a rendeléseket az adminisztrációs felületről. Ha a webhelynek saját illesztőprogramja van, annak a nevét kell itt megadni.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>A fotólabor tesztkörnyezetébe küldi a rendeléseket: a labor elfogadja őket, de semmi sem készül el, és semmit sem számláz ki. A jelölést a megnyitás napján törölje, ne korábban – különben minden próba valódi, kifizetett nyomat lesz.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>A nyomtatási fájlokra kerülő aláíráskép útvonala a public/ mappától számítva. Az aláírás a nyomat méretében készül el újra, nem a webes képről kerül át, amely nagyítva életlen lenne. Ha üres, a nyomatok aláírás nélkül készülnek.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>A nyomatok galériájában megjelenő fényképek legnagyobb száma. Ez a galéria a „Nyomatként megvásárolható” jelölésű fényképeket gyűjti össze, bármelyik galériában vannak is. Ha üres vagy 1-nél kisebb, a galéria zárva van.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Szívet jelenít meg a fénykép alatt, amelyre a látogatók kattintva jelezhetik, hogy tetszik nekik. Egyetlen mozdulat, pontszám nélkül: az oldal azt mutatja, hány embernek tetszett</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>A galéria nyilvános URL-címeinek első szakasza, pl. „gallery” a /gallery/ma-categorie címhez. A módosítás azonnal érvényes, de a régi URL-címek ezután nem található oldalra vezetnek: ha a keresők már indexelték őket, állítson be átirányítást. Ha üres, a „gallery” előtag érvényes.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: véletlenszerűen kiválasztott fénykép a közösségi oldalakon még közzé nem tettek közül. oldest: a legrégebbitől a legújabbig.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>A galéria kész stílusa, amely a galériák listájára, a kategóriákra és minden médiafájlra érvényes: „light” (törtfehér oldal) vagy „dark” (majdnem fekete oldal). A stílus csak ezeken az oldalakon írja felül a webhely színeit – a háttér, a szöveg, a címek, a linkek, a navigációs sáv és a lábléc színét is –, és elsőbbséget élvez a webhely sötét módjával szemben. Ha üres, a galéria a webhely színeit használja, ahogyan eddig.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Kikapcsolva (alapértelmezett): a bélyegkép kitölti a négyzetét, középre vágva, így a nem négyzetes fényképek széle nem látszik. Bekapcsolva: a teljes fénykép belefér a négyzetbe, a körülötte maradó sávok pedig a --gallery-thumb-background token színét kapják. A bélyegkép fájlja mindkét esetben a teljes fényképet tartalmazza, csak a megjelenítés változik: a váltás azonnali, és semmit sem kell újra létrehozni.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Az oldalt elfedő szín a megnyitott nagy felbontású kép mögött. Ha üres, rgba(0, 0, 0, 0.9) érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>A videólejátszót nyitó bélyegképeket jelölő jelvény háttere. Ha üres, rgba(0, 0, 0, 0.55) érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>A videójelvény háromszögének színe. Ha üres, a fehér #fff érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>A galéria oldalainak tetején látható navigációs útvonal színe. Ha üres, color-mix(in srgb, var(--text) 60%, var(--background)) érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>A médiafájl alatt megjelenő készítők és fenntartott jogok színe. Ha üres, color-mix(in srgb, var(--text) 60%, var(--background)) érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>A megjelenített médiafájlt keretező paszpartu színe; a szélessége ebben a csoportban külön állítható be. Ha üres, var(--text), a téma szövegszíne érvényes: sötét galériában fehér, világos galériában fekete, mert a háttérrel azonos színű keret nem látszana. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>A médiafájlon elhelyezett előző/következő nyilak színe. Ha üres, a fehér #fff érvényes, mivel a nyilak a fényképen vannak, nem az oldalon. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Az előző/következő nyilak gombjának háttere. Ha üres, rgba(0, 0, 0, 0.55) érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>A nyilak színe rámutatáskor és billentyűzetes fókusz esetén. Ha üres, var(--gallery-nav-color), a nyilak színe érvényes. CSS-szín: hexadecimális, # jellel (#ff0000), rgb() vagy név.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Keret a médiafájlok körül</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatikus galéria: napok száma</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatikus galéria: médiafájlok legnagyobb száma</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galéria: a fényképek felhasználási feltételeinek oldala</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>A fotólabor API-kulcsa</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>A fotólabor teszt-API-kulcsa</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Limitált kiadások visszatartása az aláírásig</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Nyomatok értékesítése</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Fotólabor</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Fotólabor tesztüzemmódban</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>A nyomatok aláírása</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Nyomatok galériája: fényképek legnagyobb száma</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Médiafájlok kedvelése</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>A galéria URL-előtagja</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>A fényképek közzétételi sorrendje</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>A galéria stílusa</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Teljes fényképet mutató bélyegképek</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galéria: a lightbox háttere</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galéria: a videójelvény háttere</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galéria: a videójelvény színe</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galéria: a navigációs útvonal színe</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galéria: a készítők színe</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galéria: a paszpartu színe</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galéria: a nyilak színe</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galéria: a nyilak háttere</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galéria: a nyilak színe rámutatáskor</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

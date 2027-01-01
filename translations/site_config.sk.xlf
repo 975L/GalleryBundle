@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sk" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Šírka pasparty okolo zobrazeného média: "none" (bez rámu, samotná fotografia), "thin" (10 px, predvolené) alebo "wide" (25 px). Jej farbou je farba textu motívu, biela v tmavej galérii a čierna vo svetlej; nastavuje sa samostatne v tejto skupine.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Počet kalendárnych dní vrátane dneška, za ktoré automatická galéria zobrazuje pridané médiá. Ak sa za toto obdobie nič nepridalo, vráti sa k poslednému dňu, keď niečo pribudlo, takže nie je nikdy prázdna, kým existuje aspoň jedna fotografia. Ak je pole prázdne alebo je hodnota menšia ako 1, galéria je zatvorená: nenahradí sa žiadnou inou hodnotou.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Najvyšší počet médií, ktoré automatická galéria zobrazí. Chráni pred dňom, keď pribudla celá zbierka fotografií naraz – pri prevode alebo importe – a stránku by inak zaplnili tisíce miniatúr. Nad tento počet sa zobrazia len najnovšie. Ak je pole prázdne alebo je hodnota menšia ako 1, galéria je zatvorená.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adresa stránky, ktorá hovorí, ako možno fotografie z webu používať a ako o to požiadať (šablóna právneho textu „Licencia fotografií“): cesta na webe ako /pages/licence-photos alebo úplná URL. V štruktúrovaných údajoch každej fotografie sa uvádza ako jej licencia ("license"), ak si galéria ponecháva všetky práva vyhradené, a ako stránka na získanie licencie ("acquireLicensePage"), ak sa fotografia neponúka ako výtlačok: práve to číta Google, keď v Google Images zobrazuje odznak „Licencovateľné“. Ak je pole prázdne, nezverejní sa nič okrem licencie Creative Commons pri galérii, ktorá si ju zvolila.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Kľúč od fotolabu, ktorým sa overuje každá odoslaná objednávka. Pri voľbe „manual“ nie je potrebný. Jeho vyplnením sa obchod neotvorí: na to slúži políčko „Predaj výtlačkov“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Kľúč testovacieho účtu, odlišný od produkčného: v Prodigi má jeden účet oba, každý s iným tajným kľúčom. Používa sa, kým je začiarknuté „Fotolab v testovacom režime“ – oba sa uchovávajú vedľa seba, takže pri prepínaní netreba kľúč znova vkladať.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Objednávka číslovaného výtlačku čaká v administrácii, kým nepodpíšete jeho certifikát, a do fotolabu odíde až po uvoľnení. Zrušte začiarknutie, ak si certifikát vybavujete sami: objednávka potom odíde ako pri otvorenej edícii a e-mail s pripomienkou podpisu dostanete aj tak.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Otvorí predaj výtlačkov: pod fotografiami označenými „Dostupné ako výtlačok“ sa objaví tlačidlo na objednanie a zaplatené objednávky odchádzajú do fotolabu. Kým políčko nie je začiarknuté, všetko ostatné možno nastaviť a otestovať bez toho, aby verejnosť niečo videla.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Názov fotolabu, ktorý tlačí – „prodigi“ pre tlač na požiadanie, „manual“, ak objednávky zadávate sami z administrácie. Web s vlastným ovládačom sem uvedie jeho názov.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Odosiela objednávky do testovacieho prostredia fotolabu: prijmú sa, ale nič sa nevytlačí a nič sa neúčtuje. Začiarknutie zrušte v deň spustenia, nie skôr – inak je každý pokus skutočný zaplatený výtlačok.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Cesta od public/ k obrázku podpisu, ktorý sa vkladá do tlačových súborov. Podpis sa vytvára nanovo vo veľkosti výtlačku a nepreberá sa z obrázka na webe, ktorý by bol po zväčšení rozmazaný. Ak je pole prázdne, výtlačky sú bez podpisu.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Najvyšší počet fotografií, ktoré zobrazí galéria výtlačkov. Zhromažďuje fotografie označené „Dostupné ako výtlačok“ bez ohľadu na ich galériu. Ak je pole prázdne alebo je hodnota menšia ako 1, galéria je zatvorená.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Pod fotografiou zobrazí srdce, na ktoré návštevníci kliknú, ak sa im páči. Jediné gesto, žiadne hodnotenie: stránka uvádza, koľkým ľuďom sa páčila</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Prvá časť verejných URL galérie, napr. "gallery" pre /gallery/ma-categorie. Zmena platí okamžite, ale staré URL potom vrátia stránku s chybou 404: ak sú indexované, pripravte presmerovanie. Ak je pole prázdne, použije sa predpona "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: fotografia vybraná náhodne spomedzi tých, ktoré ešte neboli zverejnené na sieťach. oldest: od najstaršej po najnovšiu.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Hotový štýl galérie, ktorý sa použije na index, kategórie aj každé médium: "light" (lomená biela stránka) alebo "dark" (takmer čierna stránka). Štýl mení farby webu len na týchto stránkach – vrátane pozadia, textu, nadpisov, odkazov, navigačného panela a päty – a má prednosť pred tmavým režimom webu. Ak je pole prázdne, galéria preberá farby webu ako predtým.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Vypnuté (predvolené): miniatúra vyplní svoj štvorec a oreže sa na stred, čím sa skryjú okraje fotografie, ktorá nie je štvorcová. Zapnuté: do štvorca sa zmestí celá fotografia a pruhy okolo nej prevezmú farbu tokenu --gallery-thumb-background. Súbor miniatúry obsahuje v oboch prípadoch celú fotografiu, mení sa len zobrazenie: prepnutie je okamžité a nič sa nevytvára nanovo.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Farba, ktorá zahalí stránku za otvoreným obrázkom vo vysokom rozlíšení. Prázdne: použije sa rgba(0, 0, 0, 0.9). Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Pozadie odznaku na miniatúre, ktorá otvára prehrávač videa. Prázdne: použije sa rgba(0, 0, 0, 0.55). Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Farba trojuholníka v odznaku videa. Prázdne: použije sa biela #fff. Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Farba navigačnej cesty na začiatku každej stránky galérie. Prázdne: použije sa color-mix(in srgb, var(--text) 60%, var(--background)). Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Farba mien autorov a vyhradených práv pod médiom. Prázdne: použije sa color-mix(in srgb, var(--text) 60%, var(--background)). Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Farba pasparty okolo zobrazeného média; jej šírka sa nastavuje samostatne v tejto skupine. Prázdne: použije sa var(--text), teda farba textu motívu, biela v tmavej galérii a čierna vo svetlej, pretože rám vo farbe pozadia by nebolo vidieť. Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Farba šípok na predchádzajúce a nasledujúce médium. Prázdne: použije sa biela #fff, pretože šípky ležia na fotografii, nie na stránke. Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Pozadie tlačidiel so šípkami na predchádzajúce a nasledujúce médium. Prázdne: použije sa rgba(0, 0, 0, 0.55). Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Farba šípky pri prejdení myšou a pri výbere klávesnicou. Prázdne: použije sa var(--gallery-nav-color), farba šípok. Farba CSS: hexadecimálny zápis so znakom # (#ff0000), rgb() alebo názov.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Rám okolo médií</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatická galéria: počet dní</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatická galéria: najvyšší počet médií</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galéria: stránka s podmienkami používania fotografií</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Kľúč API fotolabu</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Testovací kľúč API fotolabu</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Pozdržať limitované edície až do podpisu</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Predaj výtlačkov</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Fotolab</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Fotolab v testovacom režime</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Podpis na výtlačkoch</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galéria výtlačkov: najvyšší počet fotografií</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Páči sa mi to pri médiách</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Predpona URL galérie</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Poradie zverejňovania fotografií</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Štýl galérie</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniatúry s celou fotografiou</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galéria: pozadie lightboxu</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galéria: pozadie odznaku videa</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galéria: farba odznaku videa</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galéria: farba navigačnej cesty</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galéria: farba mien autorov</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galéria: farba pasparty</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galéria: farba šípok</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galéria: pozadie šípok</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galéria: farba šípok pri prejdení myšou</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

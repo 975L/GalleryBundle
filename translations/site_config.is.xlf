@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Breidd kartonsins utan um miðil sem er opinn: "none" (enginn rammi, aðeins myndin), "thin" (10 px, sjálfgefið) eða "wide" (25 px). Liturinn er leturlitur þemans, hvítur í dökku safni og svartur í ljósu safni; hann er stilltur sérstaklega í þessum hópi.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Fjöldi almanaksdaga, að deginum í dag meðtöldum, sem sjálfvirka safnið sýnir nýja miðla fyrir. Ef engu var bætt við á tímabilinu sýnir það síðasta daginn þegar einhverju var bætt við, þannig að það er aldrei tómt á meðan ein mynd er til. Ef reiturinn er tómur eða undir 1 er safnið lokað: ekkert annað gildi er notað í staðinn.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Hámarksfjöldi miðla sem sjálfvirka safnið sýnir. Hann er vörn fyrir daginn þegar heilt ljósmyndasafn kemur inn í einu – við yfirfærslu eða innflutning – og myndi annars fylla síðuna af þúsundum smámynda. Umfram það eru aðeins þeir nýjustu sýndir. Ef reiturinn er tómur eða undir 1 er safnið lokað.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Slóð síðunnar sem segir hvernig nota má ljósmyndir vefsins og hvernig sótt er um leyfi (lagalega sniðmátið „Notkunarleyfi ljósmynda“), annaðhvort slóð innan vefsins eins og /pages/licence-photos eða full vefslóð. Hún er birt í skipulögðum gögnum hverrar myndar sem leyfi hennar ("license") þegar safnið áskilur sér allan rétt, og sem síða þar sem fá má leyfi ("acquireLicensePage") þegar myndin er ekki í boði sem prent: þetta les Google til að sýna leyfismerkið í Google-myndaleit. Ef reiturinn er tómur er ekkert birt, nema Creative Commons-leyfi safns sem hefur valið slíkt.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Lykill frá prentstofunni sem auðkennir hverja senda pöntun. Óþarfur með „manual“. Verslunin opnast ekki þótt hann sé fylltur út: það gerir gátreiturinn „Sala á prentum“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Lykill prufuaðgangsins, annar en sá sem notaður er í raunumhverfi: hjá Prodigi er hvort tveggja í sama aðgangi, með sínum leynilykli hvort. Þessi er notaður á meðan hakað er við „Prentstofa í prófunarham“ – báðir eru geymdir hlið við hlið svo að ekki þarf að líma lykil inn aftur til að skipta á milli.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Pöntun á númeruðu prenti bíður í umsjónarkerfinu þar til þú hefur undirritað vottorð hennar og fer ekki til prentstofunnar fyrr en þú sendir hana áfram. Taktu hakið af ef þú sérð um vottorðið á annan hátt: þá fer pöntunin eins og úr ótakmörkuðu upplagi og þú færð samt tölvupóstinn sem minnir þig á að undirrita.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Opnar prentverslunina: pöntunarhnappurinn birtist undir ljósmyndum sem merktar eru „Til sölu sem prent“ og greiddar pantanir fara til prentstofunnar. Á meðan ekki er hakað við þetta er hægt að stilla og prófa allt annað án þess að almenningur sjái neitt.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Nafn prentstofunnar – „prodigi“ fyrir prentun eftir pöntun, „manual“ til að panta handvirkt úr umsjónarkerfinu. Vefur sem er með eigin rekil setur nafn hans hér.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Sendir pantanirnar í prófunarumhverfi prentstofunnar: þær eru samþykktar, ekkert er prentað og ekkert gjaldfært. Taktu hakið af á opnunardaginn og ekki fyrr – annars er hver prófun raunverulegt prent sem greitt er fyrir.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Slóð, frá public/, að undirskriftarmyndinni sem sett er á prentskrárnar. Hún er teiknuð upp í stærð prentsins en ekki tekin af vefmyndinni, sem yrði óskýr í stækkun. Ef reiturinn er tómur fara prentin án undirskriftar.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Hámarksfjöldi mynda sem prentasafnið sýnir. Þar safnast saman myndirnar sem merktar eru „Til sölu sem prent“, sama í hvaða safni þær eru. Ef reiturinn er tómur eða undir 1 er safnið lokað.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Sýnir hjarta undir mynd sem gestir smella á til að segja að þeim líki hún. Einn smellur, engin einkunn: síðan sýnir hversu mörgum hefur líkað myndin</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Fyrsti hluti opinna vefslóða myndasafnsins, t.d. "gallery" fyrir /gallery/ma-categorie. Breytingin tekur strax gildi en gömlu vefslóðirnar skila síðu sem finnst ekki: settu upp endurbeiningu ef þær eru skráðar í leitarvélum. Ef reiturinn er tómur er forskeytið "gallery" notað.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: mynd valin af handahófi úr þeim sem ekki hafa enn verið birtar á samfélagsmiðlum. oldest: frá þeirri elstu til þeirrar nýjustu.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Tilbúinn stíll fyrir myndasafnið, notaður á yfirlitið, flokkana og hvern miðil: "light" (beinhvít síða) eða "dark" (næstum svört síða). Stíllinn skilgreinir liti vefsins upp á nýtt fyrir þessar síður eingöngu – bakgrunn, texta, fyrirsagnir, tengla, leiðsagnarstiku og síðufót – og gengur fyrir dökku útliti vefsins. Ef reiturinn er tómur notar safnið liti vefsins eins og áður.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Slökkt (sjálfgefið): smámyndin fyllir ferninginn, skorin um miðjuna, og því sjást ekki brúnir myndar sem er ekki ferningslaga. Kveikt: öll myndin kemst fyrir í ferningnum og rendurnar í kring fá lit breytunnar --gallery-thumb-background. Smámyndaskráin inniheldur alla myndina í báðum tilvikum, aðeins birtingin breytist: skiptin taka strax gildi og ekkert er búið til upp á nýtt.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Liturinn sem hylur síðuna á bak við opna háupplausnarmynd. Tómt: rgba(0, 0, 0, 0.9) er notað. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Bakgrunnur merkisins á smámynd sem opnar myndbandsspilara. Tómt: rgba(0, 0, 0, 0.55) er notað. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Litur þríhyrningsins í myndbandsmerkinu. Tómt: hvítur #fff er notaður. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Litur brauðmolaslóðarinnar efst á hverri síðu myndasafnsins. Tómt: color-mix(in srgb, var(--text) 60%, var(--background)) er notað. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Litur höfundarupplýsinga og áskilinna réttinda undir miðli. Tómt: color-mix(in srgb, var(--text) 60%, var(--background)) er notað. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Litur kartonsins utan um opinn miðil, en breidd þess er stillt sérstaklega í þessum hópi. Tómt: var(--text), leturlitur þemans, er notaður, hvítur í dökku safni og svartur í ljósu, því rammi í sama lit og bakgrunnurinn sést ekki. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Litur örvanna fyrir fyrri/næsta sem liggja ofan á miðlinum. Tómt: hvítur #fff er notaður, þar sem örvarnar eru á myndinni en ekki á síðunni. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Bakgrunnur hnappanna með örvunum fyrir fyrri/næsta. Tómt: rgba(0, 0, 0, 0.55) er notað. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Litur örvarinnar þegar bendill er yfir henni eða hún er valin með lyklaborði. Tómt: var(--gallery-nav-color), litur örvanna, er notaður. CSS-litur: sextándakóði með # (#ff0000), rgb() eða litarheiti.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Rammi utan um miðla</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Sjálfvirkt safn: fjöldi daga</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Sjálfvirkt safn: hámarksfjöldi miðla</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Myndasafn: síða með notkunarskilmálum ljósmynda</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API-lykill prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>API-prófunarlykill prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Halda takmörkuðum upplögum eftir fram að undirritun</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Sala á prentum</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Prentstofa</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Prentstofa í prófunarham</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Undirskrift á prentum</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Prentasafn: hámarksfjöldi mynda</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Líkar við á miðlum</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Forskeyti vefslóða myndasafnsins</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Birtingarröð mynda</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stíll myndasafnsins</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Smámyndir sem sýna alla myndina</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Myndasafn: bakgrunnur stækkaðrar myndar</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Myndasafn: bakgrunnur myndbandsmerkis</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Myndasafn: litur myndbandsmerkis</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Myndasafn: litur brauðmolaslóðar</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Myndasafn: litur höfundarupplýsinga</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Myndasafn: litur kartons</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Myndasafn: litur örva</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Myndasafn: bakgrunnur örva</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Myndasafn: litur örva undir bendli</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

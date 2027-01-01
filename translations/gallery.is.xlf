@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="is" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Setja höfund á myndirnar</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Beita felun</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Setja í sölu</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Merkja allan rétt áskilinn</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Sækja í hárri upplausn</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Sækja frumskrárnar</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Flytja út valið</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Flytja inn vörulista prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Færa</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Færa valið</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Vottorð</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Senda til prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Endurheimta</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Endurheimta valið</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Velja</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Velja allt</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Þýða</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Ruslafata</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Færa valið í ruslafötu</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Skoða á vefnum</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Myndasafninu „%title%“ verður eytt endanlega, ásamt miðlunarskrám þess og öllum skrám þeirra. Ekki er hægt að afturkalla þessa aðgerð. Viltu halda áfram?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Ef slóðarheitinu er breytt breytist opinber vefslóð miðlunarskrárinnar og endurbeining verður sett upp sjálfkrafa. Viltu halda áfram?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Ef titlinum er breytt breytist vefslóð flokksins (slóðarheitið) og endurbeining verður sett upp sjálfkrafa. Viltu halda áfram?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Myndasafn er flokkur með miðlunarskrám: gefðu því nafn, settu myndirnar þínar í það og þá er það komið á vefinn.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Eitt myndasafn á enga mynd sjálft: það safnar saman því sem hin voru að fá.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Fara yfir allar ljósmyndir vefsins á einum skjá: þær sem eru til sölu, þær sem eru faldar og þær sem gestum hefur líkað við.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Myndatexti, höfundur myndar og myndbandið sem miðlunarskrá getur opnast á.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Raðaðu miðlunarskránum, veldu þá sem stendur fyrir myndasafnið og breyttu mörgum í einu.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Valdar myndir fara í annað myndasafn með skrám sínum og síður þeirra beina áfram á nýja staðinn.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Vefurinn afhendir frumskrárnar í einni safnskrá og heldur sérstaka ruslafötu fyrir myndirnar.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Lesa pöntun, prenta vottorð hennar og senda hana til prentstofunnar.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Prentsniðin, verð þeirra og það sem þarf að haka við til að mynd sé seld.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Velja í hvaða röð myndirnar fara á samfélagsmiðlana.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Sama myndasafn á öðru tungumáli: titill þess og samantekt tilheyra því og hver miðlunarskrá er þýdd á sínum eigin skjá.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Þegar myndasafni er eytt er það aðeins tekið af vefnum: allt sem það geymir bíður í ruslafötunni.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Ekkert þarf að birta: myndasafnið sést um leið og það er til og hnappurinn „skoða á vefnum“ opnar það.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Margar skrár í einu og hver þeirra verður að miðlunarskrá í myndasafninu – stærðirnar sem eru gefnar upp eru þær sem þjónninn tekur við.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Það sem gestir mega gera við myndirnar. Ef þú ert í vafa skaltu halda „Allur réttur áskilinn“: alltaf er hægt að opna síðar en aldrei að snúa til baka.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Eyðublaðið fyrir nýtt myndasafn tekur líka við fyrstu rununni af miðlunarskrám: safnið er búið til og fyllt í einu.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Öll myndasöfn vefsins eru talin upp hér, í birtingarröð.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Titillinn er það sem vefurinn birtir og vefslóð myndasafnsins er búin til úr honum.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Hver miðlunarskrá í rununni fær þetta nafn, með númeri – hverri þeirra er síðan hægt að breyta, einni af annarri.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Miðlunarskrárnar sem bættust við síðustu daga, úr öllum myndasöfnum, og hver smámynd nefnir safnið sem hún tilheyrir í raun.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Tvær stillingar í hópi myndasafnsins ráða þessu: hve marga daga aftur það nær og hve margar myndir það sýnir mest. Ef ekkert er á tímabilinu notar það síðasta daginn þegar eitthvað bættist við.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Þar er hvorki hægt að hlaða upp, endurraða né velja forsíðumynd: það á ekkert sjálft til að raða.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>„Nýjustu viðbætur“ er eitt þeirra, búið til af vefnum þegar listinn er birtur í fyrsta sinn – það er myndasafn eins og hin sem hægt er að endurnefna og færa til.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Höfundur, réttindi, niðurhal og færsla í ruslafötu virka á myndirnar sem hakað er við, þar sem þær eru – þannig er hægt að skrá höfund á heilan dag af upphleðslum í einu.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Undir hverri smámynd: falin, til sölu, stærð upplagsins, fjöldi gesta sem hefur líkað við hana og hvort samfélagsmiðill hefur tekið hana frá eða birt hana. Nóg til að flokka án þess að opna eina einustu ljósmynd.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Smámynd opnar ljósmyndina til að breyta henni. Röð myndanna og valið eru áfram á skjá myndasafnsins sem á þær.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Eftir myndasafni, sölu, felun og áskildum rétti. Þannig sést í einu vetfangi hvað kaupendum stendur til boða.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>Í vinstri dálkinum, undir „Myndasafn“. Þar eru allar ljósmyndir vefsins á einum stað, úr öllum myndasöfnum.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Leitin nær til titla, myndatexta og höfunda mynda – ekki skráarheita, sem enginn slær inn til að finna mynd.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Ef flokknum er breytt hér færist aðeins þessi mynd og skrár hennar fylgja með – heilt val er fært á skjá myndasafnsins („Flytja myndir í annað safn“).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Birtist með miðlunarskránni á vefnum – hægt er að skrá sama gildi á heilt val úr myndasafninu.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Vefslóð miðlunarskrárinnar er aðeins hægt að breyta á bak við hengilásinn og sú gamla beinir áfram á þá nýju.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Miðlunarskrár þess eru taldar upp undir eyðublaði þess.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Miðlunarskrá er alltaf opnuð úr myndasafninu sem geymir hana.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Hún opnar eina skjáinn sem miðlunarskrá hefur – þegar þú vistar hann ferðu aftur hingað.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Hann birtist undir miðlunarskránni og skjálesari les hann upp í stað hennar; engin vefslóð breytist þó að honum sé breytt.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Límdu vefslóð síðunnar þar sem þú horfðir á myndbandið, miðillinn er lesinn sjálfkrafa úr henni; í reitinn fyrir neðan er hins vegar hægt að hlaða upp eintaki fyrir vefinn sjálfan.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Miðlunarskráin sem stendur fyrir myndasafnið alls staðar þar sem það birtist – ef engin er valin er ein tekin af handahófi í hvert sinn.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Röðin og forsíðumyndin vistast jafnóðum; aðeins reitir myndasafnsins sjálfs þurfa vistunarhnappinn.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Miðlunarskrár þess eru taldar upp undir eyðublaði þess og þar fer allt fram sem á eftir kemur.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Myndasafnið sem á að raða er eitt þeirra – ekki „Nýjustu viðbætur“, sem á enga mynd sjálft og raðar engu.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Hakaðu við miðlunarskrárnar og skráðu síðan sama höfund á þær allar, merktu allan rétt áskilinn, sæktu þær í hárri upplausn eða sem frumskrár eða færðu þær í ruslafötu í einu.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Dragðu miðlunarskrá á handfanginu: nýja röðin vistast um leið og þú sleppir henni, án þess að neitt þurfi að staðfesta.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Ein runa í einu, alltaf úr myndasafninu sem geymir skrárnar – miðlunarskrá er aldrei búin til ein og sér.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Gamla síða hverrar myndar beinir áfram á nýju vefslóðina, myndasafnið sem hún fór úr lokar skarðinu í röðinni og forsíðumyndin losnar ef hún var ein af þeim.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Miðlar þess eru taldir upp undir eyðublaði þess og þaðan eru þeir fluttir.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Skrárnar fylgja með í eigin möppu viðtökusafnsins og myndirnar raðast aftan við það sem þar er fyrir.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Byrjaðu í safninu sem geymir myndirnar sem á að flytja, ekki í því sem tekur við þeim.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Nokkrar myndir eða allt safnið – þær flytjast í sömu röð og þær birtast í myndatöflunni.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Öll söfn sem eiga sínar eigin myndir eru í boði, nema það sem þú ert að skoða og „Nýjustu viðbætur“, sem á engar. Síðasta færslan býr til nýtt safn: beðið er um nafn þess rétt við hliðina.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Ef reiturinn er tómur halda myndirnar fyrri titlum; ef hann er fylltur út eru þær númeraðar áfram þaðan sem viðtökusafnið endar – „Bílar 12“ verður þá „Volvo 3“.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Ein zip-skrá fyrir valið: háupplausnarmyndirnar sem vefurinn geymir, eða frumskrárnar eins og þær voru sendar inn ef safnið er stillt á að varðveita þær. Vali sem fer yfir 1 GB er hafnað og stærð þess gefin upp.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Miðlunarskrár þess eru taldar upp undir eyðublaði þess.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Skrárnar eru sóttar í safnið sem geymir þær.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Allt safnið í einu, eða aðeins þær fáu myndir sem þú leitar að.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Hvert safn hefur sína eigin ruslafötu, undir eyðublaðinu um leið og mynd er sett þangað: þar er hægt að sækja sömu skrár og „Endurheimta“ skilar myndunum aftur í safnið, aftan við hinar.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Eitt blað fyrir hvert númerað eintak, aðeins í boði þegar pöntun er úr takmörkuðu upplagi.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Eintökin, prentstofan, tilvísun hennar og hennar eigin orð ef hún hafnar pöntuninni.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Eftir það breytist staðan af sjálfu sér, allt fram að sendingu.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Skráðar af greiðslusíðunni og prentstofunni: litur stöðunnar segir til um hvað bíður þín enn.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Aðeins í boði þegar pöntun bíður þín, einnig þegar henni hefur verið hafnað.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Nú þarf bara að haka við „Til sölu sem prent“ við myndirnar sem þú selur og opna síðan söluna: á meðan slökkt er á „Sala á prentum“ minnir viðvörunin efst á þessum skjáum á það.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Hvert snið er stillt á sinni eigin síðu.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Ef prentstofan þín birtir vöruúrval sitt sækir þessi hnappur það allt í einu. Annars býrðu sniðin til handvirkt.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Það sem verslunin býður: stærð, pappír og verð. Ekkert selst á meðan þessi listi er tómur.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Verðið sem viðskiptavinurinn greiðir, með verði prentstofunnar og þinni álagningu.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Óbirt snið er hvergi í boði.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Þyngd prentsins í umbúðum, í grömmum, til að reikna sendingarkostnað.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Miðlarnir og tíðnin eru stillt hjá samfélagsmiðlunum. Myndalistinn sýnir síðan hvaða myndir eru fráteknar eða þegar birtar.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Breytingahnappurinn, aftast í línunni.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Meðal stillinga myndasafnsins: í hvaða röð ljósmyndirnar eru birtar.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: af handahófi úr þeim myndum sem ekki hafa enn verið birtar. oldest: frá þeirri elstu til þeirrar nýjustu.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Hnappurinn opnar safnið beint á fyrsta tungumálinu sem á að þýða á. Hann sést aðeins ef vefurinn er á fleiri en einu tungumáli.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Opnaðu síðu safnsins á slóð þessa tungumáls: þar kemur þýddi titillinn í stað þess upprunalega.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Fliparnir skipta á milli tungumála, það fyrsta er tungumálið sem safnið var skrifað á.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Þýðing hefst í listanum yfir myndasöfn.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Samantektin sem deilt er á samfélagsmiðlum birtist sem tillaga innan hornklofa og Donovan getur umorðað hana undir reitnum.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Titillinn í hornklofum er á tungumálinu sem skrifað er á: hann birtist á meðan ekkert hefur verið slegið inn.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>„Færa í ruslafötu“ biður um staðfestingu og færir safnið svo í ruslafötuna: miðlar þess, skrár og slóð varðveitast og aðeins síða þess svarar eftir það að hún sé ekki lengur til. Hakaðu við nokkur söfn til að færa þau þangað saman.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Hinn hnappurinn í ruslafötunni eyðir safni fyrir fullt og allt og er aðeins fyrir kerfisstjóra: hann er sá eini sem fjarlægir skrárnar af þjóninum. Hakaðu við nokkur söfn til að tæma ruslafötuna í einu lagi.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Söfnin sem vefurinn sýnir núna.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Það fer aftur á sinn stað, með miðlum sínum og staðsetningu, og slóðin svarar á ný.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Hnappurinn fyrir ofan listann skiptir á milli safna sem eru á vefnum og þeirra sem hafa verið tekin til hliðar – sami skjárinn, séður frá hinni hliðinni.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Pöntun á listprenti var að greiðast: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Prentaðu vottorðin af skjánum með prentpöntunum, undirritaðu þau, settu þau í póst og sendu pöntunina síðan áfram til prentstofunnar.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Upprunavottorðið, undirritað og númerað í höndunum, berst þér sérstaklega í pósti.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Prentið þitt er númer %numbers% í upplaginu.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Sannreyna vottorðið</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Prentstofan hætti við prentpöntun %number% og hún verður ekki prentuð.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Hætt var við prentpöntun</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Viðskiptavinurinn hefur greitt og fær ekkert: endurgreiddu honum eða láttu prenta sömu prent annars staðar.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Listprent til undirritunar</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Númeraða prentið þitt</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Taktu prentið upp á sléttum fleti og haltu um brúnirnar: listprentpappír þolir hvorki brot né fingraför.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Prentin þín eru farin frá prentstofunni og eru á leiðinni.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Prentin þín eru á leiðinni</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Myndasafni eytt endanlega</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Myndasafn endurheimt</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Safnið „Óflokkað“ verður áfram á sínum stað: þangað fara myndir sem sendar eru inn án safns.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Fjöldi innfluttra sniða: %count%, öll óbirt. Settu þín verð og birtu síðan þau snið sem þú selur.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Ekkert til að flytja inn: vörulistinn þinn inniheldur nú þegar öll sniðin sem prentstofan býður.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Fjöldi uppfærðra sniða sem voru þegar til staðar: %count%. Lýsing pappírsins eða upplausnin er nú eins og í vörulistanum.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Ekki tókst að sannreyna tilvísanirnar hjá prentstofunni (API-lykil vantar eða þjónustan svarar ekki). Athugaðu þær áður en þú birtir.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Tilvísanir sem prentstofan þekkir ekki og var sleppt: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Slökkt á prófunarham prenta</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Kveikt á prófunarham prenta</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Safnið er áfram í umsjónarkerfinu en hverfur af öllum opnum síðum – yfirlitinu, blokkunum, valmyndunum og veftrénu – og ljósmyndir þess hverfa um leið úr sjálfvirku söfnunum. Að fela er ekki að vernda: skrárnar eru áfram í public/ og hver sem þekkir slóð þeirra getur enn opnað þær.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Það sem gestir mega gera við myndirnar í þessu safni. Hver mynd fylgir leyfi safnsins síns, einnig í sjálfvirku söfnunum. Creative Commons-leyfi er óafturkallanlegt fyrir mynd sem þegar hefur verið dreift undir því: ef vafi leikur á er best að halda „Allur réttur áskilinn“, sem alltaf má rýmka síðar.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Ef reiturinn er tómur er upplagið ótakmarkað. Tala opnar númerað upplag og býr til skrá yfir það. Athugaðu: eftir að talan er vistuð er ekki hægt að breyta henni.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Ljósmyndin er áfram í umsjónarkerfinu en hverfur af opnum síðum. Betra en að eyða því sem er þess virði að varðveita án þess að sýna það. Að fela er ekki að vernda: skráin er áfram í public/ og hver sem þekkir slóð hennar getur enn opnað hana.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Býður þessa ljósmynd til pöntunar. Sniðin sem eru í boði ráðast af frumskránni: þau sem passa við hlutföll hennar og pixlafjölda.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 fyrir prent sem skoðað er í návígi. 200 dugar fyrir stórt snið uppi á vegg og gerir kleift að selja úr minni skrám.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Það sem viðskiptavinurinn les: stærðin og pappírinn, t.d. „30 × 45 cm, Hahnemühle Photo Rag“. Pappírinn er hvergi annars staðar skráður.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Nafn pappírsins. Snið á sama pappír eru flokkuð saman undir þessari fyrirsögn á síðu gestsins.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Ein setning um hvað þessi pappír hentar til, birt undir fyrirsögn hans. Hún skýrir verðmuninn fyrir viðskiptavininum.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Lengd langhliðar sem frumskrá þarf að ná til að bjóðast í þessu sniði. Ef hún er styttri er ljósmyndin einfaldlega ekki í boði í þessari stærð.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Kóðinn sem prentstofan gefur þessari vöru. Þetta er eini dálkurinn sem þarf að endurskrifa ef þú skiptir um prentstofu.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Það sem eldri pantanir geyma um þetta snið. Nýtt heiti hefur ekki áhrif á fyrri sölur, en forðastu að breyta því eftir að prent hafa selst.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Þyngd prentsins í umbúðum, í grömmum, til að reikna sendingarkostnað. Skildu reitinn eftir tóman ef þú vigtar það ekki.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Flokkur</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Veldu flokk</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Sýna tengil í flokkinn</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Myndasafn: flokkar</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Tafla með flokkum myndasafnsins, ein smámynd fyrir hvern flokk.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Myndasafn: miðlar</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Tafla með ljósmyndum og myndböndum úr einum flokki.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Fjöldi flokka (autt = allir)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Fjöldi miðla (tómt = allir)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Velja þá af handahófi</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Myndasafn</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Höfundur myndar</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Sérreitir vefsins</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Lýsing</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Nýjustu ljósmyndirnar</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Á þessu tungumáli (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Þessir textar tilheyra aðeins þessu tungumáli. Hinir reitirnir – skrá, slóðarheiti, mál, verð, höfundur – eru alls staðar eins og þeim er breytt á skjá upprunalega tungumálsins.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Skrá</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Myndasafn</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Gildir um alla miðla í þessari sendingu</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Veldu allar skrárnar sem á að bæta við í einu – mest %files% skrár, %size% MB hver, %total% MB samtals</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Upprunalegu skrárnar eru geymdar utan vefsins, nákvæmlega eins og þær voru sendar</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Sameiginlegur titill, númeraður fyrir hvern miðil í sendingunni. Ef hann er tómur fær hver miðill heiti skrárinnar sem titil.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Setur merki vefsins í eitt horn hverrar myndar í rununni. Bæði merkin (fyrir ljósan og dökkan bakgrunn) eru send inn á skjánum „Grafík vefsins“.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Skildu eftir tómt til að nota hornið sem valið er fyrir allan vefinn.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Brauðmolaslóð</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Flokkar</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Flokkur</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Eyða þessu safni</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Falinn</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Forsíðumynd</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Forsíðumynd af handahófi</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Nota sem forsíðumynd: %media%</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Höfundur myndar: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Upplagið er þegar opið: ekki er lengur hægt að breyta stærð þess.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>Vefslóð myndbandsins</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Slóð síðunnar þar sem horft er á myndbandið, eins og hún birtist í veffangastiku vafrans – við vistun er henni breytt í innfellda vefslóð sem virðir friðhelgi einkalífsins. YouTube, TikTok, Vimeo og Dailymotion þekkjast; allar aðrar innfelldar vefslóðir haldast óbreyttar.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Skrár</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Myndasafn</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Safnið „%slug%“ inniheldur takmarkað upplag eða selt prent: það var ekki flutt inn.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Varðveita frumskrárnar</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Nýjustu viðbætur</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Notkunarleyfi ljósmynda</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (í almannaeigu)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (nafngreining)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (nafngreining, ekki í hagnaðarskyni)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (nafngreining, ekki í hagnaðarskyni, engar breytingar)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (nafngreining, ekki í hagnaðarskyni, deilt með sama leyfi)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (nafngreining, engar breytingar)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (nafngreining, deilt með sama leyfi)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Allur réttur áskilinn</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Miðlar</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Myndatextinn undir miðlinum á síðu hans – skildu eftir tómt ef ekkert er að segja</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Stærð upplags: %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Stærð upplags</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Falinn</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Líkar við: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Til sölu</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Til sölu sem prent</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Myndar opna vefslóð miðilsins. Það er ákveðið einu sinni við innsendingu og fylgir ekki titlinum eftir það: ef því er breytt hér verður til endurbeining frá gömlu vefslóðinni. Ef reiturinn er tæmdur er það búið til aftur út frá titlinum.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>j.n.</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Birt %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Frátekin %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Er notað sem titill síðunnar og varatexti myndarinnar. Breyting á því hefur ekki áhrif á vefslóð miðilsins.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Tegund</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Annar vefur</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Ljósmynd</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Myndband hýst á vefnum</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Gildir aðeins um nýja skrá sem send er inn hér að ofan: skrá sem þegar er geymd ber merkið sem hún fékk og ef það er sett aftur leggst annað merki ofan á það fyrra.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Miðlar</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Þessir miðlar verða færðir í ruslafötuna: þeir hverfa af vefnum en skrárnar varðveitast og þú getur endurheimt þá. Halda áfram?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Viltu eyða völdum miðlum og skrám þeirra endanlega? Ekki er hægt að afturkalla þessa aðgerð.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Miðlum eytt endanlega (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Engin skrá til að sækja fyrir þetta val: frumskrárnar voru ekki varðveittar við innsendingu eða skrárnar eru ekki lengur á þjóninum</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Ekki tókst að skrifa safnskrána á þjóninn: reyndu aftur og láttu kerfisstjórann vita ef þetta gerist aftur</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Þetta val er %size% MB, umfram þau %limit% MB sem safnskrá getur rúmað: veldu færri ljósmyndir</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Ekki tókst að vista röðina og forsíðumyndina</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Ekkert viðtökusafn var valið, ekkert var flutt.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Annað safn notar þegar slóðina „%slug%“: veldu annað nafn.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Miðlar fluttir í safnið „%category%“ (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Miðlar endurheimtir (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Miðlar færðir í ruslafötu (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Miðlum breytt (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Miðlum bætt við</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Viðtökusafn…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Nýtt safn…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Nafn nýja safnsins</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Næsti miðill</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Myndasafn</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Fyrri miðill</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Listprent</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Allur réttur áskilinn</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Byggingarlist</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Landslag</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Svarthvítt</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Sýnismynd búin til með gervigreind</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Yfirbyggð göngugata</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Portrett í mótljósi</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Beykiskógur</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Okkurgul framhlið</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Frosið vatn</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Glerþak</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Hendur leirkerasmiðs</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Mannlaus bryggja</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Gata í rigningu</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Fjallshryggir að morgni</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Steintröppur</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Þrumuveður yfir dalnum</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Skoða í hárri upplausn</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Velja: %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Myndasafn: flokkar</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Flokkar sjálfgefna myndasafnsins, ein smámynd fyrir hvern.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Myndasafn: miðlar</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Ljósmyndir og myndbönd úr einum flokki, í sömu töflu.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Birtist fyrir ofan myndatöfluna og er einnig notuð sem lýsing síðunnar fyrir leitarvélar og samfélagsmiðla (stytt í 150 stafi fyrir þá síðarnefndu).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Textinn er of langur (hámarksfjöldi stafa: %max%): engu var breytt.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Titilstofn</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Óflokkað</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Runan var stærri en þjónninn ræður við og engu var bætt við. Sendu skrárnar í minni runum eða hækkaðu post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Valið er %size% MB en hámarkið er %limit% MB samtals.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Þetta safn tekur ekki við myndum: það er sjálfvirkt eða í ruslafötunni.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Skráin „%name%“ er %size% MB en hámarkið er %limit% MB á hverja skrá.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Bæta við miðlum</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Bæta miðlum við safnið „%category%“</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>Fjöldi valinna skráa: %count%, hámark í einu: %limit% – sendu hinar inn í annarri umferð.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Myndband</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Myndbandsskrá</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Myndband sem vefurinn hýsir og vafrinn spilar: enginn þriðji aðili og því þarf ekki að biðja um samþykki. Snið mp4, webm eða ogg, mest %size% MB. Það gengur fyrir vefslóðinni hér að ofan ef hvort tveggja er fyllt út.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Setja vatnsmerki</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Neðst til vinstri</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Neðst til hægri</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Horn vatnsmerkisins</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Hornið sem valið er fyrir vefinn</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Efst til vinstri</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Efst til hægri</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Búa til myndasafn og fylla það</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Safnið með nýjustu viðbótunum</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Flokka allt ljósmyndasafnið</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Lagfæra miðil</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Skipuleggja myndasafn</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Flytja myndir í annað safn</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Sækja skrár ljósmyndanna</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Afgreiða prentpöntun</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Opna sölu á prentum</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Birta myndirnar á samfélagsmiðlum</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Þýða myndasafn</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Taka safn til hliðar og endurheimta það</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Safnið þitt er komið á vefinn</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Velja myndirnar</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Velja leyfi safnsins</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Bæta við safni</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Gefa safninu nafn</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Gefa rununni nafn</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Ein millifyrirsögn á dag</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Hversu langt aftur safnið nær</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Opna safnið</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Vinna með eina innsendingarlotu</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Lesa merkin</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Þetta er allt og sumt</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Sía</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Opna „Miðlar“</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Leita að myndefni</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Safn myndarinnar</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Skrá höfund myndarinnar</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Aftur í safnið</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Opna safnið</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Smella á smámynd</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Skrifa myndatextann</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Tengja myndband við</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Velja forsíðumyndina</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Ekkert að vista</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Opna safnið</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Vinna með nokkra í einu</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Breyta röðinni</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Bæta við miðlum</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Ekkert glatast á leiðinni</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Opna safnið</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Flytja valið</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Haka við það sem á að fara</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Velja viðtökusafnið</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Endurnefna myndirnar, eða ekki</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Sækja skrárnar</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Opna safnið</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Haka við það sem þú vilt</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Myndirnar eiga líka ruslafötu</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Prenta vottorðin</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Opna pöntun</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Prentstofan tekur við</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Prentpantanirnar</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Senda pöntunina til prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Setja mynd í sölu</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Opna snið</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Sækja vöruúrval prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Prentsniðin</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Ákveða verðið</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Birta sniðið</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Skrá þyngdina</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Samfélagsmiðlarnir taka við</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Breyta stillingunni</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Birtingarstillingin</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Velja röðina</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Opna tungumálaskjáinn</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Safnið er læsilegt á þessu tungumáli</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Velja tungumálið</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Vista</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Þýða samantektina</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Þýða titilinn</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Taka safn af vefnum</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Ekkert glatast með einum smelli</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Opna myndasöfnin</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Setja safnið aftur á vefinn</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Opna ruslafötuna</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Flokkar miðlanna mynda myndasafn vefsins. „Óflokkað“ er varaflokkur sem ekki er hægt að eyða. Búðu til eða breyttu flokki og bættu miðlum við hann: flokkarnir eru í stafrófsröð, bæði hér og á vefnum. Að færa safn í ruslafötuna tekur það aðeins af vefnum: hnappurinn fyrir ofan listann sýnir hvað bíður þar og þaðan er hægt að endurheimta það.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Færir safnið í ruslafötuna: það hverfur strax af vefnum en ljósmyndir þess og skrár haldast óskertar og þú getur endurheimt það úr ruslafötu myndasafnanna</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Miðlar flokksins: smelltu á einn þeirra til að breyta skrá hans, myndatexta eða höfundi, eða hakaðu við nokkra til að eyða þeim í einu. Dragðu þá til að breyta röðinni og veldu þann sem á að standa fyrir flokkinn, hvort tveggja vistast jafnóðum.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Fjöldi miðla sem bættust við síðustu daga: %count%, úr öllum söfnum, flokkað eftir dögum. Hver mynd tilheyrir safninu sem nefnt er undir smámyndinni: höfundur, réttindi, niðurhal og færsla í ruslafötu gilda þar sem myndin er í raun.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Engum miðli hefur verið bætt við enn: þetta safn fyllist af sjálfu sér um leið og annað safn fær myndir.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Enginn miðill er enn í þessum flokki.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Miðlar í ruslafötu: þeir eru ekki lengur á vefnum en skrárnar varðveitast. Hakaðu við miðla til að endurheimta þá eða eyða þeim endanlega.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Ruslafata þessa flokks er tóm.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Breyttu skrá, myndatexta, höfundi, gerð eða staðsetningu þessa miðils, eða flyttu hann í annan flokk.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Allar ljósmyndir vefsins, úr öllum söfnum: það sem er til sölu, það sem er falið og það sem gestum hefur líkað. Síaðu eftir safni, sölu eða földum myndum og smelltu á smámynd til að opna hana.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Engin ljósmynd passar við þessar síur.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Vatnsmerki: þegar runu af miðlum er bætt við er hægt að setja merki vefsins á myndirnar, fellt inn í myndpunkta hverrar stærðar sem búin er til. Bæði merkin (fyrir ljósan og dökkan bakgrunn) eru send inn á skjánum „Grafík vefsins“; horn, breidd og spássía eru stillt í Kerfisstillingar, hópnum Almennt (Vatnsmerki - Horn, Breidd, Spássía).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Stærðirnar sem eru til sölu, verð þeirra og tilvísun prentstofunnar</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Prentin sem hafa verið pöntuð, þau sem prentstofan prentar og þau sem bíða undirskriftar þinnar</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Sala á prentum er lokuð almenningi: enginn gestur getur pantað enn. Þú getur stillt allt og prófað á meðan.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Sjá fleiri miðla</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Staðsetning</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Upprunavottorð</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Upprunavottorðið, undirritað, verður sent þér sérstaklega.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Keypt: %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Þetta númer er í skrá upplagsins.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Fjöldi eintaka sem eftir eru af þessu upplagi: %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Upplagið er uppselt.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Upplagið seldist upp á meðan greitt var: afgreiða þarf pöntunina handvirkt.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Prentsnið</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Upplausn (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Hæð (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Heiti</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Pappír</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Lýsing pappírs</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Röð</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Verð</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Í sölu</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Nauðsynlegir pixlar</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Tilvísun prentstofu</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Auðkenni</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Þetta snið er ekki lengur í boði fyrir þessa ljósmynd.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>VSK (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Þyngd (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Breidd (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Prentsnið</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Verð frá %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Ótakmarkað upplag</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Panta prent</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Pöntun</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Eintök</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Dagsetning</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Síðasta höfnun</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Engin númeruð eintök eru í þessari pöntun.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Prentstofa</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Tilvísun prentstofu</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Pöntun endurgreidd áður en hún fór til prentstofunnar: henni var aflýst og númerunum skilað í upplagið.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Pöntun endurgreidd eftir að hún fór til prentstofunnar: aflýsa þarf henni hjá prentstofunni.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Pöntunin fór aftur af stað til prentstofunnar.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Send til prentstofu</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Send til viðskiptavinar</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Staða</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Prufupöntun: ekkert er prentað eða númerað.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Prentpantanir</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Eintök eftir: %count% af %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Opna söluna</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Prófunarhamur prenta: engin pöntun verður í raun prentuð eða send.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Slökkva á prófunarham prenta</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Kveikja á prófunarham prenta</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Þetta prent er ekki lengur í boði.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Greitt prent er ekki lengur til sölu (mynd fjarlægð eða sniði eytt): afgreiða þarf pöntunina handvirkt.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-kóði</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>QR-kóði þessa myndasafns, til að prenta á kort, dreifimiða eða merkispjald á sýningu.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Réttindi áskilin</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slóðarheiti</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Helst lík titlinum (án kommustafa, hástafa og bila). Hægt er að breyta henni með hengilásnum; framvísun tryggir að sýnileiki í leitarvélum haldist.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Smámynd</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Titill</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Pappír úr 100% bómull með flauelsmjúkri áferð, fyrir svarthvítar myndir, byggingarlist og efnisáferð. Prentið sem er undirritað.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Satínmattur ljósmyndapappír með daufum perlugljáa sem heldur vel mettuðum litum: prent til daglegra nota og það sem hentar best myndum af farartækjum, blómum eða veggjalist.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Mattur listpappír, alveg laus við endurskin, svo að ekkert í myndinni tapist í glampa: látlausa prentið, tilbúið til innrömmunar.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Sléttur pappír úr 100% bómull, öruggasti listpappírinn: hann dregur fram fín smáatriði og hentar öllu myndefni. Sá sem á að velja þegar þú ert í vafa.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%“, safn ljósmynda og myndbanda á vefnum %site%, til að skoða á netinu. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Öll ljósmynda- og myndbandasöfn á vefnum %site%, til að skoða á netinu, safn eftir safn.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%“ úr safninu „%category%“ á vefnum %site%, til að skoða á netinu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

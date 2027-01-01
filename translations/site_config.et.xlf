@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="et" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Kuvatavat meediafaili raamiva passepartuu laius: "none" (raami ei ole, foto on lihtsalt pinnal), "thin" (10 px, vaikimisi) või "wide" (25 px). Selle värv on kujunduse tekstivärv, tumedas galeriis valge ja heledas must; seda seadistatakse samas rühmas eraldi.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Kalendripäevade arv, tänane kaasa arvatud, mille jooksul lisatud meediafaile automaatne galerii näitab. Kui sel ajavahemikul pole midagi lisatud, näidatakse viimast päeva, mil midagi lisati, nii et galerii pole kunagi tühi, kui leidub kas või üks foto. Kui väli on tühi või väärtus alla 1, on galerii suletud: selle asemel ei rakendata ühtegi teist väärtust.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Kõige rohkem meediafaile, mida automaatne galerii näitab. See kaitseb päeva eest, mil kogu fotokogu saabus korraga – ületoomisel või importimisel –, mis täidaks muidu lehe tuhandete pisipiltidega. Piiri ületamisel näidatakse ainult kõige uuemaid. Kui väli on tühi või väärtus alla 1, on galerii suletud.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Selle lehe aadress, kus on öeldud, kuidas saidi fotosid tohib kasutada ja kuidas selleks luba küsida (õigusteksti mall „Fotode litsents“): saidi tee, näiteks /pages/licence-photos, või täielik URL. See avaldatakse iga foto struktuurandmetes litsentsina ("license"), kui galerii kõik õigused on kaitstud, ja litsentsi hankimise lehena ("acquireLicensePage"), kui fotot trükina ei pakuta: seda loeb Google, et kuvada Google Imagesis märgis „Litsentsitav“. Kui väli on tühi, ei avaldata midagi peale galeriile valitud Creative Commonsi litsentsi.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Labori antud võti, mis autendib iga saadetud tellimuse. Väärtuse „manual“ puhul pole seda vaja. Võtme sisestamine poodi ei ava: seda teeb märkeruut „Trükkide müük“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Liivakastikonto võti, mis erineb päris tellimuste omast: Prodigis on ühel kontol mõlemad, kummalgi oma salavõti. Seda kasutatakse seni, kuni märgitud on „Labor testrežiimis“ – mõlemad võtmed on kõrvuti alles, nii et ümberlülitamisel ei pea salavõtit uuesti kleepima.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Nummerdatud trüki tellimus ootab halduskeskkonnas, kuni olete sertifikaadi allkirjastanud, ja läheb laborisse alles pärast vabastamist. Eemaldage märge, kui tegelete sertifikaadiga ise: tellimus läheb siis teele nagu piiramata tiraaži puhul ja allkirja meelde tuletav e-kiri jõuab teieni ikkagi.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Avab trükipoe: tellimisnupp ilmub fotode alla, millel on märge „Müüdav trükina“, ja makstud tellimused lähevad laborisse. Kuni see on märkimata, saab kõike muud seadistada ja katsetada nii, et avalikkus midagi ei näe.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Trükkiva labori nimi – „prodigi“ nõudetrüki jaoks, „manual“, kui esitate tellimused ise halduskeskkonnast. Kui saidil on oma draiver, kirjutatakse siia selle nimi.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Saadab tellimused labori testkeskkonda: need võetakse vastu, kuid midagi ei trükita ega debiteerita. Eemaldage märge avamispäeval, mitte varem – muidu on iga katse päris trükk, mille eest tuleb maksta.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Trükifailidele pandava signatuuripildi tee alates kaustast public/. Signatuur koostatakse trüki suuruses uuesti, mitte ei võeta veebipildilt, mis oleks suurendatult udune. Kui väli on tühi, lähevad trükid välja signatuurita.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Kõige rohkem fotosid, mida trükkide galerii näitab. Sinna on koondatud fotod, millel on märge „Müüdav trükina“, olenemata nende galeriist. Kui väli on tühi või väärtus alla 1, on galerii suletud.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Kuvab foto all südame, millel külastajad saavad klõpsata, kui foto neile meeldib. Üks liigutus, hinnet ei anta: lehel on näha, kui paljudele foto meeldis</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Galerii avalike URL-ide esimene osa, nt "gallery" aadressis /gallery/ma-categorie. Muudatus hakkab kehtima kohe, kuid vanad URL-id annavad siis vastuseks, et lehte ei leitud: kui otsingumootorid on need indekseerinud, looge ümbersuunamine. Tühjaks jätmisel kehtib eesliide "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: juhuslik foto nende seast, mida pole veel sotsiaalmeedias avaldatud. oldest: vanimast uusimani.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Galerii valmis stiil, mis rakendub registrile, kategooriatele ja igale meediafailile: "light" (peaaegu valge leht) või "dark" (peaaegu must leht). Stiil määrab saidi värvid ümber ainult nendel lehtedel – taust, tekst, pealkirjad, lingid, navigeerimisriba ja jalus kaasa arvatud – ning on saidi tumeda režiimi suhtes ülimuslik. Tühjaks jätmisel kasutab galerii saidi värve nagu varem.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Väljas (vaikimisi): pisipilt täidab oma ruudu ja on keskelt kärbitud, mis peidab ruudust erineva kujuga foto ääred. Sees: kogu foto mahub ruutu ja selle ümber jäävad ribad saavad tokeni --gallery-thumb-background värvi. Pisipildi failis on mõlemal juhul terve foto, muutub ainult kuva: lülitamine mõjub kohe ja midagi ei looda uuesti.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Värv, mis katab lehe avatud kõrglahutusega pildi taga. Tühjaks jätmisel kehtib rgba(0, 0, 0, 0.9). CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Selle märgise taust, mis tähistab videopleierit avavat pisipilti. Tühjaks jätmisel kehtib rgba(0, 0, 0, 0.55). CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Video märgise kolmnurga värv. Tühjaks jätmisel kehtib valge #fff. CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Iga galeriilehe alguses oleva lingiraja värv. Tühjaks jätmisel kehtib color-mix(in srgb, var(--text) 60%, var(--background)). CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Meediafaili all kuvatava autori ja kaitstud õiguste värv. Tühjaks jätmisel kehtib color-mix(in srgb, var(--text) 60%, var(--background)). CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Kuvatavat meediafaili raamiva passepartuu värv; selle laiust seadistatakse samas rühmas eraldi. Tühjaks jätmisel kehtib var(--text), kujunduse tekstivärv, mis on tumedas galeriis valge ja heledas must, sest taustaga sama värvi raami ei oleks näha. CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Meediafailil asuvate eelmise ja järgmise noolte värv. Tühjaks jätmisel kehtib valge #fff, sest nooled on foto, mitte lehe peal. CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Eelmise ja järgmise noole nupu taust. Tühjaks jätmisel kehtib rgba(0, 0, 0, 0.55). CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Noole värv, kui kursor on selle kohal või kui see on klaviatuuriga valitud. Tühjaks jätmisel kehtib var(--gallery-nav-color), noolte värv. CSS-i värv: kuueteistkümnendkood koos #-märgiga (#ff0000), rgb() või nimi.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Raam meediafailide ümber</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automaatne galerii: päevade arv</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automaatne galerii: meediafailide suurim arv</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerii: fotode kasutustingimuste leht</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Labori API-võti</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Labori test-API-võti</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Hoia piiratud tiraaži tellimusi allkirjastamiseni kinni</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Trükkide müük</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Labor</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Labor testrežiimis</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Trükkide signatuur</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Trükkide galerii: fotode suurim arv</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Meediafailide meeldimised</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Galerii URL-ide eesliide</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Fotode postitamise järjekord</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Galerii stiil</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Pisipildid näitavad tervet fotot</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerii: suure vaate taust</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerii: video märgise taust</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerii: video märgise värv</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerii: lingiraja värv</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerii: pildi autori värv</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerii: passepartuu värv</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerii: noolte värv</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerii: noolte taust</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerii: noolte värv, kui kursor on kohal</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

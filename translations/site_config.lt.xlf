@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Rodomą medijos failą įrėminančio paspartu plotis: "none" (be rėmelio, tik nuotrauka), "thin" (10 px, numatytasis) arba "wide" (25 px). Jo spalva – apipavidalinimo teksto spalva: balta tamsioje galerijoje ir juoda šviesioje; ji nustatoma atskirai šioje grupėje.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Kalendorinių dienų, įskaitant šiandieną, skaičius: automatinė galerija rodo per jas pridėtą mediją. Jei per šį laikotarpį nieko nepridėta, rodoma paskutinė diena, kurią kas nors buvo pridėta, todėl galerija niekada nebūna tuščia, kol yra bent viena nuotrauka. Jei laukas tuščias arba reikšmė mažesnė nei 1, galerija uždaryta: jokia kita reikšmė vietoj jos netaikoma.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Didžiausias automatinėje galerijoje rodomų medijos failų skaičius. Jis apsaugo tą dieną, kai visas nuotraukų archyvas įkeliamas iš karto (perkeliant ar importuojant) ir kitaip užpildytų puslapį tūkstančiais miniatiūrų. Viršijus šį skaičių, rodomi tik naujausi failai. Jei laukas tuščias arba reikšmė mažesnė nei 1, galerija uždaryta.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Puslapio, kuriame paaiškinta, kaip galima naudoti svetainės nuotraukas ir kaip prašyti tam teisės (teisinis šablonas „Nuotraukų licencija“), adresas: svetainės kelias, pvz., /pages/licence-photos, arba visas URL. Jis skelbiamas kiekvienos nuotraukos struktūrizuotuose duomenyse kaip jos licencija ("license"), kai galerijoje saugomos visos teisės, ir kaip puslapis, kuriame galima gauti licenciją ("acquireLicensePage"), kai nuotraukos atspaudas nesiūlomas: pagal tai „Google“ rodo ženklelį „Licencijuojama“ „Google“ vaizdų paieškoje. Jei laukas tuščias, neskelbiama nieko, išskyrus „Creative Commons“ licenciją, jei galerijai tokia pasirinkta.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Laboratorijos suteiktas raktas, kuriuo patvirtinamas kiekvieno siunčiamo užsakymo autentiškumas. Su „manual“ jis nereikalingas. Jį įrašius parduotuvė nepradeda veikti: tam skirtas langelis „Atspaudų pardavimas“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Bandomosios paskyros raktas, kuris skiriasi nuo tikrosios: „Prodigi“ ta pati paskyra turi abu, kiekvieną su savo slaptu kodu. Šis raktas naudojamas, kol pažymėta „Laboratorija bandomuoju režimu“. Abu laikomi greta, todėl persijungiant nereikia iš naujo įklijuoti slapto kodo.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Numeruoto atspaudo užsakymas laukia administravimo aplinkoje, kol pasirašysite jo sertifikatą, ir laboratoriją pasiekia tik jums jį perdavus. Panaikinkite žymėjimą, jei sertifikatu rūpinatės patys: tada užsakymas išsiunčiamas kaip neriboto tiražo, o el. laišką, primenantį pasirašyti, vis tiek gausite.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Atveria atspaudų parduotuvę: užsakymo mygtukas atsiranda po nuotraukomis, pažymėtomis „Parduodama kaip atspaudas“, o apmokėti užsakymai siunčiami laboratorijai. Kol langelis nepažymėtas, visa kita galima nustatyti ir išbandyti, lankytojams nieko nematant.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Spausdinančios laboratorijos pavadinimas – „prodigi“, jei spausdinama pagal užsakymą, arba „manual“, jei užsakymus iš administravimo aplinkos pateikiate patys. Jei svetainei parašyta sava tvarkyklė, čia įrašomas jos pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Siunčia užsakymus į laboratorijos bandomąją aplinką: jie priimami, bet niekas nespausdinama ir pinigai nenuskaitomi. Žymėjimą panaikinkite pardavimo pradžios dieną, ne anksčiau – kitaip kiekvienas bandymas bus tikras apmokėtas atspaudas.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Kelias nuo public/ iki ženklo paveikslėlio, dedamo ant spausdinimo failų. Ženklas sukuriamas iš naujo pagal atspaudo dydį, o ne imamas iš svetainės paveikslėlio, kuris padidintas būtų neryškus. Jei laukas tuščias, atspaudai siunčiami be ženklo.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Didžiausias atspaudų galerijoje rodomų nuotraukų skaičius. Ji surenka nuotraukas, pažymėtas „Parduodama kaip atspaudas“, kad ir kurioje galerijoje jos būtų. Jei laukas tuščias arba reikšmė mažesnė nei 1, galerija uždaryta.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Po nuotrauka rodo širdelę, kurią lankytojai spusteli, kai nuotrauka patinka. Vienas veiksmas, jokio įvertinimo: puslapyje nurodoma, kiek žmonių ji patiko</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Pirmoji viešų galerijos URL dalis, pvz., "gallery" adresui /gallery/ma-categorie. Pakeitimas įsigalioja iš karto, bet senieji URL tada veda į nerastą puslapį: jei jie indeksuoti, sukurkite peradresavimą. Jei laukas tuščias, taikomas prefiksas "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: nuotrauka atsitiktinai parenkama iš dar nepaskelbtų tinkluose. oldest: nuo seniausios iki naujausios.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Paruoštas galerijos stilius, taikomas sąrašui, kategorijoms ir kiekvienam medijos failui: "light" (balkšvas puslapis) arba "dark" (beveik juodas puslapis). Stilius pakeičia svetainės spalvas tik šiuose puslapiuose – foną, tekstą, antraštes, nuorodas, taip pat naršymo juostą ir poraštę – ir yra viršesnis už tamsųjį svetainės režimą. Jei laukas tuščias, galerija, kaip ir anksčiau, naudoja svetainės spalvas.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Išjungta (numatyta): miniatiūra užpildo visą kvadratą, apkarpyta pagal centrą, todėl ne kvadratinės nuotraukos kraštų nematyti. Įjungta: visa nuotrauka telpa kvadrate, o aplink likusios juostos nuspalvinamos kintamojo --gallery-thumb-background spalva. Miniatiūros faile abiem atvejais yra visa nuotrauka, keičiasi tik rodymas: perjungiama iš karto, nieko iš naujo nekuriant.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Spalva, uždengianti puslapį už atvertos didelės raiškos nuotraukos. Jei laukas tuščias, taikoma rgba(0, 0, 0, 0.9). CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Ženklelio, žyminčio vaizdo grotuvą atveriančią miniatiūrą, fonas. Jei laukas tuščias, taikoma rgba(0, 0, 0, 0.55). CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Vaizdo įrašo ženklelio trikampio spalva. Jei laukas tuščias, taikoma balta #fff. CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Naršymo kelio, kuriuo prasideda kiekvienas galerijos puslapis, spalva. Jei laukas tuščias, taikoma color-mix(in srgb, var(--text) 60%, var(--background)). CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Po medijos failu rodomų autoriaus ir saugomų teisių nuorodų spalva. Jei laukas tuščias, taikoma color-mix(in srgb, var(--text) 60%, var(--background)). CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Rodomą medijos failą įrėminančio paspartu spalva; jo plotis nustatomas atskirai šioje grupėje. Jei laukas tuščias, taikoma var(--text), apipavidalinimo teksto spalva: balta tamsioje galerijoje ir juoda šviesioje, nes su fonu sutampančio rėmelio nebūtų matyti. CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Ant medijos failo esančių rodyklių „ankstesnis“ ir „kitas“ spalva. Jei laukas tuščias, taikoma balta #fff, nes rodyklės yra ant nuotraukos, o ne ant puslapio. CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Rodyklių „ankstesnis“ ir „kitas“ mygtuko fonas. Jei laukas tuščias, taikoma rgba(0, 0, 0, 0.55). CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Rodyklės spalva užvedus pelės žymeklį ir pasirinkus klaviatūra. Jei laukas tuščias, taikoma var(--gallery-nav-color), rodyklių spalva. CSS spalva: šešioliktainis kodas su # (#ff0000), rgb() arba pavadinimas.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Rėmelis aplink mediją</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automatinė galerija: dienų skaičius</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automatinė galerija: didžiausias medijos failų skaičius</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerija: nuotraukų naudojimo sąlygų puslapis</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Laboratorijos API raktas</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Laboratorijos bandomasis API raktas</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Sulaikyti riboto tiražo užsakymus, kol bus pasirašyti</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Atspaudų pardavimas</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorija</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorija bandomuoju režimu</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Ženklas ant atspaudų</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Atspaudų galerija: didžiausias nuotraukų skaičius</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Medijos „patinka“ mygtukas</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Galerijos URL prefiksas</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Nuotraukų skelbimo tvarka</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Galerijos stilius</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniatiūros, rodančios visą nuotrauką</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerija: padidintos peržiūros fonas</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerija: vaizdo įrašo ženklelio fonas</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerija: vaizdo įrašo ženklelio spalva</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerija: naršymo kelio spalva</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerija: nuotraukos autoriaus spalva</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerija: paspartu spalva</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerija: rodyklių spalva</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerija: rodyklių fonas</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerija: rodyklių spalva užvedus pelės žymeklį</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

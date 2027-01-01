@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="hu" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Készítők alkalmazása</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Elrejtés alkalmazása</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Értékesítés alkalmazása</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Jogfenntartás alkalmazása</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Nagy felbontású képek letöltése</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Eredetik letöltése</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Kijelölt elemek exportálása</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>A fotólabor katalógusának importálása</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Áthelyezés</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Kijelöltek áthelyezése</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Eredetiségigazolások</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Küldés a fotólabornak</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Visszaállítás</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Kijelöltek visszaállítása</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Kijelölés</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Összes kijelölése</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Fordítás</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Lomtár</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Kijelöltek áthelyezése a Lomtárba</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Megtekintés a webhelyen</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>A következő galéria véglegesen törlődik a médiafájljaival és azok összes fájljával együtt: „%title%”. Ez a művelet nem vonható vissza. Folytatja?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>A slug módosítása megváltoztatja a médiafájl nyilvános URL-jét, az átirányítás automatikusan létrejön. Folytatja?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>A cím módosítása megváltoztatja a kategória URL-jét (slug), az átirányítás automatikusan létrejön. Folytatja?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>A galéria médiafájlok kategóriája: nevezze el, töltse fel a fényképeit, és máris elérhető a webhelyen.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Van egy galéria, amelynek nincs saját fényképe: azt gyűjti össze, ami a többibe az utóbbi időben került.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>A webhely összes fényképének áttekintése egyetlen képernyőn: az eladók, a rejtettek, a látogatóknak tetszők.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Képaláírás, készítők, és a videó, amelyet egy médiafájl megnyithat.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Rendezze sorba a médiafájlokat, válassza ki a galériát képviselőt, és szerkesszen többet is egyszerre.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>A kijelölt fényképek a fájljaikkal együtt egy másik galériába kerülnek, az oldalaik pedig az új helyükre irányítanak át.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>A webhely egyetlen archívumban adja vissza az eredetiket, és a fényképeknek külön Lomtára van.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Egy rendelés megtekintése, az eredetiségigazolásai kinyomtatása és elküldése a fotólabornak.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>A méretek, az áraik, és amit be kell jelölni ahhoz, hogy egy fénykép eladó legyen.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Annak a sorrendnek a kiválasztása, amelyben a fényképek a közösségi oldalakra kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Ugyanaz a galéria egy másik nyelven: a címe és az összefoglalója hozzá tartozik, a médiafájlok pedig a saját képernyőjükön fordíthatók.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Egy galéria törlése csak a webhelyről veszi le: minden, ami benne van, a Lomtárban vár.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Nincs mit közzétenni rajta: a létrehozása pillanatától látható, és a „Megtekintés a webhelyen” gomb nyitja meg.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Egyszerre több fájl, mindegyikből a galéria egy médiafájlja lesz – a feltüntetett méretek azok, amelyeket a szerver elfogad.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Amit a látogatók a fényképekkel tehetnek. Ha bizonytalan, hagyja a „Minden jog fenntartva” beállításon: később bármikor engedékenyebbé teheti, visszavonni azonban már nem lehet.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>A létrehozási űrlapon az első adag médiafájl is feltölthető: a galéria egyetlen lépésben létrejön és megtelik.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Itt látható a webhely összes galériája, a megjelenítésük sorrendjében.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>A cím az, amit a webhely megjelenít, és ebből készül a galéria URL-címe.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Az egyszerre feltöltött médiafájlok mind ezt a nevet kapják, sorszámozva – ezután egyenként módosíthatók.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Az elmúlt napokban hozzáadott médiafájlok az összes galériából, és minden bélyegkép megnevezi azt a galériát, amelyhez valójában tartozik.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>A galéria csoport két beállítása dönt erről: hány napra tekint vissza, és legfeljebb hány fényképet mutat. Ha ebben az időszakban semmi sem került fel, az utolsó olyan napot veszi, amelyen volt hozzáadás.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Nincs benne se feltöltés, se átrendezés, se borítókép: nincs saját tartalma, amelyet rendezni lehetne.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>Köztük van a „Legutóbb hozzáadottak” is, amelyet a webhely a lista első megjelenítésekor hoz létre – ugyanolyan galéria, mint a többi, átnevezhető és áthelyezhető.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>A készítők, a jogok, a letöltés és a Lomtárba helyezés a bejelölt fényképekre ott érvényes, ahol azok valójában vannak – így egy egész nap feltöltéseinél egyszerre adhatók meg a készítők.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Minden bélyegkép alatt: rejtett-e, eladó-e, a kiadás példányszáma, hány látogatónak tetszett, és hogy lefoglalta vagy közzétette-e egy közösségi oldal. Így egyetlen fénykép megnyitása nélkül is válogathat.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Egy bélyegkép megnyitja a fényképet, hogy módosítható legyen. A fényképek sorrendje és a kijelölés az őket tartalmazó galéria képernyőjén marad.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Galéria, értékesítés, elrejtés és fenntartott jogok szerint. Így egy pillantással látható, mit kínál a vásárlóknak.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>A bal oldali oszlopban, a „Galéria” alatt. Itt együtt található a webhely összes fényképe, bármelyik galériából.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>A keresés a címeket, a képaláírásokat és a készítőket nézi végig – a fájlneveket nem, hiszen azokat senki sem írja be egy fénykép kereséséhez.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Ha itt módosítja, csak ez az egy fénykép kerül át, a fájljaival együtt – egy egész kijelölés a galéria képernyőjéről helyezhető át („Fényképek áthelyezése másik galériába”).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>A médiafájllal együtt jelenik meg a webhelyen – ugyanaz az érték a galériából egy egész kijelöléshez is megadható.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>A médiafájl címe csak a lakat feloldása után módosítható, és a régi továbbra is átirányít az újra.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>A médiafájljai az űrlapja alatt láthatók.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Egy médiafájl mindig az őt tartalmazó galériából érhető el.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Ez nyitja meg a médiafájl egyetlen képernyőjét – a mentés ide hozza vissza.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>A médiafájl alatt jelenik meg, és a képernyőolvasó ezt olvassa fel helyette; a módosítása egyetlen címet sem változtat meg.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Illessze be annak az oldalnak a címét, ahol a videót nézte, a platform ebből kiderül; az alatta lévő mezővel a webhely saját másolata tölthető fel helyette.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Az a médiafájl, amely mindenhol a galériát képviseli, ahol az megjelenik – ha nincs kiválasztva, minden alkalommal egy véletlenszerű médiafájl jelenik meg.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>A sorrend és a borítókép folyamatosan mentődik; csak a galéria saját mezőihez kell a mentés gomb.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>A médiafájljai az űrlapja alatt láthatók, és minden, ami alább következik, ott történik.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>A rendezni kívánt galéria ezek egyike – nem a „Legutóbb hozzáadottak”, amelynek nincs saját fényképe, és semmit sem rendez.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Jelölje be a médiafájlokat, majd egyszerre adja meg ugyanazokat a készítőket mindegyiknél, jelölje őket fenntartott jogúként, töltse le őket nagy felbontásban vagy eredetiben, vagy helyezze át őket a Lomtárba.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Húzza a médiafájlt a fogantyújánál: az új sorrend az elengedés pillanatában mentődik, jóváhagyás nélkül.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Egyszerre egy adag, mindig az őket tartalmazó galériából – médiafájl soha nem jön létre önmagában.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Minden fénykép régi oldala az új címére irányít át, az elhagyott galéria sorrendjében bezárul a hézag, a borítóképe pedig felszabadul, ha az áthelyezettek egyike volt.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>A médiafájljai az űrlapja alatt láthatók, az áthelyezés onnan végezhető el.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>A fájlok is átkerülnek a célgaléria saját mappájába, a fényképek pedig az ott már meglévők után sorakoznak fel.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Abból a galériából induljon ki, amelyikben az áthelyezendő fényképek vannak, ne abból, amelyikbe kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Néhány fénykép vagy az egész galéria – az áthelyezés a rácson látható sorrendben történik.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Minden saját fényképeket tartalmazó galéria választható, kivéve az éppen megnyitottat és a „Legutóbb hozzáadottak” galériát, amelynek nincsenek saját képei. Az utolsó lehetőség új galériát hoz létre: a nevét közvetlenül mellette kell megadni.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Ha üresen hagyja, a fényképek megtartják eddigi címüket; ha kitölti, a számozásuk onnan folytatódik, ahol a célgalériáé véget ér – az „Autók 12” például „Volvo 3” lesz.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Egyetlen zip a teljes kijelöléshez: a webhelyen megőrzött nagy felbontású változatok, vagy a feltöltött eredetik, ha a galéria beállítása szerint ezek megmaradnak. Az 1 GB-nál nagyobb kijelölést a rendszer elutasítja, és jelzi a méretét.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>A médiafájljai az űrlapja alatt láthatók.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>A fájlok abból a galériából tölthetők le, amelyikben vannak.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Egyszerre az egész galéria, vagy csak az a néhány fénykép, amelyet keres.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Minden galériának saját lomtára van, amely az űrlapja alatt jelenik meg, amint egy fénykép belekerül: ugyanazok a letöltések érhetők el benne, a „Visszaállítás” pedig visszateszi a fényképeket a galériába, a többi után.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Számozott példányonként egy lap; csak limitált kiadást tartalmazó rendelésnél érhető el.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>A példányok, a fotólabor, annak hivatkozási száma, és elutasítás esetén a labor saját indoklása.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Az állapot ezután magától halad tovább, egészen a feladásig.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>A pénztár és a fotólabor hozza létre őket: az állapot színe mutatja, mi vár még Önre.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Csak az Önre váró rendeléseknél érhető el, az elutasítottakat is beleértve.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Már csak be kell jelölnie a „Nyomatként megvásárolható” lehetőséget az eladásra szánt fényképeken, majd meg kell nyitnia az értékesítést: amíg a „Nyomatok értékesítése” ki van kapcsolva, a képernyők tetején figyelmeztetés emlékeztet erre.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Minden formátum a saját adatlapján állítható be.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Ha a fotólabor közzéteszi a kínálatát, ez a gomb egyszerre átveszi az egészet. Ha nem, hozza létre kézzel a formátumokat.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>A bolt kínálata: méret, papír, ár. Amíg ez a lista üres, semmi sem vásárolható meg.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>A vásárló által fizetett ár, amely a fotólabor árát és az Ön árrését is tartalmazza.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>A közzé nem tett formátum sehol sem választható.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>A becsomagolt nyomat súlya grammban, a szállítási költséghez.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>A közösségi oldalak és a gyakoriság a közösségi oldalak beállításainál adhatók meg. A fényképek listája ezután jelzi, melyek vannak lefoglalva, és melyek jelentek már meg.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>A szerkesztés gombja a sor végén.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>A galéria beállításai között: a fényképek közzétételi sorrendje.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: véletlenszerűen a még közzé nem tett fényképek közül. oldest: a legrégebbitől a legújabbig.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>A gomb a galériát rögtön az első lefordítandó nyelven nyitja meg. Csak akkor jelenik meg, ha a webhely egynél több nyelven érhető el.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Nyissa meg az oldalát ennek a nyelvnek a címén: ott már a lefordított cím áll az eredeti nyelvű helyén.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>A lapfülekkel válthat a nyelvek között; az első az, amelyen a galéria készült.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>A fordítás a galériák listájából indul.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>A közösségi oldalakon megosztott összefoglaló szögletes zárójelben jelenik meg, és Donovan a mező alatt át is tudja fogalmazni.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>A szögletes zárójelben álló cím az eredeti nyelvé: addig látható, amíg be nem ír valamit.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>Az „Áthelyezés a Lomtárba” megerősítést kér, majd a Lomtárba teszi a galériát: a médiafájljai, a fájljai és a címe megmaradnak, csupán az oldala jelzi ettől kezdve, hogy már nem létezik. Több galériát is bejelölhet, hogy egyszerre helyezze át őket.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>A galéria végleges törlésére a Lomtár másik gombja szolgál, amelyet csak az adminisztrátor használhat: egyedül ez távolítja el a fájlokat a kiszolgálóról. Jelöljön be többet, ha egyszerre szeretné kiüríteni a Lomtárat.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>A webhelyen jelenleg látható galériák.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Visszakerül a helyére, a médiafájljaival és a pozíciójával együtt, és a címe ismét működik.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>A lista feletti gombbal válthat a webhelyen elérhető és a félretett galériák között – ugyanaz a képernyő, csak a másik oldaláról.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Kifizettek egy művészi kiadásra szóló rendelést: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Nyomtassa ki a tanúsítványokat a nyomatrendelések képernyőjéről, írja alá és adja postára őket, majd engedje tovább a rendelést a fotólabornak.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>A kézzel aláírt és számozott eredetiségigazolást külön, postai úton küldjük el.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Az Ön nyomatának száma a kiadáson belül: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Az igazolás ellenőrzése</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>A fotólabor törölte a következő nyomatrendelést, ezért az nem készül el: %number%.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Törölt nyomatrendelés</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>A vásárló fizetett, de semmit sem fog kapni: térítse vissza az összeget, vagy készíttesse el máshol ugyanezeket a nyomatokat.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Aláírásra váró művészi nyomat</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Az Ön számozott nyomata</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>A nyomatot sima felületen csomagolja ki, és csak a széleinél fogja meg: a fine art papíron minden hajtás és ujjlenyomat meglátszik.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>A nyomatai elhagyták a fotólabort, és már úton vannak.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>A nyomatai úton vannak</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>A galéria véglegesen törölve</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>A galéria visszaállítva</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>A „Besorolatlan” galéria a helyén marad: ide kerülnek a galéria megadása nélkül feltöltött fájlok.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>%count% formátum importálva, közzététel nélkül: állítsa be az árakat, majd tegye közzé azokat, amelyeket árulni szeretne.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Nincs mit importálni: a katalógusában már megvan a fotólabor által kínált összes formátum.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>%count% már meglévő formátum frissítve: a papír leírása vagy a felbontás a katalógus jelenlegi adatai szerint.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>A hivatkozási kódokat nem sikerült ellenőrizni a fotólabornál (hiányzó API-kulcs vagy elérhetetlen szolgáltatás). Közzététel előtt ellenőrizze őket.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>A fotólabor által nem ismert, ezért kihagyott hivatkozási kódok: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>A nyomatok tesztüzemmódja kikapcsolva</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>A nyomatok tesztüzemmódja bekapcsolva</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>A galéria az adminisztrációs felületen megmarad, de minden nyilvános oldalról eltűnik – a galériák listájáról, a blokkokból, a menükből, a webhelytérképről –, és vele együtt a fényképei is kikerülnek az automatikus galériákból. Az elrejtés nem védelem: a fájlok a public/ mappában maradnak, és aki ismeri a címüket, továbbra is megnyithatja őket.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Mire használhatják a látogatók a galéria fényképeit. Minden fénykép a saját galériájának licencét követi, az automatikus galériákban is. A Creative Commons licenc nem vonható vissza az alatta már közzétett fényképről: ha bizonytalan, maradjon a „Minden jog fenntartva” lehetőségnél, amelyet később bármikor enyhíthet.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Ha üres, a nyomat korlátlan számban készülhet. Egy szám megadása számozott kiadást nyit, és létrehozza a nyilvántartását. Figyelem: mentés után már nem módosítható.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>A fénykép az adminisztrációs felületen megmarad, de eltűnik a nyilvános oldalakról. Törlés helyett ezt válassza, ha a képet érdemes megőrizni, de megmutatni nem szükséges. Az elrejtés nem védelem: a fájl a public/ mappában marad, és aki ismeri a címét, továbbra is megnyithatja.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Megrendelhetővé teszi ezt a fényképet. A választható formátumok az eredetijétől függenek: azok, amelyekhez az arányai és a képpontjai megfelelnek.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 a közelről nézett nyomatokhoz. Falra szánt nagy formátumhoz 200 is elég, így kisebb fájlok is árusíthatók.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Ezt olvassa a vásárló: a méret és a papír, például „30 × 45 cm, Hahnemühle Photo Rag”. A papír máshol nem szerepel.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>A papír neve. Az azonos papírra készülő formátumok ezen a címen csoportosítva jelennek meg a látogató oldalán.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Egy mondat arról, mire való ez a papír; a címe alatt jelenik meg. Ez indokolja a vásárló szemében az árkülönbséget.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Az eredeti leghosszabb oldalának legkisebb mérete, amellyel ez a formátum választható. Ha a fénykép ennél kisebb, egyszerűen nem kapható ebben a méretben.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>A fotólabor kódja ehhez a termékhez. Laborváltáskor csak ezt az oszlopot kell átírni.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Ezzel azonosítják a már leadott rendelések ezt a formátumot. Az átnevezés nem érinti a korábbi eladásokat, de ha már adott el nyomatot, inkább kerülje.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>A becsomagolt nyomat súlya grammban, a szállítási költség kiszámításához. Hagyja üresen, ha nem méri le.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategória</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Kategória kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>A kategóriára mutató link megjelenítése</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galéria: kategóriák</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>A galéria kategóriáinak rácsa, kategóriánként egy bélyegképpel.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galéria: médiafájlok</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Egy kategória fényképeinek és videóinak rácsa.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategóriák száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Médiafájlok száma (üres = összes)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Véletlenszerű kiválasztás</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galéria</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Készítők</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>A webhely saját mezői</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Leírás</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Legújabb fényképek</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Ezen a nyelven (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Ezek a szövegek csak ehhez a nyelvhez tartoznak. A többi mező – fájl, slug, méretek, ár, készítők – mindenhol azonos, és az eredeti nyelv képernyőjén módosítható.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Fájl</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galéria</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>A feltöltés összes médiafájljára érvényes</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Jelölje ki egyszerre az összes hozzáadandó fájlt – legfeljebb %files% fájl, egyenként %size% MB, összesen %total% MB</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Az eredeti fájlok változatlan formában, a webhelyen kívül maradnak meg</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Közös, számozott cím a feltöltés összes médiafájljához. Ha üres, minden cím a fájl nevét veszi át.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>A webhely aláírását a feltöltés összes fényképének egyik sarkába illeszti. A két aláírás (világos és sötét háttérhez) „A webhely grafikái” képernyőn tölthető fel.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Hagyja üresen, ha az egész webhelyre beállított sarkot szeretné használni.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Navigációs útvonal</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Kategóriák</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Kategória</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>A galéria törlése</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Elrejtve</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Borító</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Véletlenszerű borító</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Beállítás borítóként: %media%</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Készítők: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>A kiadás már megnyílt: a mérete többé nem módosítható.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>A videó URL-címe</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Annak az oldalnak a címe, ahol a videó megtekinthető, ahogyan a böngésző címsorában látszik – mentéskor a magánéletet tiszteletben tartó beágyazási URL-címmé alakul. A rendszer a YouTube, a TikTok, a Vimeo és a Dailymotion címeit ismeri fel; minden más beágyazási URL-cím változatlan marad.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Fájlok</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galéria</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Limitált kiadást vagy eladott nyomatot tartalmaz, ezért nem lett importálva a következő galéria: „%slug%”.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Az eredetik megőrzése</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Legutóbb hozzáadottak</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>A fényképek licence</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (közkincs)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (Nevezd meg!)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (Nevezd meg! – Ne add el!)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (Nevezd meg! – Ne add el! – Ne változtasd!)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (Nevezd meg! – Ne add el! – Így add tovább!)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (Nevezd meg! – Ne változtasd!)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (Nevezd meg! – Így add tovább!)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Minden jog fenntartva</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Média</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>A médiafájl alatt, a saját oldalán olvasható képaláírás – hagyja üresen, ha nincs mit mondani róla</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>%count% példányos kiadás</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>A kiadás mérete</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Elrejtve</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>%count% kedvelés</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Eladó</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Nyomatként megvásárolható</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Ebből áll össze a médiafájl nyilvános URL-címe. A feltöltéskor jön létre, és utána már nem követi a címet: ha itt módosítja, átirányítás készül a régi URL-címről. Ha kiüríti, a cím alapján jön létre újra.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>m. d.</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Közzétéve: %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Lefoglalva: %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Ez az oldal címe és a kép helyettesítő szövege. A módosítása nem változtatja meg a médiafájl URL-címét.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Típus</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Más platform</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Fénykép</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Saját tárhelyű videó</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Csak a fent feltöltött új fájlra érvényes: a már tárolt fájlon rajta van a korábban ráhelyezett aláírás, az ismételt ráhelyezés egy másodikat tenne az első fölé.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Média</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Ezek a médiafájlok a Lomtárba kerülnek: eltűnnek a webhelyről, de a fájljaik megmaradnak, és később visszaállíthatók. Folytatja?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Véglegesen törli a kijelölt médiafájlokat és a hozzájuk tartozó fájlokat? Ez a művelet nem vonható vissza.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Véglegesen törölt médiafájlok (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Ehhez a kijelöléshez nincs letölthető fájl: az eredetik nem lettek megőrizve a feltöltéskor, vagy a fájlok már nincsenek a kiszolgálón</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Az archívumot nem sikerült létrehozni a kiszolgálón: próbálja újra, és ha ismét előfordul, értesítse az adminisztrátort</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>A kijelölés mérete %size% MB, egy archívum viszont legfeljebb %limit% MB lehet: jelöljön ki kevesebb fényképet</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>A sorrendet és a borítót nem sikerült menteni</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Nincs kiválasztva célgaléria, ezért semmi sem lett áthelyezve.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Ezt a címet már használja egy galéria: „%slug%”. Válasszon másik nevet.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Áthelyezett médiafájlok (%count%), célgaléria: %category%</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Visszaállított médiafájlok (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Lomtárba helyezett médiafájlok (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Módosított médiafájlok (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>A médiafájlok hozzáadva</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Célgaléria…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Új galéria…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Az új galéria neve</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Következő médiafájl</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galéria</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Előző médiafájl</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Művészi nyomatok</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Minden jog fenntartva</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Építészet</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Tájképek</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Fekete-fehér</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>AI által készített mintafénykép</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Fedett átjáró</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Ellenfényes portré</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Bükkerdő</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Okkersárga homlokzat</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Befagyott tó</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Üvegtető</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Fazekas kezei</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Elhagyatott rakpart</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Utca az esőben</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Hegygerincek reggel</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Kőlépcső</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Vihar a völgy felett</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Megtekintés nagy felbontásban</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Kijelölés: %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galéria: kategóriák</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Az alapértelmezett galéria kategóriái, egy-egy bélyegképpel.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galéria: médiafájlok</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Egy kategória fényképei és videói, ugyanabban a rácsban.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>A rács felett jelenik meg, és ez lesz az oldal leírása is a keresőmotorok és a közösségi oldalak számára (az utóbbiaknál 150 karakterre rövidítve).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>A szöveg túl hosszú (legfeljebb %max% karakter lehet): semmi sem módosult.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>A címek közös része</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Besorolatlan</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>A feltöltés meghaladta a kiszolgáló kapacitását, ezért semmi sem lett hozzáadva. Adja hozzá a fájlokat kisebb részletekben, vagy növelje a post_max_size értékét.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>A kijelölés mérete %size% MB, a megengedett összméret %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Ebbe a galériába nem tölthetők fel fényképek: automatikus, vagy a Lomtárban van.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Túl nagy fájl: %name% (%size% MB). Fájlonként legfeljebb %limit% MB engedélyezett.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Médiafájlok hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Médiafájlok hozzáadása ehhez: „%category%”</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>%count% fájl kijelölve, egyszerre legfeljebb %limit% tölthető fel – a többit egy második feltöltéssel adja hozzá.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Videó</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Videofájl</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>A webhelyen tárolt, a böngésző által lejátszott videó: nincs harmadik fél, így hozzájárulást sem kell kérni. Formátum: mp4, webm vagy ogg, legfeljebb %size% MB. Ha mindkettő ki van töltve, elsőbbséget élvez a fenti URL-címmel szemben.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Vízjel ráhelyezése</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Bal alsó sarok</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Jobb alsó sarok</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>A vízjel sarka</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>A webhelyre beállított sarok</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Bal felső sarok</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Jobb felső sarok</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Galéria létrehozása és feltöltése képekkel</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>A legutóbb hozzáadott képek galériája</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>A teljes fotótár rendezése</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Médiafájl adatainak módosítása</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Galéria elrendezése</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Fényképek áthelyezése másik galériába</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>A fényképek fájljainak letöltése</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Nyomatrendelés kezelése</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>A nyomatok értékesítésének megnyitása</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>A fényképek közzététele a közösségi oldalakon</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Galéria fordítása</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Galéria félretétele és visszaállítása</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>A galéria elérhető a webhelyen</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>A fényképek kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>A licenc kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Galéria hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>A galéria elnevezése</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>A feltöltés elnevezése</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Naponként egy alcím</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Meddig tekint vissza</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>A galéria megnyitása</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Műveletek egy teljes feltöltéssel</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>A jelvények jelentése</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Ennyi az egész</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Szűrés</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>A „Média” megnyitása</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Téma keresése</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>A kép galériája</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>A készítő feltüntetése</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Vissza a galériához</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>A galéria megnyitása</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Kattintás egy bélyegképre</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>A képaláírás megírása</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Videó csatolása</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>A borító kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Nincs mit menteni</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>A galéria megnyitása</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Műveletek több képpel egyszerre</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>A sorrend módosítása</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Médiafájlok hozzáadása</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Útközben semmi sem vész el</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>A galéria megnyitása</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>A kijelöltek áthelyezése</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Az áthelyezendők bejelölése</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>A célgaléria kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Átnevezés, ha szükséges</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>A fájlok letöltése</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>A galéria megnyitása</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>A kívánt fényképek bejelölése</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>A fényképeknek is van lomtáruk</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Az igazolások kinyomtatása</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Rendelés megnyitása</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Innen a fotólabor veszi át</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>A nyomatrendelések</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>A rendelés elküldése a fotólabornak</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Fénykép eladásra kínálása</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Formátum megnyitása</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>A fotólabor kínálatának átvétele</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>A nyomatformátumok</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Az ár megadása</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>A formátum közzététele</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>A súly megadása</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Innen a közösségi oldalak veszik át</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>A beállítás módosítása</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>A közzététel beállítása</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>A sorrend kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>A nyelvi képernyő megnyitása</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>A galéria ezen a nyelven is olvasható</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>A nyelv kiválasztása</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Mentés</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Az összefoglaló lefordítása</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>A cím lefordítása</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Egy galéria levétele a webhelyről</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Egy kattintással semmi sem vész el</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>A galériák megnyitása</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>A galéria visszatétele a webhelyre</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>A Lomtár megnyitása</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>A médiafájlok kategóriái, ezek alkotják a webhely galériáját. A „Besorolatlan” tartalék kategória, nem törölhető. Hozzon létre vagy módosítson egy kategóriát, és adjon hozzá médiafájlokat: a kategóriák itt és a webhelyen is betűrendben jelennek meg. Ha egy galériát a Lomtárba helyez, csak a webhelyről tűnik el: a lista feletti gomb megmutatja, mi van ott, és onnan vissza is állítható.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>A Lomtárba helyezi a galériát: azonnal eltűnik a webhelyről, de a fényképei és azok fájljai érintetlenek maradnak, és a galériák lomtárából visszaállítható</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>A kategória médiafájljai: kattintson az egyikre a fájl, a képaláírás vagy a készítők módosításához, vagy jelöljön be többet, hogy egyszerre törölje őket. Húzással módosíthatja a sorrendjüket, és kiválaszthatja a kategóriát megjelenítő képet; a mentés azonnali.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Az elmúlt napokban hozzáadott médiafájlok száma az összes galériában: %count%, napok szerint csoportosítva. Minden fénykép a bélyegképe alatt jelzett galériához tartozik: a készítők, a jogok, a letöltés és a Lomtárba helyezés ott érvényes, ahol a kép ténylegesen található.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Még nincs hozzáadott médiafájl: ez a galéria magától megtelik, amint egy másikba fényképek kerülnek.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Ebben a kategóriában még nincs médiafájl.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Lomtárba helyezett médiafájlok: a webhelyen már nem láthatók, de a fájljaik megmaradtak. Jelölje be azokat, amelyeket vissza szeretne állítani vagy véglegesen törölne.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>A kategória lomtára üres.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Módosítsa a médiafájl fájlját, képaláírását, készítőit, típusát vagy pozícióját, vagy helyezze át másik kategóriába.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>A webhely összes fényképe, galériától függetlenül: mi eladó, mi van elrejtve, mit kedveltek a látogatók. Szűrjön galéria, értékesítés vagy elrejtés szerint, és kattintson egy bélyegképre a megnyitásához.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Egyetlen fénykép sem felel meg ezeknek a szűrőknek.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Vízjel: a médiafájlok hozzáadásakor a fényképek megkaphatják a webhely aláírását, amely minden létrehozott méret képpontjaiba beleégetve jelenik meg. A két aláírás (világos és sötét háttérhez) „A webhely grafikái” képernyőn tölthető fel; a sarok, a szélesség és a margó a Konfiguráció képernyőn, az Általános csoportban állítható be (Vízjel – Sarok, Szélesség, Margó).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Az eladásra kínált méretek, az áruk és a fotólabor hivatkozási kódja</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>A megrendelt nyomatok: amelyeket a fotólabor nyomtat, és amelyek az Ön aláírására várnak</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>A nyomatok értékesítése zárva van a nyilvánosság előtt: a látogatók még nem rendelhetnek. Addig is mindent beállíthat és kipróbálhat.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>További médiafájlok</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozíció</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Eredetiségigazolás</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Az aláírt eredetiségigazolást külön küldjük el Önnek.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Vásárlás dátuma: %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Ez a szám valóban szerepel a kiadás nyilvántartásában.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Ebből a kiadásból már csak %count% példány maradt.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>A kiadás elfogyott.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>A kiadás a fizetés közben fogyott el: a rendelést kézzel kell kezelni.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Nyomatformátum</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Felbontás (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Magasság (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Megnevezés</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Papír</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>A papír leírása</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Sorrend</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Ár</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Eladásra kínálva</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Szükséges képpontok</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>A fotólabor hivatkozási kódja</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Azonosító</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Ez a formátum már nem kapható ehhez a fényképhez.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>Áfa (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Súly (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Szélesség (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Nyomatformátumok</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Legalacsonyabb ár: %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Nyitott kiadás</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Nyomat rendelése</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Rendelés</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Példányok</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Dátum</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Legutóbbi elutasítás</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Ebben a rendelésben nincs számozott példány.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Fotólabor</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>A fotólabor hivatkozási kódja</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>A rendelés összegét a laborba küldés előtt visszatérítették: a rendelés törölve, a számai visszakerültek a kiadásba.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>A rendelés összegét a laborba küldés után térítették vissza: a rendelést a labornál kell lemondani.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>A rendelés ismét úton van a fotólaborhoz.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Elküldve</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Feladva</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Állapot</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Tesztrendelés: semmi sem készül el, és nem kap számot.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Nyomatrendelések</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Elérhető példányok: %count% / %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Megnyitás</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>A nyomatok tesztüzemmódban vannak: a rendelések valójában nem készülnek el, és nem is kerülnek feladásra.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>A nyomatok tesztüzemmódjának kikapcsolása</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>A nyomatok tesztüzemmódjának bekapcsolása</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Ez a nyomat már nem kapható.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Egy kifizetett nyomat már nem eladó (visszavont fénykép vagy törölt formátum): a rendelést kézzel kell kezelni.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR-kód</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>A galéria QR-kódja, kártyára, szórólapra vagy kiállítási képfeliratra nyomtatáshoz.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Minden jog fenntartva</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>Slug</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Lehetőleg hasonlítson a címre (ékezet, nagybetű és szóköz nélkül). A lakat ikonnal módosítható; az átirányítás megőrzi a keresőkben elért helyezést.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Bélyegkép</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Cím</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>100% pamutból készült, bársonyos szemcséjű művészpapír, a fekete-fehér képekhez, az építészethez és az anyagszerű felületekhez. Ez az aláírt nyomatok papírja.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Szatén fotópapír, amelynek enyhe gyöngyházfénye jól tartja a telített színeket: a mindennapok nyomata, és a legjobb választás járművekről, virágokról vagy graffitikről készült képekhez.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Matt művészpapír, mindenféle tükröződés nélkül, hogy a kép egyetlen részlete se vesszen el a csillogásban: letisztult, keretezésre kész nyomat.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>100% pamutból készült, sima művészpapír, a legbiztosabb választás: kiemeli a finom részleteket, és minden témához illik. Ezt válassza, ha bizonytalan.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%” – online böngészhető fénykép- és videógaléria, %site%. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Az összes fénykép- és videógaléria egy helyen, online böngészve, galériáról galériára: %site%.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%” – online megtekinthető a „%category%” galériában, %site%.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

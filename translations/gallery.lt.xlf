@@ -1,0 +1,1799 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lt" datatype="plaintext" original="gallery.en.xlf">
+        <body>
+            <trans-unit id="kH80qpd">
+                <source>action.apply_credits</source>
+                <target>Priskirti autorių</target>
+            </trans-unit>
+            <trans-unit id="X0RKt8Y">
+                <source>action.apply_hidden</source>
+                <target>Pritaikyti slėpimą</target>
+            </trans-unit>
+            <trans-unit id="90hs43m">
+                <source>action.apply_printable</source>
+                <target>Pritaikyti pardavimą</target>
+            </trans-unit>
+            <trans-unit id="gyW_3Ye">
+                <source>action.apply_rights_reserved</source>
+                <target>Pritaikyti teisių apsaugą</target>
+            </trans-unit>
+            <trans-unit id="GeDA.v_">
+                <source>action.download_highres</source>
+                <target>Atsisiųsti didelės raiškos failus</target>
+            </trans-unit>
+            <trans-unit id="_KYuKvZ">
+                <source>action.download_originals</source>
+                <target>Atsisiųsti originalus</target>
+            </trans-unit>
+            <trans-unit id="DYrEVzQ">
+                <source>action.export_selection</source>
+                <target>Eksportuoti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="C0BLWQ_">
+                <source>action.import_print_catalogue</source>
+                <target>Importuoti laboratorijos katalogą</target>
+            </trans-unit>
+            <trans-unit id="CN88tnV">
+                <source>action.move</source>
+                <target>Perkelti</target>
+            </trans-unit>
+            <trans-unit id="FN9Jswr">
+                <source>action.move_selection</source>
+                <target>Perkelti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="pyWTZUc">
+                <source>action.print_certificates</source>
+                <target>Sertifikatai</target>
+            </trans-unit>
+            <trans-unit id="255He17">
+                <source>action.release_to_lab</source>
+                <target>Siųsti laboratorijai</target>
+            </trans-unit>
+            <trans-unit id="KrzhzB_">
+                <source>action.restore</source>
+                <target>Atkurti</target>
+            </trans-unit>
+            <trans-unit id="5xcBqgP">
+                <source>action.restore_selection</source>
+                <target>Atkurti pažymėtus</target>
+            </trans-unit>
+            <trans-unit id="egBlInb">
+                <source>action.select</source>
+                <target>Pažymėti</target>
+            </trans-unit>
+            <trans-unit id="EvJSKCG">
+                <source>action.select_all</source>
+                <target>Pažymėti viską</target>
+            </trans-unit>
+            <trans-unit id="VOwL1H0">
+                <source>action.translate</source>
+                <target>Versti</target>
+            </trans-unit>
+            <trans-unit id="8w7xgsI">
+                <source>action.trash</source>
+                <target>Šiukšliadėžė</target>
+            </trans-unit>
+            <trans-unit id="K8KQd57">
+                <source>action.trash_selection</source>
+                <target>Perkelti pažymėtus į šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="CTyRVpC">
+                <source>action.view_on_site</source>
+                <target>Žiūrėti svetainėje</target>
+            </trans-unit>
+            <trans-unit id="X4j.TeG">
+                <source>confirm.delete_permanently</source>
+                <target>Galerija „%title%“ bus ištrinta visam laikui kartu su medijos failais ir visomis jų versijomis. Šio veiksmo atšaukti negalima. Tęsti?</target>
+            </trans-unit>
+            <trans-unit id="tu7Zw96">
+                <source>confirm.media_slug_change</source>
+                <target>Pakeitus URL dalį („slug“), pasikeis viešas medijos failo URL, o peradresavimas bus sukurtas automatiškai. Tęsti?</target>
+            </trans-unit>
+            <trans-unit id="RYfKbzg">
+                <source>confirm.title_change</source>
+                <target>Pakeitus pavadinimą, pasikeis kategorijos URL (slug), o peradresavimas bus sukurtas automatiškai. Tęsti?</target>
+            </trans-unit>
+            <trans-unit id="KWlomLY">
+                <source>description.guided_project_gallery_creation</source>
+                <target>Galerija yra medijos failų kategorija: pavadinkite ją, įkelkite nuotraukas, ir ji jau matoma svetainėje.</target>
+            </trans-unit>
+            <trans-unit id="Izavvs0">
+                <source>description.guided_project_gallery_latest</source>
+                <target>Viena galerija savų nuotraukų neturi: ji surenka tai, kas ką tik įkelta į kitas.</target>
+            </trans-unit>
+            <trans-unit id="pRXGL2n">
+                <source>description.guided_project_gallery_library_sorting</source>
+                <target>Visų svetainės nuotraukų peržiūra viename ekrane: kurios parduodamos, kurios paslėptos ir kurios patiko lankytojams.</target>
+            </trans-unit>
+            <trans-unit id="TPdR3Kw">
+                <source>description.guided_project_gallery_media_detail</source>
+                <target>Aprašas, autorius ir vaizdo įrašas, kuris gali būti paleidžiamas atvėrus medijos failą.</target>
+            </trans-unit>
+            <trans-unit id="3RfmhpD">
+                <source>description.guided_project_gallery_medias_arrangement</source>
+                <target>Surikiuokite medijos failus, pasirinkite galerijai atstovaujantį ir redaguokite kelis iš karto.</target>
+            </trans-unit>
+            <trans-unit id="vQRhJrI">
+                <source>description.guided_project_gallery_medias_move</source>
+                <target>Pažymėtos nuotraukos su savo failais perkeliamos į kitą galeriją, o jų puslapiai peradresuoja į naują vietą.</target>
+            </trans-unit>
+            <trans-unit id="u_SEkIG">
+                <source>description.guided_project_gallery_medias_recovery</source>
+                <target>Svetainė grąžina originalus viename archyve ir turi atskirą nuotraukų šiukšliadėžę.</target>
+            </trans-unit>
+            <trans-unit id="GJkJ.cT">
+                <source>description.guided_project_gallery_print_order</source>
+                <target>Užsakymo peržiūra, jo sertifikatų spausdinimas ir siuntimas laboratorijai.</target>
+            </trans-unit>
+            <trans-unit id="tsnfDBM">
+                <source>description.guided_project_gallery_print_setup</source>
+                <target>Formatai, jų kainos ir ką pažymėti, kad nuotrauka būtų parduodama.</target>
+            </trans-unit>
+            <trans-unit id="ZCbafSH">
+                <source>description.guided_project_gallery_social</source>
+                <target>Tvarkos, kuria nuotraukos skelbiamos socialiniuose tinkluose, pasirinkimas.</target>
+            </trans-unit>
+            <trans-unit id="BEHJBXV">
+                <source>description.guided_project_gallery_translation</source>
+                <target>Ta pati galerija kita kalba: pavadinimas ir santrauka verčiami čia, o kiekvienas medijos failas – savo ekrane.</target>
+            </trans-unit>
+            <trans-unit id="Q1mOGK1">
+                <source>description.guided_project_gallery_trash</source>
+                <target>Ištrinta galerija tik pašalinama iš svetainės: visa, kas joje yra, laukia šiukšliadėžėje.</target>
+            </trans-unit>
+            <trans-unit id="nkC0lr6">
+                <source>description.guided_step_gallery_creation_done</source>
+                <target>Jos skelbti nereikia: ji matoma iš karto, kai tik sukuriama, o ją atveria mygtukas „Žiūrėti svetainėje“.</target>
+            </trans-unit>
+            <trans-unit id="1CJpteY">
+                <source>description.guided_step_gallery_creation_files</source>
+                <target>Keli failai iš karto, kiekvienas tampa galerijos medijos failu; nurodyti dydžiai – tai, ką priima serveris.</target>
+            </trans-unit>
+            <trans-unit id="78UExrz">
+                <source>description.guided_step_gallery_creation_license</source>
+                <target>Ką lankytojai galės daryti su nuotraukomis. Jei abejojate, palikite „Visos teisės saugomos“: daugiau teisių visada galima suteikti vėliau, o atšaukti jų nebegalima.</target>
+            </trans-unit>
+            <trans-unit id="YGVaDLj">
+                <source>description.guided_step_gallery_creation_new</source>
+                <target>Kūrimo formoje įkeliama ir pirmoji medijos failų grupė: galerija sukuriama ir užpildoma vienu kartu.</target>
+            </trans-unit>
+            <trans-unit id="gj9qVb7">
+                <source>description.guided_step_gallery_creation_open</source>
+                <target>Čia išvardytos visos svetainės galerijos tokia tvarka, kokia jos rodomos.</target>
+            </trans-unit>
+            <trans-unit id="mi6eS0C">
+                <source>description.guided_step_gallery_creation_title</source>
+                <target>Pavadinimas rodomas svetainėje, iš jo sudaromas ir galerijos adresas.</target>
+            </trans-unit>
+            <trans-unit id="t_seNrA">
+                <source>description.guided_step_gallery_creation_title_root</source>
+                <target>Visi grupės medijos failai gauna šį pavadinimą ir numerį; vėliau kiekvieną galima pataisyti atskirai.</target>
+            </trans-unit>
+            <trans-unit id="1fHHRyd">
+                <source>description.guided_step_gallery_latest_days</source>
+                <target>Per pastarąsias dienas visose galerijose pridėti medijos failai; prie kiekvienos miniatiūros nurodyta galerija, kuriai ji iš tikrųjų priklauso.</target>
+            </trans-unit>
+            <trans-unit id="P9hoDgj">
+                <source>description.guided_step_gallery_latest_done</source>
+                <target>Tai lemia du galerijos grupės nustatymai: kelių dienų papildymai rodomi ir kiek daugiausia nuotraukų matoma. Jei per tą laiką nieko nepridėta, rodoma paskutinė diena, kurią kas nors buvo įkelta.</target>
+            </trans-unit>
+            <trans-unit id="RNNygZc">
+                <source>description.guided_step_gallery_latest_edit</source>
+                <target>Joje negalima nei įkelti, nei keisti tvarkos, nei pasirinkti viršelio: savų nuotraukų, kurias būtų galima tvarkyti, ji neturi.</target>
+            </trans-unit>
+            <trans-unit id="ojYj7qU">
+                <source>description.guided_step_gallery_latest_open</source>
+                <target>Tarp jų yra ir „Naujausi papildymai“, kurią svetainė sukuria pirmą kartą parodžius sąrašą; tai tokia pati galerija kaip kitos, ją galima pervadinti ir perkelti.</target>
+            </trans-unit>
+            <trans-unit id="i4vmOwe">
+                <source>description.guided_step_gallery_latest_selection</source>
+                <target>Autorius, teisės, atsisiuntimas ir perkėlimas į šiukšliadėžę taikomi pažymėtoms nuotraukoms ten, kur jos iš tikrųjų yra: taip visos dienos įkėlimams autorius priskiriamas vienu kartu.</target>
+            </trans-unit>
+            <trans-unit id="tEl1wBS">
+                <source>description.guided_step_gallery_library_sorting_badges</source>
+                <target>Po kiekviena miniatiūra: ar nuotrauka paslėpta, ar parduodama, tiražo dydis, kiek lankytojų ją pamėgo ir ar socialinis tinklas ją rezervavo arba paskelbė. To pakanka atrinkti neatvėrus nė vienos nuotraukos.</target>
+            </trans-unit>
+            <trans-unit id="D4PA3R6">
+                <source>description.guided_step_gallery_library_sorting_done</source>
+                <target>Miniatiūra atveria nuotrauką redaguoti. Nuotraukų tvarka ir žymėjimas lieka galerijos, kuriai jos priklauso, ekrane.</target>
+            </trans-unit>
+            <trans-unit id="nTDHGkf">
+                <source>description.guided_step_gallery_library_sorting_filters</source>
+                <target>Pagal galeriją, pardavimą, slėpimą, saugomas teises. Taip iš karto matyti, kas siūloma pirkėjams.</target>
+            </trans-unit>
+            <trans-unit id="GAKvqHF">
+                <source>description.guided_step_gallery_library_sorting_open</source>
+                <target>Kairiajame stulpelyje, po „Galerija“. Ten surinktos visos svetainės nuotraukos iš visų galerijų.</target>
+            </trans-unit>
+            <trans-unit id="KuytYBP">
+                <source>description.guided_step_gallery_library_sorting_search</source>
+                <target>Ieškoma pavadinimuose, aprašuose ir autorių laukuose, bet ne failų varduose: jų, ieškodamas nuotraukos, niekas neįvedinėja.</target>
+            </trans-unit>
+            <trans-unit id="iqexrio">
+                <source>description.guided_step_gallery_media_detail_category</source>
+                <target>Pakeitus ją čia, perkeliama tik ši nuotrauka su savo failais; kelios pažymėtos nuotraukos perkeliamos galerijos ekrane („Perkelti nuotraukas į kitą galeriją“).</target>
+            </trans-unit>
+            <trans-unit id="LiQHB9j">
+                <source>description.guided_step_gallery_media_detail_credits</source>
+                <target>Rodoma svetainėje kartu su medijos failu; galerijoje tą pačią reikšmę galima įrašyti visiems pažymėtiems.</target>
+            </trans-unit>
+            <trans-unit id="bYJJB2i">
+                <source>description.guided_step_gallery_media_detail_done</source>
+                <target>Medijos failo adresas keičiamas tik atrakinus spynelę, o senasis ir toliau peradresuoja į naująjį.</target>
+            </trans-unit>
+            <trans-unit id="3ySJrIU">
+                <source>description.guided_step_gallery_media_detail_edit</source>
+                <target>Jos medijos failai išvardyti po forma.</target>
+            </trans-unit>
+            <trans-unit id="8RRsfuf">
+                <source>description.guided_step_gallery_media_detail_open</source>
+                <target>Medijos failas visada pasiekiamas iš galerijos, kuriai jis priklauso.</target>
+            </trans-unit>
+            <trans-unit id="KG3ez5A">
+                <source>description.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Ji atveria vienintelį medijos failo ekraną; išsaugojus grįžtama čia.</target>
+            </trans-unit>
+            <trans-unit id="5D6bOZF">
+                <source>description.guided_step_gallery_media_detail_title</source>
+                <target>Jis rodomas po medijos failu, o ekrano skaitytuvas jį perskaito vietoj vaizdo; pataisius jokie adresai nesikeičia.</target>
+            </trans-unit>
+            <trans-unit id="8TKoMp7">
+                <source>description.guided_step_gallery_media_detail_video</source>
+                <target>Įklijuokite puslapio, kuriame žiūrėjote vaizdo įrašą, adresą: platforma atpažįstama savaime. Žemiau esantis laukas skirtas įkelti svetainėje saugomą kopiją.</target>
+            </trans-unit>
+            <trans-unit id="ArzNyRe">
+                <source>description.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Medijos failas, atstovaujantis galerijai visur, kur ji rodoma; jei nepasirinkta, kiekvieną kartą imamas atsitiktinis.</target>
+            </trans-unit>
+            <trans-unit id="Te.35WI">
+                <source>description.guided_step_gallery_medias_arrangement_done</source>
+                <target>Tvarka ir viršelis išsaugomi iš karto; išsaugojimo mygtuko reikia tik pačios galerijos laukams.</target>
+            </trans-unit>
+            <trans-unit id="cEF.MMa">
+                <source>description.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Jos medijos failai išvardyti po forma – ten ir atliekama visa, kas aprašyta toliau.</target>
+            </trans-unit>
+            <trans-unit id="_25nV6p">
+                <source>description.guided_step_gallery_medias_arrangement_open</source>
+                <target>Tvarkytina galerija yra viena iš jų, tik ne „Naujausi papildymai“: ši savų nuotraukų neturi, todėl joje nėra ko tvarkyti.</target>
+            </trans-unit>
+            <trans-unit id="Otdae53">
+                <source>description.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Pažymėkite medijos failus, tada visiems įrašykite tą patį autorių, nurodykite, kad teisės saugomos, atsisiųskite didelės raiškos failus ar originalus arba vienu kartu perkelkite juos į šiukšliadėžę.</target>
+            </trans-unit>
+            <trans-unit id="9EDpagA">
+                <source>description.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Vilkite medijos failą už rankenėlės: nauja tvarka išsaugoma, kai tik jį paleidžiate, nieko patvirtinti nereikia.</target>
+            </trans-unit>
+            <trans-unit id="xFlSzIS">
+                <source>description.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Po vieną grupę, visada iš galerijos, kuriai failai priklausys; atskirai medijos failas niekada nekuriamas.</target>
+            </trans-unit>
+            <trans-unit id="XpV1MRl">
+                <source>description.guided_step_gallery_medias_move_done</source>
+                <target>Senasis kiekvienos nuotraukos puslapis peradresuoja į naują jos adresą, ankstesnėje galerijoje likusios nuotraukos susirikiuoja be tarpo, o jei perkeltas jos viršelis, jis atlaisvinamas.</target>
+            </trans-unit>
+            <trans-unit id="gkDlB1Y">
+                <source>description.guided_step_gallery_medias_move_edit</source>
+                <target>Galerijos medijos failai išvardyti po jos forma – iš ten jie ir perkeliami.</target>
+            </trans-unit>
+            <trans-unit id="wkTaZ1H">
+                <source>description.guided_step_gallery_medias_move_move</source>
+                <target>Failai perkeliami į paskirties galerijos aplanką, o nuotraukos atsiduria po tų, kurios joje jau yra.</target>
+            </trans-unit>
+            <trans-unit id="pF5groX">
+                <source>description.guided_step_gallery_medias_move_open</source>
+                <target>Pradėkite nuo galerijos, kurioje yra perkeliamos nuotraukos, o ne nuo tos, kuri jas priims.</target>
+            </trans-unit>
+            <trans-unit id="W8tdTHK">
+                <source>description.guided_step_gallery_medias_move_select</source>
+                <target>Kelios nuotraukos arba visa galerija – jos perkeliamos ta tvarka, kuria rodomos tinklelyje.</target>
+            </trans-unit>
+            <trans-unit id="mI._Udd">
+                <source>description.guided_step_gallery_medias_move_target</source>
+                <target>Siūlomos visos savų nuotraukų turinčios galerijos, išskyrus tą, kurią žiūrite, ir „Naujausi papildymai“, kuri savų nuotraukų neturi. Paskutinis sąrašo punktas sukuria naują galeriją: jos pavadinimą įrašysite čia pat, šalia.</target>
+            </trans-unit>
+            <trans-unit id="t06hhSP">
+                <source>description.guided_step_gallery_medias_move_title_root</source>
+                <target>Jei lauką paliksite tuščią, nuotraukos išsaugos turėtus pavadinimus; jei užpildysite, jos bus numeruojamos nuo ten, kur baigiasi paskirties galerija – „Automobiliai 12“ taps „Volvo 3“.</target>
+            </trans-unit>
+            <trans-unit id="sKZxCZg">
+                <source>description.guided_step_gallery_medias_recovery_download</source>
+                <target>Vienas zip failas visai atrankai: svetainėje laikomos didelės raiškos nuotraukos arba įkelti originalai, jei galerija nustatyta juos saugoti. Didesnė nei 1 GB atranka atmetama nurodant jos dydį.</target>
+            </trans-unit>
+            <trans-unit id="mWPss93">
+                <source>description.guided_step_gallery_medias_recovery_edit</source>
+                <target>Jos medijos failai išvardyti po forma.</target>
+            </trans-unit>
+            <trans-unit id="8T.dVX5">
+                <source>description.guided_step_gallery_medias_recovery_open</source>
+                <target>Failai atsisiunčiami iš galerijos, kurioje jie yra.</target>
+            </trans-unit>
+            <trans-unit id="6.GSoYt">
+                <source>description.guided_step_gallery_medias_recovery_select</source>
+                <target>Visa galerija iš karto arba tik kelios nuotraukos, kurių ieškote.</target>
+            </trans-unit>
+            <trans-unit id="l38qUVs">
+                <source>description.guided_step_gallery_medias_recovery_trash</source>
+                <target>Kiekviena galerija turi savo šiukšliadėžę: ji atsiranda po galerijos forma, kai tik į ją perkeliama nuotrauka. Joje galima atsisiųsti tuos pačius failus, o „Atkurti“ grąžina nuotraukas į galeriją, po visų kitų.</target>
+            </trans-unit>
+            <trans-unit id="cYSQxiw">
+                <source>description.guided_step_gallery_print_order_certificates</source>
+                <target>Po vieną lapą kiekvienam numeruotam egzemplioriui; siūloma tik riboto tiražo užsakymams.</target>
+            </trans-unit>
+            <trans-unit id="5MLWqpr">
+                <source>description.guided_step_gallery_print_order_detail</source>
+                <target>Egzemplioriai, laboratorija, jos suteiktas numeris ir jos paaiškinimas, jei užsakymas atmestas.</target>
+            </trans-unit>
+            <trans-unit id="ozLSjXh">
+                <source>description.guided_step_gallery_print_order_done</source>
+                <target>Toliau būsena keičiasi savaime, iki pat išsiuntimo.</target>
+            </trans-unit>
+            <trans-unit id="TUyspg9">
+                <source>description.guided_step_gallery_print_order_open</source>
+                <target>Juos sukuria apmokėjimas ir laboratorija: būsenos spalva rodo, kas dar laukia jūsų.</target>
+            </trans-unit>
+            <trans-unit id="Dtye735">
+                <source>description.guided_step_gallery_print_order_release</source>
+                <target>Siūloma tik tiems užsakymams, kurie laukia jūsų, įskaitant atmestus.</target>
+            </trans-unit>
+            <trans-unit id="vdrMdME">
+                <source>description.guided_step_gallery_print_setup_done</source>
+                <target>Belieka pažymėti „Parduodama kaip atspaudas“ prie nuotraukų, kurias parduodate, ir pradėti pardavimą: kol „Atspaudų pardavimas“ išjungtas, tai primena įspėjimas šių ekranų viršuje.</target>
+            </trans-unit>
+            <trans-unit id="mwwAUyV">
+                <source>description.guided_step_gallery_print_setup_edit</source>
+                <target>Kiekvienas formatas nustatomas atskirame jo ekrane.</target>
+            </trans-unit>
+            <trans-unit id="esDFV4F">
+                <source>description.guided_step_gallery_print_setup_import</source>
+                <target>Jei jūsų laboratorija skelbia savo asortimentą, šis mygtukas jį perkelia iš karto. Jei ne, formatus sukurkite patys.</target>
+            </trans-unit>
+            <trans-unit id="6VmejR9">
+                <source>description.guided_step_gallery_print_setup_open</source>
+                <target>Ką siūlo parduotuvė: dydis, popierius, kaina. Kol šis sąrašas tuščias, niekas neparduodama.</target>
+            </trans-unit>
+            <trans-unit id="zfBh3ig">
+                <source>description.guided_step_gallery_print_setup_price</source>
+                <target>Kaina, kurią moka klientas, įskaitant laboratorijos kainą ir jūsų antkainį.</target>
+            </trans-unit>
+            <trans-unit id="_De1g0e">
+                <source>description.guided_step_gallery_print_setup_published</source>
+                <target>Nepaskelbtas formatas niekur nesiūlomas.</target>
+            </trans-unit>
+            <trans-unit id="8KE0WgB">
+                <source>description.guided_step_gallery_print_setup_weight</source>
+                <target>Supakuoto atspaudo svoris gramais, reikalingas pristatymo mokesčiui apskaičiuoti.</target>
+            </trans-unit>
+            <trans-unit id="mtSCDaj">
+                <source>description.guided_step_gallery_social_done</source>
+                <target>Tinklai ir skelbimo dažnis nustatomi socialinių tinklų dalyje. Nuotraukų sąraše paskui matyti, kurios rezervuotos, o kurios jau paskelbtos.</target>
+            </trans-unit>
+            <trans-unit id="mnsoh7Y">
+                <source>description.guided_step_gallery_social_entry</source>
+                <target>Redagavimo mygtukas eilutės gale.</target>
+            </trans-unit>
+            <trans-unit id="OLNxgmG">
+                <source>description.guided_step_gallery_social_open</source>
+                <target>Tarp galerijos nustatymų – nuotraukų skelbimo tvarka.</target>
+            </trans-unit>
+            <trans-unit id="mVZR8fn">
+                <source>description.guided_step_gallery_social_value</source>
+                <target>random: atsitiktinai iš dar nepaskelbtų nuotraukų. oldest: nuo seniausios iki naujausios.</target>
+            </trans-unit>
+            <trans-unit id="SMlsw1z">
+                <source>description.guided_step_gallery_translation_action</source>
+                <target>Mygtukas galeriją atveria iš karto pirmąja kalba, į kurią reikia versti. Jis rodomas tik tada, kai svetainėje nurodyta daugiau nei viena kalba.</target>
+            </trans-unit>
+            <trans-unit id="S2ZYlSH">
+                <source>description.guided_step_gallery_translation_done</source>
+                <target>Atverkite jos puslapį tos kalbos adresu: vietoj pradinės kalbos pavadinimo ten rodomas išverstasis.</target>
+            </trans-unit>
+            <trans-unit id="SQM2iet">
+                <source>description.guided_step_gallery_translation_locale</source>
+                <target>Skirtukais pereinama iš vienos kalbos į kitą; pirmoji yra ta, kuria galerija buvo parašyta.</target>
+            </trans-unit>
+            <trans-unit id="yfbui7q">
+                <source>description.guided_step_gallery_translation_open</source>
+                <target>Vertimas pradedamas nuo galerijų sąrašo.</target>
+            </trans-unit>
+            <trans-unit id="qauYGsJ">
+                <source>description.guided_step_gallery_translation_summary</source>
+                <target>Socialiniuose tinkluose bendrinama santrauka pateikiama laužtiniuose skliaustuose, o po lauku „Donovan“ gali ją perfrazuoti.</target>
+            </trans-unit>
+            <trans-unit id="GqbyPbi">
+                <source>description.guided_step_gallery_translation_title</source>
+                <target>Pavadinimas laužtiniuose skliaustuose yra pradinės kalbos: jis rodomas, kol nieko neįvedate.</target>
+            </trans-unit>
+            <trans-unit id="vZywfgl">
+                <source>description.guided_step_gallery_trash_delete</source>
+                <target>„Perkelti į šiukšliadėžę“ paprašo patvirtinti ir perkelia galeriją į šiukšliadėžę: jos medija, failai ir adresas išsaugomi, tik jos puslapis nuo šiol atsako, kad jo nebėra. Pažymėkite kelias galerijas, kad perkeltumėte jas kartu.</target>
+            </trans-unit>
+            <trans-unit id="Pkkkoh1">
+                <source>description.guided_step_gallery_trash_done</source>
+                <target>Ištrinti galeriją visam laikui galima kitu šiukšliadėžės mygtuku, skirtu tik administratoriui: tik jis pašalina failus iš serverio. Pažymėkite kelias galerijas, kad ištuštintumėte šiukšliadėžę vienu kartu.</target>
+            </trans-unit>
+            <trans-unit id="KaOuqrH">
+                <source>description.guided_step_gallery_trash_open</source>
+                <target>Galerijos, kurias svetainė šiuo metu rodo.</target>
+            </trans-unit>
+            <trans-unit id="Mu398NM">
+                <source>description.guided_step_gallery_trash_restore</source>
+                <target>Ji grįžta į savo vietą su savo medija ir pozicija, o jos adresas vėl veikia.</target>
+            </trans-unit>
+            <trans-unit id="DHPb38w">
+                <source>description.guided_step_gallery_trash_switch</source>
+                <target>Mygtukas virš sąrašo perjungia tarp svetainėje rodomų ir atidėtų galerijų – tai tas pats ekranas, tik rodantis kitą pusę.</target>
+            </trans-unit>
+            <trans-unit id="0c4vHm8">
+                <source>email.edition_signature_intro</source>
+                <target>Ką tik apmokėtas riboto tiražo meninio atspaudo užsakymas: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="_TvysP9">
+                <source>email.edition_signature_what_next</source>
+                <target>Atspaudų užsakymų ekrane atsispausdinkite sertifikatus, pasirašykite juos, išsiųskite paštu ir tada perduokite užsakymą laboratorijai.</target>
+            </trans-unit>
+            <trans-unit id="wDdLiQI">
+                <source>email.edition_sold_certificate</source>
+                <target>Ranka pasirašytas ir sunumeruotas jo autentiškumo sertifikatas jums atkeliaus paštu atskirai.</target>
+            </trans-unit>
+            <trans-unit id="k0xm2FS">
+                <source>email.edition_sold_intro</source>
+                <target>Jūsų atspaudo numeris tiraže: %numbers%.</target>
+            </trans-unit>
+            <trans-unit id="n9hHC1r">
+                <source>email.edition_sold_verify</source>
+                <target>Patikrinti sertifikatą</target>
+            </trans-unit>
+            <trans-unit id="ZiBgMjW">
+                <source>email.print_cancelled_intro</source>
+                <target>Laboratorija atšaukė atspaudų užsakymą %number%, jis nebus išspausdintas.</target>
+            </trans-unit>
+            <trans-unit id="eZObqEC">
+                <source>email.print_cancelled_subject</source>
+                <target>Atspaudų užsakymas atšauktas</target>
+            </trans-unit>
+            <trans-unit id="ScbLaFK">
+                <source>email.print_cancelled_what_next</source>
+                <target>Klientas sumokėjo ir nieko negaus: grąžinkite jam pinigus arba užsakykite tuos pačius atspaudus kitur.</target>
+            </trans-unit>
+            <trans-unit id="CSUrULC">
+                <source>email.print_edition_signature_subject</source>
+                <target>Meninis atspaudas laukia parašo</target>
+            </trans-unit>
+            <trans-unit id="M5CRf2l">
+                <source>email.print_edition_sold_subject</source>
+                <target>Jūsų numeruotas atspaudas</target>
+            </trans-unit>
+            <trans-unit id="44LMjP7">
+                <source>email.print_shipped_care</source>
+                <target>Atspaudą išpakuokite ant lygaus paviršiaus ir laikykite už kraštų: meniniame popieriuje lieka ir kiekvienas lenkimas, ir pirštų žymės.</target>
+            </trans-unit>
+            <trans-unit id="EHSzojO">
+                <source>email.print_shipped_intro</source>
+                <target>Jūsų atspaudai išsiųsti iš laboratorijos ir jau pakeliui.</target>
+            </trans-unit>
+            <trans-unit id="FDDrwha">
+                <source>email.print_shipped_subject</source>
+                <target>Jūsų atspaudai išsiųsti</target>
+            </trans-unit>
+            <trans-unit id="ZSCwjpo">
+                <source>flash.gallery_category_deleted_permanently</source>
+                <target>Galerija ištrinta visam laikui</target>
+            </trans-unit>
+            <trans-unit id="XcWUcOA">
+                <source>flash.gallery_category_restored</source>
+                <target>Galerija atkurta</target>
+            </trans-unit>
+            <trans-unit id="LvG.6xE">
+                <source>flash.gallery_category_uncategorized_kept</source>
+                <target>Galerija „Be kategorijos“ lieka: į ją patenka failai, įkelti nenurodžius galerijos.</target>
+            </trans-unit>
+            <trans-unit id="jEF1Zc.">
+                <source>flash.print_catalogue_imported</source>
+                <target>Importuota formatų: %count%. Jie nepaskelbti: nustatykite savo kainas ir paskelbkite tuos, kuriuos parduodate.</target>
+            </trans-unit>
+            <trans-unit id="B5bZPiE">
+                <source>flash.print_catalogue_nothing_to_import</source>
+                <target>Nėra ko importuoti: jūsų kataloge jau yra visi laboratorijos siūlomi formatai.</target>
+            </trans-unit>
+            <trans-unit id="VTeVq8A">
+                <source>flash.print_catalogue_refreshed</source>
+                <target>Atnaujinta jau esamų formatų: %count%. Popieriaus aprašas arba raiška dabar tokie, kokie pateikiami kataloge.</target>
+            </trans-unit>
+            <trans-unit id="6OJbprz">
+                <source>flash.print_catalogue_unchecked</source>
+                <target>Nepavyko patikrinti kodų laboratorijoje (nėra API rakto arba paslauga nepasiekiama). Prieš skelbdami juos patikrinkite.</target>
+            </trans-unit>
+            <trans-unit id="dT7Qa5p">
+                <source>flash.print_catalogue_unknown_skus</source>
+                <target>Laboratorijai nežinomi kodai praleisti: %skus%</target>
+            </trans-unit>
+            <trans-unit id="VT.tHCu">
+                <source>flash.print_test_mode_disabled</source>
+                <target>Atspaudų bandomasis režimas išjungtas</target>
+            </trans-unit>
+            <trans-unit id="nU1I8wY">
+                <source>flash.print_test_mode_enabled</source>
+                <target>Atspaudų bandomasis režimas įjungtas</target>
+            </trans-unit>
+            <trans-unit id="Xb8nkRY">
+                <source>help.gallery_category_hidden</source>
+                <target>Galerija lieka administravimo aplinkoje, bet dingsta iš visų viešų puslapių – sąrašo, blokų, meniu, svetainės žemėlapio, – o jos nuotraukos kartu dingsta iš automatinių galerijų. Paslėpti nereiškia apsaugoti: failai lieka kataloge public/ ir kiekvienas, žinantis jų adresą, vis tiek gali juos atverti.</target>
+            </trans-unit>
+            <trans-unit id="IUk.lVu">
+                <source>help.gallery_license</source>
+                <target>Ką lankytojai gali daryti su šios galerijos nuotraukomis. Kiekvienai nuotraukai galioja jos galerijos licencija, taip pat ir automatinėse galerijose. „Creative Commons“ licencijos atšaukti nebegalima, jei nuotrauka su ja jau paskelbta: jei abejojate, palikite „Visos teisės saugomos“ – laisvesnę licenciją visada galėsite suteikti vėliau.</target>
+            </trans-unit>
+            <trans-unit id="qncHJ9S">
+                <source>help.gallery_media_edition_size</source>
+                <target>Jei laukas tuščias, tiražas neribotas. Įrašius skaičių pradedamas numeruotas tiražas ir sukuriamas jo registras. Dėmesio: išsaugojus šio skaičiaus pakeisti nebegalima.</target>
+            </trans-unit>
+            <trans-unit id="DmyK2yX">
+                <source>help.gallery_media_hidden</source>
+                <target>Nuotrauka lieka administravimo aplinkoje, bet dingsta iš viešų puslapių. Tai geriau nei ištrinti, kai nuotrauką verta išsaugoti, bet nebūtina rodyti. Paslėpti nereiškia apsaugoti: failas lieka kataloge public/ ir kiekvienas, žinantis jo adresą, vis tiek gali jį atverti.</target>
+            </trans-unit>
+            <trans-unit id="G2NQ1TB">
+                <source>help.gallery_media_printable</source>
+                <target>Leidžia užsisakyti šios nuotraukos atspaudą. Siūlomi formatai priklauso nuo originalo: tik tie, kuriems tinka jo proporcijos ir pakanka pikselių.</target>
+            </trans-unit>
+            <trans-unit id="4cNQ8IL">
+                <source>help.print_format_dpi</source>
+                <target>300 – atspaudui, į kurį žiūrima iš arti. Dideliam, ant sienos kabančiam formatui pakanka 200, be to, tada galima parduoti ir mažesnių failų atspaudus.</target>
+            </trans-unit>
+            <trans-unit id="u7Tkzvu">
+                <source>help.print_format_label</source>
+                <target>Ką skaito klientas: dydis ir popierius, pavyzdžiui, „30 × 45 cm, Hahnemühle Photo Rag“. Popierius niekur kitur nenurodomas.</target>
+            </trans-unit>
+            <trans-unit id="G1rR6QD">
+                <source>help.print_format_paper</source>
+                <target>Popieriaus pavadinimas. Lankytojo puslapyje to paties popieriaus formatai sugrupuojami po šia antrašte.</target>
+            </trans-unit>
+            <trans-unit id="7EDqKQn">
+                <source>help.print_format_paper_description</source>
+                <target>Vienas sakinys apie tai, kam šis popierius tinka, rodomas po jo antrašte. Būtent jis klientui paaiškina kainų skirtumą.</target>
+            </trans-unit>
+            <trans-unit id="aM5drLM">
+                <source>help.print_format_required_pixels</source>
+                <target>Mažiausias originalo ilgosios kraštinės ilgis, kad šis formatas būtų siūlomas. Jei ji trumpesnė, šio dydžio nuotraukos atspaudas tiesiog nesiūlomas.</target>
+            </trans-unit>
+            <trans-unit id="C6NG7RN">
+                <source>help.print_format_sku</source>
+                <target>Kodas, kurį šiam produktui suteikė laboratorija. Pakeitus laboratoriją, reikia perrašyti tik šį stulpelį.</target>
+            </trans-unit>
+            <trans-unit id="ITATQ_W">
+                <source>help.print_format_slug</source>
+                <target>Pagal tai jau pateikti užsakymai atpažįsta šį formatą. Pervadinimas ankstesnių pardavimų nepaveikia, bet, kai atspaudų jau parduota, geriau to nedaryti.</target>
+            </trans-unit>
+            <trans-unit id="hPLYDKJ">
+                <source>help.print_format_weight</source>
+                <target>Supakuoto atspaudo svoris gramais pristatymo mokesčiui apskaičiuoti. Jei jo nesveriate, palikite tuščią.</target>
+            </trans-unit>
+            <trans-unit id="xzaPeIL">
+                <source>label.block_category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="Ebmb53l">
+                <source>label.block_category_placeholder</source>
+                <target>Pasirinkti kategoriją</target>
+            </trans-unit>
+            <trans-unit id="M1RweXW">
+                <source>label.block_display_more</source>
+                <target>Rodyti nuorodą į kategoriją</target>
+            </trans-unit>
+            <trans-unit id="dPqltUo">
+                <source>label.block_gallery_categories</source>
+                <target>Galerija: kategorijos</target>
+            </trans-unit>
+            <trans-unit id="P0e2WhL">
+                <source>label.block_gallery_categories_description</source>
+                <target>Galerijos kategorijų tinklelis, po vieną miniatiūrą kiekvienai kategorijai.</target>
+            </trans-unit>
+            <trans-unit id="FW14vqs">
+                <source>label.block_gallery_medias</source>
+                <target>Galerija: medija</target>
+            </trans-unit>
+            <trans-unit id="6tJoQoy">
+                <source>label.block_gallery_medias_description</source>
+                <target>Kategorijos nuotraukų ir vaizdo įrašų tinklelis.</target>
+            </trans-unit>
+            <trans-unit id="AvLaFXa">
+                <source>label.block_max_categories</source>
+                <target>Kategorijų skaičius (tuščia = visos)</target>
+            </trans-unit>
+            <trans-unit id="9L2V5gd">
+                <source>label.block_max_medias</source>
+                <target>Medijos failų skaičius (tuščia = visi)</target>
+            </trans-unit>
+            <trans-unit id="LUKicrM">
+                <source>label.block_random</source>
+                <target>Parinkti atsitiktinai</target>
+            </trans-unit>
+            <trans-unit id="uq8VpqZ">
+                <source>label.category_gallery</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="efSspGE">
+                <source>label.credits</source>
+                <target>Nuotraukos autorius</target>
+            </trans-unit>
+            <trans-unit id="aIZFxNx">
+                <source>label.data</source>
+                <target>Svetainės laukai</target>
+            </trans-unit>
+            <trans-unit id="Zb4xuOb">
+                <source>label.description</source>
+                <target>Aprašymas</target>
+            </trans-unit>
+            <trans-unit id="BNowKFG">
+                <source>label.feed_gallery</source>
+                <target>Naujausios nuotraukos</target>
+            </trans-unit>
+            <trans-unit id="LHpZe.c">
+                <source>label.fieldset_this_language</source>
+                <target>Šia kalba (%language%)</target>
+            </trans-unit>
+            <trans-unit id="p8XUdUk">
+                <source>label.fieldset_this_language_help</source>
+                <target>Šie tekstai priklauso tik šiai kalbai. Kiti laukai – failas, URL dalis, matmenys, kaina, autorius – visur vienodi ir keičiami pradinės kalbos ekrane.</target>
+            </trans-unit>
+            <trans-unit id="DmcAvc0">
+                <source>label.file</source>
+                <target>Failas</target>
+            </trans-unit>
+            <trans-unit id="xIT8oRk">
+                <source>label.gallery</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="dPUFmj4">
+                <source>label.gallery_batch_credits_help</source>
+                <target>Taikoma visiems šio įkėlimo medijos failams</target>
+            </trans-unit>
+            <trans-unit id="gYFo864">
+                <source>label.gallery_batch_files_help</source>
+                <target>Pasirinkite visus failus, kuriuos norite pridėti vienu kartu – daugiausia failų: %files%, po %size% MB kiekvienas, iš viso %total% MB</target>
+            </trans-unit>
+            <trans-unit id="TZOvqdr">
+                <source>label.gallery_batch_keep_originals_help</source>
+                <target>Pradiniai failai saugomi už svetainės ribų, tokie, kokie buvo įkelti</target>
+            </trans-unit>
+            <trans-unit id="TBocwS7">
+                <source>label.gallery_batch_title_root_help</source>
+                <target>Bendras pavadinimas, numeruojamas kiekvienam šio įkėlimo medijos failui. Jei laukas tuščias, pavadinimu tampa failo vardas.</target>
+            </trans-unit>
+            <trans-unit id="RAF21QQ">
+                <source>label.gallery_batch_watermark_help</source>
+                <target>Kiekvienos įkeliamos nuotraukos kampe įterpia svetainės ženklą. Abu ženklai (šviesiam ir tamsiam fonui) įkeliami skiltyje „Svetainės grafika“.</target>
+            </trans-unit>
+            <trans-unit id="W99Hwqo">
+                <source>label.gallery_batch_watermark_position_help</source>
+                <target>Palikite tuščią, jei norite naudoti visai svetainei nustatytą kampą.</target>
+            </trans-unit>
+            <trans-unit id="wKQ8Ao1">
+                <source>label.gallery_breadcrumb</source>
+                <target>Naršymo kelias</target>
+            </trans-unit>
+            <trans-unit id="KeejqV_">
+                <source>label.gallery_categories</source>
+                <target>Kategorijos</target>
+            </trans-unit>
+            <trans-unit id=".1Ld4rw">
+                <source>label.gallery_category</source>
+                <target>Kategorija</target>
+            </trans-unit>
+            <trans-unit id="ERw4UJk">
+                <source>label.gallery_category_delete</source>
+                <target>Ištrinti šią galeriją</target>
+            </trans-unit>
+            <trans-unit id="_gReEM4">
+                <source>label.gallery_category_hidden</source>
+                <target>Paslėpta</target>
+            </trans-unit>
+            <trans-unit id="l789a03">
+                <source>label.gallery_cover</source>
+                <target>Viršelis</target>
+            </trans-unit>
+            <trans-unit id="NSzMI4q">
+                <source>label.gallery_cover_random</source>
+                <target>Atsitiktinis viršelis</target>
+            </trans-unit>
+            <trans-unit id="c2twKhn">
+                <source>label.gallery_cover_select</source>
+                <target>Naudoti %media% kaip viršelį</target>
+            </trans-unit>
+            <trans-unit id="piIsfVu">
+                <source>label.gallery_credits</source>
+                <target>Nuotraukos autorius: %credits%</target>
+            </trans-unit>
+            <trans-unit id="Wv_0._e">
+                <source>label.gallery_edition_frozen</source>
+                <target>Tiražas jau pradėtas: jo dydžio pakeisti nebegalima.</target>
+            </trans-unit>
+            <trans-unit id="TdPUsM5">
+                <source>label.gallery_external_url</source>
+                <target>Vaizdo įrašo URL</target>
+            </trans-unit>
+            <trans-unit id="ls7sBoS">
+                <source>label.gallery_external_url_help</source>
+                <target>Puslapio, kuriame žiūrimas vaizdo įrašas, adresas, toks, koks rodomas naršyklės juostoje – išsaugant jis paverčiamas privatumą tausojančiu įterpimo URL. Atpažįstami „YouTube“, „TikTok“, „Vimeo“ ir „Dailymotion“; bet koks kitas įterpimo URL išsaugomas toks, koks yra.</target>
+            </trans-unit>
+            <trans-unit id="jOBEUyc">
+                <source>label.gallery_files</source>
+                <target>Failai</target>
+            </trans-unit>
+            <trans-unit id="3xeb7Jf">
+                <source>label.gallery_home</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="fCjEmNO">
+                <source>label.gallery_import_edition_refused</source>
+                <target>Galerijoje „%slug%“ yra ribotas tiražas arba parduotas atspaudas: ji neimportuota.</target>
+            </trans-unit>
+            <trans-unit id="t8zInxp">
+                <source>label.gallery_keep_originals</source>
+                <target>Saugoti originalus</target>
+            </trans-unit>
+            <trans-unit id="tkYIy2h">
+                <source>label.gallery_latest_title</source>
+                <target>Naujausi papildymai</target>
+            </trans-unit>
+            <trans-unit id="MqxW4ie">
+                <source>label.gallery_license</source>
+                <target>Nuotraukų licencija</target>
+            </trans-unit>
+            <trans-unit id="o0nKQUm">
+                <source>label.gallery_license_cc0</source>
+                <target>CC0 1.0 (viešasis domenas)</target>
+            </trans-unit>
+            <trans-unit id="ppZMQR0">
+                <source>label.gallery_license_cc_by</source>
+                <target>CC BY 4.0 (priskyrimas)</target>
+            </trans-unit>
+            <trans-unit id="_DqtpLD">
+                <source>label.gallery_license_cc_by_nc</source>
+                <target>CC BY-NC 4.0 (priskyrimas, nekomercinis naudojimas)</target>
+            </trans-unit>
+            <trans-unit id="Odd7K8Q">
+                <source>label.gallery_license_cc_by_nc_nd</source>
+                <target>CC BY-NC-ND 4.0 (priskyrimas, nekomercinis naudojimas, jokių išvestinių kūrinių)</target>
+            </trans-unit>
+            <trans-unit id="bmah4Vw">
+                <source>label.gallery_license_cc_by_nc_sa</source>
+                <target>CC BY-NC-SA 4.0 (priskyrimas, nekomercinis naudojimas, platinimas tomis pačiomis sąlygomis)</target>
+            </trans-unit>
+            <trans-unit id="s8mjiem">
+                <source>label.gallery_license_cc_by_nd</source>
+                <target>CC BY-ND 4.0 (priskyrimas, jokių išvestinių kūrinių)</target>
+            </trans-unit>
+            <trans-unit id="uHHg2Hl">
+                <source>label.gallery_license_cc_by_sa</source>
+                <target>CC BY-SA 4.0 (priskyrimas, platinimas tomis pačiomis sąlygomis)</target>
+            </trans-unit>
+            <trans-unit id="OknpPT1">
+                <source>label.gallery_license_reserved</source>
+                <target>Visos teisės saugomos</target>
+            </trans-unit>
+            <trans-unit id="HdrTU43">
+                <source>label.gallery_media</source>
+                <target>Medija</target>
+            </trans-unit>
+            <trans-unit id="etPVw0k">
+                <source>label.gallery_media_description_help</source>
+                <target>Aprašas, rodomas po medijos failu jo puslapyje – palikite tuščią, jei nėra ką pasakyti</target>
+            </trans-unit>
+            <trans-unit id="OAtTKpM">
+                <source>label.gallery_media_edition_of</source>
+                <target>Tiražas: %count%</target>
+            </trans-unit>
+            <trans-unit id="9M0_OVl">
+                <source>label.gallery_media_edition_size</source>
+                <target>Tiražo dydis</target>
+            </trans-unit>
+            <trans-unit id="yrrXk1E">
+                <source>label.gallery_media_hidden</source>
+                <target>Paslėpta</target>
+            </trans-unit>
+            <trans-unit id="qnXVBQB">
+                <source>label.gallery_media_likes</source>
+                <target>Patinka: %count%</target>
+            </trans-unit>
+            <trans-unit id="biQ727w">
+                <source>label.gallery_media_on_sale</source>
+                <target>Parduodama</target>
+            </trans-unit>
+            <trans-unit id="PIdz2k_">
+                <source>label.gallery_media_printable</source>
+                <target>Parduodama kaip atspaudas</target>
+            </trans-unit>
+            <trans-unit id="HEqsH6R">
+                <source>label.gallery_media_slug_help</source>
+                <target>Sudaro viešą medijos failo URL. Ši dalis nustatoma vieną kartą, įkeliant, ir pavadinimo nebeseka: ją pakeitus čia, iš senojo URL sukuriamas peradresavimas. Ištrynus ji sudaroma iš naujo pagal pavadinimą.</target>
+            </trans-unit>
+            <trans-unit id="6GHHnG5">
+                <source>label.gallery_media_social_date_format</source>
+                <target>m-d</target>
+            </trans-unit>
+            <trans-unit id="gEONyN.">
+                <source>label.gallery_media_social_published</source>
+                <target>Paskelbta %date%</target>
+            </trans-unit>
+            <trans-unit id="D0XUPes">
+                <source>label.gallery_media_social_reserved</source>
+                <target>Rezervuota %date%</target>
+            </trans-unit>
+            <trans-unit id="HTN3j6r">
+                <source>label.gallery_media_title_help</source>
+                <target>Naudojama kaip puslapio pavadinimas ir alternatyvusis paveikslėlio tekstas. Pakeitus medijos failo URL nesikeičia.</target>
+            </trans-unit>
+            <trans-unit id="idlCeLh">
+                <source>label.gallery_media_type</source>
+                <target>Tipas</target>
+            </trans-unit>
+            <trans-unit id="9_Pk3K.">
+                <source>label.gallery_media_type_dailymotion</source>
+                <target>Dailymotion</target>
+            </trans-unit>
+            <trans-unit id="Z9MgXx.">
+                <source>label.gallery_media_type_embed</source>
+                <target>Kita platforma</target>
+            </trans-unit>
+            <trans-unit id="rJve7_N">
+                <source>label.gallery_media_type_image</source>
+                <target>Nuotrauka</target>
+            </trans-unit>
+            <trans-unit id="XvFRzuS">
+                <source>label.gallery_media_type_tiktok</source>
+                <target>TikTok</target>
+            </trans-unit>
+            <trans-unit id="iHps1Uh">
+                <source>label.gallery_media_type_video</source>
+                <target>Svetainėje laikomas vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="dZgvqOw">
+                <source>label.gallery_media_type_vimeo</source>
+                <target>Vimeo</target>
+            </trans-unit>
+            <trans-unit id="4AIUuLC">
+                <source>label.gallery_media_type_youtube</source>
+                <target>YouTube</target>
+            </trans-unit>
+            <trans-unit id="HCvgA8A">
+                <source>label.gallery_media_watermark_help</source>
+                <target>Taikoma tik naujam, aukščiau įkeltam failui: jau saugomas failas turi savo ženklą, o uždėjus jį dar kartą, ant pirmojo atsirastų antras.</target>
+            </trans-unit>
+            <trans-unit id="xGcRomG">
+                <source>label.gallery_medias</source>
+                <target>Medija</target>
+            </trans-unit>
+            <trans-unit id="WHkdhcj">
+                <source>label.gallery_medias_delete_confirm</source>
+                <target>Šie medijos failai bus perkelti į šiukšliadėžę: svetainėje jų nebeliks, bet failai bus išsaugoti ir galėsite juos atkurti. Tęsti?</target>
+            </trans-unit>
+            <trans-unit id="CR7vBJk">
+                <source>label.gallery_medias_delete_permanently_confirm</source>
+                <target>Visam laikui ištrinti pasirinktą mediją ir jos failus? Šio veiksmo atšaukti negalima.</target>
+            </trans-unit>
+            <trans-unit id="RQABxuW">
+                <source>label.gallery_medias_deleted_permanently</source>
+                <target>Medija ištrinta visam laikui (%count%)</target>
+            </trans-unit>
+            <trans-unit id="ktR2r9c">
+                <source>label.gallery_medias_download_empty</source>
+                <target>Šiai atrankai nėra failų, kuriuos būtų galima atsisiųsti: įkeliant originalai nebuvo išsaugoti arba failų serveryje nebėra</target>
+            </trans-unit>
+            <trans-unit id="7BWtrCD">
+                <source>label.gallery_medias_download_failed</source>
+                <target>Nepavyko serveryje įrašyti archyvo: bandykite dar kartą, o jei tai pasikartos, praneškite administratoriui</target>
+            </trans-unit>
+            <trans-unit id="elSpSsF">
+                <source>label.gallery_medias_download_too_large</source>
+                <target>Ši atranka užima %size% MB, o archyve telpa daugiausia %limit% MB: pasirinkite mažiau nuotraukų</target>
+            </trans-unit>
+            <trans-unit id="ZKKrfjg">
+                <source>label.gallery_medias_layout_failed</source>
+                <target>Nepavyko išsaugoti tvarkos ir viršelio</target>
+            </trans-unit>
+            <trans-unit id="CEn_FM8">
+                <source>label.gallery_medias_move_refused</source>
+                <target>Nepasirinkta paskirties galerija, niekas neperkelta.</target>
+            </trans-unit>
+            <trans-unit id="FEBjehK">
+                <source>label.gallery_medias_move_slug_taken</source>
+                <target>Adresą „%slug%“ jau naudoja kita galerija: pasirinkite kitą pavadinimą.</target>
+            </trans-unit>
+            <trans-unit id="y6cD5vx">
+                <source>label.gallery_medias_moved</source>
+                <target>Medija perkelta į galeriją „%category%“ (%count%)</target>
+            </trans-unit>
+            <trans-unit id="N1MazvR">
+                <source>label.gallery_medias_restored</source>
+                <target>Medija atkurta (%count%)</target>
+            </trans-unit>
+            <trans-unit id="V9d6r7K">
+                <source>label.gallery_medias_trashed</source>
+                <target>Medija perkelta į šiukšliadėžę (%count%)</target>
+            </trans-unit>
+            <trans-unit id="bX31DTF">
+                <source>label.gallery_medias_updated</source>
+                <target>Medija pakeista (%count%)</target>
+            </trans-unit>
+            <trans-unit id="FcTlx.S">
+                <source>label.gallery_medias_uploaded</source>
+                <target>Medija pridėta</target>
+            </trans-unit>
+            <trans-unit id="Cb_NgzE">
+                <source>label.gallery_move_target</source>
+                <target>Paskirties galerija…</target>
+            </trans-unit>
+            <trans-unit id="fF2Y9..">
+                <source>label.gallery_move_target_new</source>
+                <target>+ Nauja galerija…</target>
+            </trans-unit>
+            <trans-unit id="kAVVnIM">
+                <source>label.gallery_move_target_new_title</source>
+                <target>Naujos galerijos pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="XXF8ySm">
+                <source>label.gallery_next_media</source>
+                <target>Kitas medijos failas</target>
+            </trans-unit>
+            <trans-unit id="OCO_Wst">
+                <source>label.gallery_page_title</source>
+                <target>Galerija</target>
+            </trans-unit>
+            <trans-unit id="to8DKkH">
+                <source>label.gallery_previous_media</source>
+                <target>Ankstesnis medijos failas</target>
+            </trans-unit>
+            <trans-unit id="lDL3Sp_">
+                <source>label.gallery_printable_title</source>
+                <target>Meniniai atspaudai</target>
+            </trans-unit>
+            <trans-unit id="_C7uCBW">
+                <source>label.gallery_rights_reserved</source>
+                <target>Visos teisės saugomos</target>
+            </trans-unit>
+            <trans-unit id="Zycpj2Z">
+                <source>label.gallery_sample_category_architecture</source>
+                <target>Architektūra</target>
+            </trans-unit>
+            <trans-unit id="p2tuodK">
+                <source>label.gallery_sample_category_landscapes</source>
+                <target>Peizažai</target>
+            </trans-unit>
+            <trans-unit id="Rx1YdcW">
+                <source>label.gallery_sample_category_monochrome</source>
+                <target>Nespalvotos nuotraukos</target>
+            </trans-unit>
+            <trans-unit id="ILddClr">
+                <source>label.gallery_sample_credits</source>
+                <target>Dirbtinio intelekto sukurta pavyzdinė nuotrauka</target>
+            </trans-unit>
+            <trans-unit id="2PI9Wm3">
+                <source>label.gallery_sample_media_arcade</source>
+                <target>Dengtas pasažas</target>
+            </trans-unit>
+            <trans-unit id="OLdhz4f">
+                <source>label.gallery_sample_media_backlit</source>
+                <target>Portretas prieš šviesą</target>
+            </trans-unit>
+            <trans-unit id="hKrQ69g">
+                <source>label.gallery_sample_media_beeches</source>
+                <target>Bukų miškas</target>
+            </trans-unit>
+            <trans-unit id="3PeOvJu">
+                <source>label.gallery_sample_media_facade</source>
+                <target>Ochros spalvos fasadas</target>
+            </trans-unit>
+            <trans-unit id="ad_PGsJ">
+                <source>label.gallery_sample_media_frozen_lake</source>
+                <target>Užšalęs ežeras</target>
+            </trans-unit>
+            <trans-unit id="aq8N28J">
+                <source>label.gallery_sample_media_glass_roof</source>
+                <target>Stiklinis stogas</target>
+            </trans-unit>
+            <trans-unit id="dDmRs80">
+                <source>label.gallery_sample_media_potter</source>
+                <target>Puodžiaus rankos</target>
+            </trans-unit>
+            <trans-unit id="iPC3xK8">
+                <source>label.gallery_sample_media_quay</source>
+                <target>Tuščia krantinė</target>
+            </trans-unit>
+            <trans-unit id="SxdINes">
+                <source>label.gallery_sample_media_rain</source>
+                <target>Gatvė lietuje</target>
+            </trans-unit>
+            <trans-unit id="msRBble">
+                <source>label.gallery_sample_media_ridges</source>
+                <target>Kalnų keteros ryte</target>
+            </trans-unit>
+            <trans-unit id="YMGJ.AD">
+                <source>label.gallery_sample_media_staircase</source>
+                <target>Akmeniniai laiptai</target>
+            </trans-unit>
+            <trans-unit id="ksGC1Qi">
+                <source>label.gallery_sample_media_storm</source>
+                <target>Audra virš slėnio</target>
+            </trans-unit>
+            <trans-unit id="0jFJ6cD">
+                <source>label.gallery_see_high_resolution</source>
+                <target>Žiūrėti didele raiška</target>
+            </trans-unit>
+            <trans-unit id="zFS89X0">
+                <source>label.gallery_select_media</source>
+                <target>Pasirinkti %media%</target>
+            </trans-unit>
+            <trans-unit id="wvsSdt9">
+                <source>label.gallery_showcase_categories</source>
+                <target>Galerija: kategorijos</target>
+            </trans-unit>
+            <trans-unit id="NBLgQGC">
+                <source>label.gallery_showcase_categories_description</source>
+                <target>Numatytosios galerijos kategorijos, po vieną miniatiūrą kiekvienai.</target>
+            </trans-unit>
+            <trans-unit id="nxfeIqD">
+                <source>label.gallery_showcase_medias</source>
+                <target>Galerija: medija</target>
+            </trans-unit>
+            <trans-unit id="RoY17wP">
+                <source>label.gallery_showcase_medias_description</source>
+                <target>Kategorijos nuotraukos ir vaizdo įrašai tame pačiame tinklelyje.</target>
+            </trans-unit>
+            <trans-unit id="kzjuixf">
+                <source>label.gallery_summary_social_network_help</source>
+                <target>Rodoma virš tinklelio ir naudojama kaip puslapio aprašas paieškos sistemoms ir socialiniams tinklams (pastariesiems sutrumpinama iki 150 ženklų).</target>
+            </trans-unit>
+            <trans-unit id="3QNGGIe">
+                <source>label.gallery_text_too_long</source>
+                <target>Tekstas per ilgas (didžiausias ženklų skaičius: %max%): niekas nepakeista.</target>
+            </trans-unit>
+            <trans-unit id="K_aPgsR">
+                <source>label.gallery_title_root</source>
+                <target>Bendra pavadinimų dalis</target>
+            </trans-unit>
+            <trans-unit id="90B21eD">
+                <source>label.gallery_uncategorized</source>
+                <target>Be kategorijos</target>
+            </trans-unit>
+            <trans-unit id="ro.0LLT">
+                <source>label.gallery_upload_batch_refused</source>
+                <target>Failų rinkinys viršijo serverio galimybes, niekas nepridėta. Pridėkite failus mažesniais rinkiniais arba padidinkite post_max_size.</target>
+            </trans-unit>
+            <trans-unit id="GppscvJ">
+                <source>label.gallery_upload_batch_too_large</source>
+                <target>Pasirinkti failai užima %size% MB, o iš viso leidžiama %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="3CJb_xX">
+                <source>label.gallery_upload_category_refused</source>
+                <target>Į šią galeriją nuotraukų pridėti negalima: ji automatinė arba yra šiukšliadėžėje.</target>
+            </trans-unit>
+            <trans-unit id="VE8m6HQ">
+                <source>label.gallery_upload_file_too_large</source>
+                <target>Failo %name% dydis – %size% MB, o vienam failui leidžiama %limit% MB.</target>
+            </trans-unit>
+            <trans-unit id="iJiINmC">
+                <source>label.gallery_upload_medias</source>
+                <target>Pridėti mediją</target>
+            </trans-unit>
+            <trans-unit id="rTovff5">
+                <source>label.gallery_upload_medias_to</source>
+                <target>Pridėti mediją į „%category%“</target>
+            </trans-unit>
+            <trans-unit id="e3pXXku">
+                <source>label.gallery_upload_too_many_files</source>
+                <target>Pasirinkta failų: %count%, o vienu kartu leidžiama daugiausia %limit% – likusius pridėkite kitu įkėlimu.</target>
+            </trans-unit>
+            <trans-unit id="u7e3TST">
+                <source>label.gallery_video</source>
+                <target>Vaizdo įrašas</target>
+            </trans-unit>
+            <trans-unit id="uBlQUqr">
+                <source>label.gallery_video_file</source>
+                <target>Vaizdo failas</target>
+            </trans-unit>
+            <trans-unit id="sMyJ0fj">
+                <source>label.gallery_video_file_help</source>
+                <target>Svetainėje laikomas ir naršyklės atkuriamas vaizdo įrašas: jokių trečiųjų šalių, todėl ir sutikimo prašyti nereikia. Formatai – mp4, webm arba ogg, ne daugiau kaip %size% MB. Jei užpildyti abu laukai, pirmenybė teikiama jam, o ne aukščiau nurodytam URL.</target>
+            </trans-unit>
+            <trans-unit id="w8G1sA.">
+                <source>label.gallery_watermark</source>
+                <target>Uždėti vandenženklį</target>
+            </trans-unit>
+            <trans-unit id="iq.lrBZ">
+                <source>label.gallery_watermark_bottom_left</source>
+                <target>Apačioje kairėje</target>
+            </trans-unit>
+            <trans-unit id="vHce3i_">
+                <source>label.gallery_watermark_bottom_right</source>
+                <target>Apačioje dešinėje</target>
+            </trans-unit>
+            <trans-unit id="4nxV9SN">
+                <source>label.gallery_watermark_position</source>
+                <target>Vandenženklio kampas</target>
+            </trans-unit>
+            <trans-unit id="jdhftK7">
+                <source>label.gallery_watermark_position_default</source>
+                <target>Svetainei nustatytas kampas</target>
+            </trans-unit>
+            <trans-unit id="Hve.7_b">
+                <source>label.gallery_watermark_top_left</source>
+                <target>Viršuje kairėje</target>
+            </trans-unit>
+            <trans-unit id="JvOLpdi">
+                <source>label.gallery_watermark_top_right</source>
+                <target>Viršuje dešinėje</target>
+            </trans-unit>
+            <trans-unit id="IINCTrH">
+                <source>label.guided_project_gallery_creation</source>
+                <target>Sukurti galeriją ir ją užpildyti</target>
+            </trans-unit>
+            <trans-unit id="bquVmv7">
+                <source>label.guided_project_gallery_latest</source>
+                <target>Naujausių papildymų galerija</target>
+            </trans-unit>
+            <trans-unit id="gHWL00H">
+                <source>label.guided_project_gallery_library_sorting</source>
+                <target>Sutvarkyti visą nuotraukų archyvą</target>
+            </trans-unit>
+            <trans-unit id="vUEEKrm">
+                <source>label.guided_project_gallery_media_detail</source>
+                <target>Pataisyti medijos failą</target>
+            </trans-unit>
+            <trans-unit id="5Kw6l6b">
+                <source>label.guided_project_gallery_medias_arrangement</source>
+                <target>Sutvarkyti galeriją</target>
+            </trans-unit>
+            <trans-unit id="wB2voWt">
+                <source>label.guided_project_gallery_medias_move</source>
+                <target>Perkelti nuotraukas į kitą galeriją</target>
+            </trans-unit>
+            <trans-unit id="jo6ewZB">
+                <source>label.guided_project_gallery_medias_recovery</source>
+                <target>Atsisiųsti nuotraukų failus</target>
+            </trans-unit>
+            <trans-unit id="37g2Fw3">
+                <source>label.guided_project_gallery_print_order</source>
+                <target>Sutvarkyti atspaudo užsakymą</target>
+            </trans-unit>
+            <trans-unit id="c1tUhx0">
+                <source>label.guided_project_gallery_print_setup</source>
+                <target>Pradėti atspaudų pardavimą</target>
+            </trans-unit>
+            <trans-unit id="6WDA_k1">
+                <source>label.guided_project_gallery_social</source>
+                <target>Skelbti nuotraukas socialiniuose tinkluose</target>
+            </trans-unit>
+            <trans-unit id="RvPgsqV">
+                <source>label.guided_project_gallery_translation</source>
+                <target>Išversti galeriją</target>
+            </trans-unit>
+            <trans-unit id="zZGX7f.">
+                <source>label.guided_project_gallery_trash</source>
+                <target>Atidėti galeriją ir vėl ją grąžinti</target>
+            </trans-unit>
+            <trans-unit id="XVdjXZ2">
+                <source>label.guided_step_gallery_creation_done</source>
+                <target>Jūsų galerija jau svetainėje</target>
+            </trans-unit>
+            <trans-unit id="UzAnVT7">
+                <source>label.guided_step_gallery_creation_files</source>
+                <target>Pasirinkti nuotraukas</target>
+            </trans-unit>
+            <trans-unit id="yI2Rw9c">
+                <source>label.guided_step_gallery_creation_license</source>
+                <target>Pasirinkti galerijos licenciją</target>
+            </trans-unit>
+            <trans-unit id="zdXlkGQ">
+                <source>label.guided_step_gallery_creation_new</source>
+                <target>Pridėti galeriją</target>
+            </trans-unit>
+            <trans-unit id="n1nNcIE">
+                <source>label.guided_step_gallery_creation_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="Mo1LKYK">
+                <source>label.guided_step_gallery_creation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="0Hk76s1">
+                <source>label.guided_step_gallery_creation_title</source>
+                <target>Suteikti galerijai pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="0hrdUQX">
+                <source>label.guided_step_gallery_creation_title_root</source>
+                <target>Pavadinti įkeliamą rinkinį</target>
+            </trans-unit>
+            <trans-unit id="d18B8wI">
+                <source>label.guided_step_gallery_latest_days</source>
+                <target>Atskira antraštė kiekvienai dienai</target>
+            </trans-unit>
+            <trans-unit id="fAKxDtZ">
+                <source>label.guided_step_gallery_latest_done</source>
+                <target>Kiek dienų ji apima</target>
+            </trans-unit>
+            <trans-unit id="ZnFu1z7">
+                <source>label.guided_step_gallery_latest_edit</source>
+                <target>Atverti šią galeriją</target>
+            </trans-unit>
+            <trans-unit id="GAdFc1E">
+                <source>label.guided_step_gallery_latest_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="f.iiB8l">
+                <source>label.guided_step_gallery_latest_selection</source>
+                <target>Tvarkyti vieno įkėlimo nuotraukas</target>
+            </trans-unit>
+            <trans-unit id="wSrbBiE">
+                <source>label.guided_step_gallery_library_sorting_badges</source>
+                <target>Peržiūrėti ženklelius</target>
+            </trans-unit>
+            <trans-unit id="QGmWhXe">
+                <source>label.guided_step_gallery_library_sorting_done</source>
+                <target>Tai viskas</target>
+            </trans-unit>
+            <trans-unit id="fgBbByj">
+                <source>label.guided_step_gallery_library_sorting_filters</source>
+                <target>Filtruoti</target>
+            </trans-unit>
+            <trans-unit id="4hVNcWZ">
+                <source>label.guided_step_gallery_library_sorting_open</source>
+                <target>Atverti „Medija“</target>
+            </trans-unit>
+            <trans-unit id="m4RzVfu">
+                <source>label.guided_step_gallery_library_sorting_search</source>
+                <target>Ieškoti pagal temą</target>
+            </trans-unit>
+            <trans-unit id="XHZrQIt">
+                <source>label.guided_step_gallery_media_detail_category</source>
+                <target>Jo galerija</target>
+            </trans-unit>
+            <trans-unit id="9HSb61v">
+                <source>label.guided_step_gallery_media_detail_credits</source>
+                <target>Nurodyti autorių</target>
+            </trans-unit>
+            <trans-unit id="HmrPSos">
+                <source>label.guided_step_gallery_media_detail_done</source>
+                <target>Grįžti į galeriją</target>
+            </trans-unit>
+            <trans-unit id="eauKfEm">
+                <source>label.guided_step_gallery_media_detail_edit</source>
+                <target>Atverti galeriją</target>
+            </trans-unit>
+            <trans-unit id="iBav8rm">
+                <source>label.guided_step_gallery_media_detail_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="QLYSf9k">
+                <source>label.guided_step_gallery_media_detail_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="OuLJJeG">
+                <source>label.guided_step_gallery_media_detail_thumbnail</source>
+                <target>Spustelėti miniatiūrą</target>
+            </trans-unit>
+            <trans-unit id="SlcSSZ0">
+                <source>label.guided_step_gallery_media_detail_title</source>
+                <target>Parašyti aprašą</target>
+            </trans-unit>
+            <trans-unit id="IF3UV4f">
+                <source>label.guided_step_gallery_media_detail_video</source>
+                <target>Susieti vaizdo įrašą</target>
+            </trans-unit>
+            <trans-unit id="TIB.wO4">
+                <source>label.guided_step_gallery_medias_arrangement_cover</source>
+                <target>Pasirinkti viršelį</target>
+            </trans-unit>
+            <trans-unit id="ftul.1E">
+                <source>label.guided_step_gallery_medias_arrangement_done</source>
+                <target>Nieko išsaugoti nereikia</target>
+            </trans-unit>
+            <trans-unit id="DAX_cAK">
+                <source>label.guided_step_gallery_medias_arrangement_edit</source>
+                <target>Atverti galeriją</target>
+            </trans-unit>
+            <trans-unit id="1jtx0y6">
+                <source>label.guided_step_gallery_medias_arrangement_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="a.ZIaLM">
+                <source>label.guided_step_gallery_medias_arrangement_selection</source>
+                <target>Tvarkyti kelis iš karto</target>
+            </trans-unit>
+            <trans-unit id="rhpwTfo">
+                <source>label.guided_step_gallery_medias_arrangement_sort</source>
+                <target>Pakeisti tvarką</target>
+            </trans-unit>
+            <trans-unit id="66ermhL">
+                <source>label.guided_step_gallery_medias_arrangement_upload</source>
+                <target>Pridėti medijos failų</target>
+            </trans-unit>
+            <trans-unit id="fe.h6V5">
+                <source>label.guided_step_gallery_medias_move_done</source>
+                <target>Pakeliui niekas nedingsta</target>
+            </trans-unit>
+            <trans-unit id="7IPBecj">
+                <source>label.guided_step_gallery_medias_move_edit</source>
+                <target>Atverti galeriją</target>
+            </trans-unit>
+            <trans-unit id="92tGQLV">
+                <source>label.guided_step_gallery_medias_move_move</source>
+                <target>Perkelti pasirinktas nuotraukas</target>
+            </trans-unit>
+            <trans-unit id="y2ZU7gV">
+                <source>label.guided_step_gallery_medias_move_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="8uZzDnF">
+                <source>label.guided_step_gallery_medias_move_select</source>
+                <target>Pažymėti, ką perkeliate</target>
+            </trans-unit>
+            <trans-unit id="6YEgcdO">
+                <source>label.guided_step_gallery_medias_move_target</source>
+                <target>Pasirinkti paskirties galeriją</target>
+            </trans-unit>
+            <trans-unit id="QRh.b5j">
+                <source>label.guided_step_gallery_medias_move_title_root</source>
+                <target>Pervadinti nuotraukas arba ne</target>
+            </trans-unit>
+            <trans-unit id="mCeDa1s">
+                <source>label.guided_step_gallery_medias_recovery_download</source>
+                <target>Atsisiųsti nuotraukas</target>
+            </trans-unit>
+            <trans-unit id="2TezmzH">
+                <source>label.guided_step_gallery_medias_recovery_edit</source>
+                <target>Atverti galeriją</target>
+            </trans-unit>
+            <trans-unit id="jY7KCuO">
+                <source>label.guided_step_gallery_medias_recovery_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="j3oITjX">
+                <source>label.guided_step_gallery_medias_recovery_select</source>
+                <target>Pažymėti, ko norite</target>
+            </trans-unit>
+            <trans-unit id="YCBsgHX">
+                <source>label.guided_step_gallery_medias_recovery_trash</source>
+                <target>Nuotraukos irgi turi šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="OBiehmP">
+                <source>label.guided_step_gallery_print_order_certificates</source>
+                <target>Spausdinti sertifikatus</target>
+            </trans-unit>
+            <trans-unit id="fVdQX7k">
+                <source>label.guided_step_gallery_print_order_detail</source>
+                <target>Atverti užsakymą</target>
+            </trans-unit>
+            <trans-unit id="hi3VdFZ">
+                <source>label.guided_step_gallery_print_order_done</source>
+                <target>Toliau darbą tęsia laboratorija</target>
+            </trans-unit>
+            <trans-unit id="lV6IvWA">
+                <source>label.guided_step_gallery_print_order_open</source>
+                <target>Atspaudų užsakymai</target>
+            </trans-unit>
+            <trans-unit id="E2Zc6FG">
+                <source>label.guided_step_gallery_print_order_release</source>
+                <target>Siųsti užsakymą laboratorijai</target>
+            </trans-unit>
+            <trans-unit id="KDDjH_n">
+                <source>label.guided_step_gallery_print_setup_done</source>
+                <target>Pateikti nuotrauką pardavimui</target>
+            </trans-unit>
+            <trans-unit id="2BYhjJo">
+                <source>label.guided_step_gallery_print_setup_edit</source>
+                <target>Atverti formatą</target>
+            </trans-unit>
+            <trans-unit id="1g03sEI">
+                <source>label.guided_step_gallery_print_setup_import</source>
+                <target>Perkelti laboratorijos asortimentą</target>
+            </trans-unit>
+            <trans-unit id="iLWhg4e">
+                <source>label.guided_step_gallery_print_setup_open</source>
+                <target>Atspaudų formatai</target>
+            </trans-unit>
+            <trans-unit id="9_6Mttc">
+                <source>label.guided_step_gallery_print_setup_price</source>
+                <target>Nustatyti kainą</target>
+            </trans-unit>
+            <trans-unit id="dXd9cfo">
+                <source>label.guided_step_gallery_print_setup_published</source>
+                <target>Paskelbti formatą</target>
+            </trans-unit>
+            <trans-unit id="DMisMmI">
+                <source>label.guided_step_gallery_print_setup_weight</source>
+                <target>Nurodyti svorį</target>
+            </trans-unit>
+            <trans-unit id="DURR9LZ">
+                <source>label.guided_step_gallery_social_done</source>
+                <target>Toliau darbą tęsia socialiniai tinklai</target>
+            </trans-unit>
+            <trans-unit id="pQHuT8T">
+                <source>label.guided_step_gallery_social_entry</source>
+                <target>Pakeisti nustatymą</target>
+            </trans-unit>
+            <trans-unit id="plEGRwB">
+                <source>label.guided_step_gallery_social_open</source>
+                <target>Skelbimo nustatymas</target>
+            </trans-unit>
+            <trans-unit id="_g645l4">
+                <source>label.guided_step_gallery_social_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="H4I7wgs">
+                <source>label.guided_step_gallery_social_value</source>
+                <target>Pasirinkti tvarką</target>
+            </trans-unit>
+            <trans-unit id="q6C08E8">
+                <source>label.guided_step_gallery_translation_action</source>
+                <target>Atverti kalbos ekraną</target>
+            </trans-unit>
+            <trans-unit id="uYyNRsl">
+                <source>label.guided_step_gallery_translation_done</source>
+                <target>Galerija skaitoma ta kalba</target>
+            </trans-unit>
+            <trans-unit id="D1GIGuh">
+                <source>label.guided_step_gallery_translation_locale</source>
+                <target>Pasirinkti kalbą</target>
+            </trans-unit>
+            <trans-unit id="i64OORv">
+                <source>label.guided_step_gallery_translation_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="1Gl6BfV">
+                <source>label.guided_step_gallery_translation_save</source>
+                <target>Išsaugoti</target>
+            </trans-unit>
+            <trans-unit id="yRTuWxF">
+                <source>label.guided_step_gallery_translation_summary</source>
+                <target>Išversti santrauką</target>
+            </trans-unit>
+            <trans-unit id="uJPLZvG">
+                <source>label.guided_step_gallery_translation_title</source>
+                <target>Išversti pavadinimą</target>
+            </trans-unit>
+            <trans-unit id="van4.w.">
+                <source>label.guided_step_gallery_trash_delete</source>
+                <target>Pašalinti galeriją iš svetainės</target>
+            </trans-unit>
+            <trans-unit id="eknZGH_">
+                <source>label.guided_step_gallery_trash_done</source>
+                <target>Vienu spustelėjimu niekas nedingsta</target>
+            </trans-unit>
+            <trans-unit id="KwKB63W">
+                <source>label.guided_step_gallery_trash_open</source>
+                <target>Atverti galerijas</target>
+            </trans-unit>
+            <trans-unit id="rqg.OV9">
+                <source>label.guided_step_gallery_trash_restore</source>
+                <target>Grąžinti galeriją į svetainę</target>
+            </trans-unit>
+            <trans-unit id="Jx.swox">
+                <source>label.guided_step_gallery_trash_switch</source>
+                <target>Atverti šiukšliadėžę</target>
+            </trans-unit>
+            <trans-unit id="IJ3OllR">
+                <source>label.info_gallery_category</source>
+                <target>Medijos kategorijos – tai ir yra svetainės galerija. „Be kategorijos“ yra atsarginė kategorija, jos ištrinti negalima. Sukurkite arba redaguokite kategoriją ir pridėkite į ją medijos: ir čia, ir svetainėje kategorijos išdėstomos abėcėlės tvarka. Į šiukšliadėžę perkelta galerija tik pašalinama iš svetainės: mygtukas virš sąrašo parodo, kas ten laukia, ir leidžia grąžinti.</target>
+            </trans-unit>
+            <trans-unit id="FyUiQ4f">
+                <source>label.info_gallery_category_delete</source>
+                <target>Perkelia galeriją į šiukšliadėžę: ji iš karto dingsta iš svetainės, bet jos nuotraukos ir failai lieka nepaliesti, o galeriją galite atkurti iš galerijų šiukšliadėžės</target>
+            </trans-unit>
+            <trans-unit id="MN07kow">
+                <source>label.info_gallery_category_medias</source>
+                <target>Kategorijos medija: spustelėkite failą, kad pakeistumėte jį patį, jo aprašą ar autorių, arba pažymėkite kelis, kad ištrintumėte vienu kartu. Vilkite juos, kad pakeistumėte tvarką, ir pasirinkite tą, kuris atstovauja kategorijai – viskas išsaugoma iš karto.</target>
+            </trans-unit>
+            <trans-unit id="OkZgRPb">
+                <source>label.info_gallery_category_medias_automatic</source>
+                <target>Per pastarąsias dienas visose galerijose pridėta medijos failų: %count%. Jie sugrupuoti pagal dieną. Kiekviena nuotrauka priklauso po jos miniatiūra nurodytai galerijai: autorius, teisės, atsisiuntimas ir perkėlimas į šiukšliadėžę taikomi ten, kur ji iš tikrųjų yra.</target>
+            </trans-unit>
+            <trans-unit id="Db6BKrG">
+                <source>label.info_gallery_category_medias_automatic_empty</source>
+                <target>Kol kas medijos nepridėta: ši galerija prisipildo savaime, kai tik nuotraukų atsiranda kitoje.</target>
+            </trans-unit>
+            <trans-unit id="w9lrEZ2">
+                <source>label.info_gallery_category_medias_empty</source>
+                <target>Šioje kategorijoje medijos dar nėra.</target>
+            </trans-unit>
+            <trans-unit id="T42IlA6">
+                <source>label.info_gallery_category_medias_trash</source>
+                <target>Į šiukšliadėžę perkelta medija: svetainėje jos nebėra, bet failai išsaugoti. Pažymėkite failus, kad juos atkurtumėte arba ištrintumėte visam laikui.</target>
+            </trans-unit>
+            <trans-unit id="mAdNzM3">
+                <source>label.info_gallery_category_medias_trash_empty</source>
+                <target>Šios kategorijos šiukšliadėžė tuščia.</target>
+            </trans-unit>
+            <trans-unit id="p9AVN3s">
+                <source>label.info_gallery_media</source>
+                <target>Pakeiskite šio medijos failo turinį, aprašą, autorių, tipą ar poziciją arba perkelkite jį į kitą kategoriją.</target>
+            </trans-unit>
+            <trans-unit id="b1rhBEw">
+                <source>label.info_gallery_medias</source>
+                <target>Visos svetainės nuotraukos iš visų galerijų: kas parduodama, kas paslėpta, kas patiko lankytojams. Filtruokite pagal galeriją, pardavimą ar paslėpimą ir spustelėkite miniatiūrą, kad atvertumėte nuotrauką.</target>
+            </trans-unit>
+            <trans-unit id="ewKlD_G">
+                <source>label.info_gallery_medias_empty</source>
+                <target>Šių filtrų neatitinka jokia nuotrauka.</target>
+            </trans-unit>
+            <trans-unit id="8u5Nm4A">
+                <source>label.info_gallery_watermark</source>
+                <target>Vandenženklis: pridedant medijos rinkinį, nuotraukas galima pažymėti svetainės ženklu, įterpiamu į kiekvieno sukurto dydžio pikselius. Abu ženklai (šviesiam ir tamsiam fonui) įkeliami skiltyje „Svetainės grafika“; kampas, plotis ir paraštė nustatomi skiltyje „Konfigūracija“, grupėje „Bendrieji“ (vandenženklio kampas, plotis, paraštė).</target>
+            </trans-unit>
+            <trans-unit id="AIfAjoT">
+                <source>label.info_print_formats</source>
+                <target>Parduodami dydžiai, jų kainos ir laboratorijos kodas</target>
+            </trans-unit>
+            <trans-unit id="Jyd93RN">
+                <source>label.info_print_orders</source>
+                <target>Užsakyti atspaudai: tie, kuriuos spausdina laboratorija, ir tie, kurie laukia jūsų parašo</target>
+            </trans-unit>
+            <trans-unit id="PLxo.GD">
+                <source>label.info_print_sale_closed</source>
+                <target>Atspaudų pardavimas lankytojams dar neatvertas: niekas kol kas negali užsisakyti. Tuo tarpu galite viską nustatyti ir išbandyti.</target>
+            </trans-unit>
+            <trans-unit id="knMSD8.">
+                <source>label.load_more</source>
+                <target>Rodyti daugiau medijos</target>
+            </trans-unit>
+            <trans-unit id="Rfi.GLm">
+                <source>label.position</source>
+                <target>Pozicija</target>
+            </trans-unit>
+            <trans-unit id="lyVtafg">
+                <source>label.print_certificate</source>
+                <target>Autentiškumo sertifikatas</target>
+            </trans-unit>
+            <trans-unit id="Fj_w29o">
+                <source>label.print_certificate_posted</source>
+                <target>Pasirašytas autentiškumo sertifikatas jums bus išsiųstas atskirai.</target>
+            </trans-unit>
+            <trans-unit id="mY07tEY">
+                <source>label.print_certificate_sold_on</source>
+                <target>Įsigijimo data: %date%</target>
+            </trans-unit>
+            <trans-unit id="jKlEeP3">
+                <source>label.print_certificate_valid</source>
+                <target>Šis numeris tikrai yra tiražo registre.</target>
+            </trans-unit>
+            <trans-unit id="US3MsoN">
+                <source>label.print_edition_not_enough</source>
+                <target>Likęs šio tiražo egzempliorių skaičius: %count%.</target>
+            </trans-unit>
+            <trans-unit id="F52zAfc">
+                <source>label.print_edition_sold_out</source>
+                <target>Tiražas išparduotas.</target>
+            </trans-unit>
+            <trans-unit id="_McNLGp">
+                <source>label.print_edition_sold_out_after_payment</source>
+                <target>Tiražas išparduotas, kol vyko mokėjimas: užsakymą reikia sutvarkyti rankiniu būdu.</target>
+            </trans-unit>
+            <trans-unit id="szhHswB">
+                <source>label.print_format</source>
+                <target>Atspaudo formatas</target>
+            </trans-unit>
+            <trans-unit id="Av6btlK">
+                <source>label.print_format_dpi</source>
+                <target>Raiška (dpi)</target>
+            </trans-unit>
+            <trans-unit id="bLkh9SI">
+                <source>label.print_format_height</source>
+                <target>Aukštis (cm)</target>
+            </trans-unit>
+            <trans-unit id="mEVpkG2">
+                <source>label.print_format_label</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="hC01YRw">
+                <source>label.print_format_paper</source>
+                <target>Popierius</target>
+            </trans-unit>
+            <trans-unit id="D7jZdEM">
+                <source>label.print_format_paper_description</source>
+                <target>Popieriaus aprašas</target>
+            </trans-unit>
+            <trans-unit id="v7W416N">
+                <source>label.print_format_position</source>
+                <target>Eilės numeris</target>
+            </trans-unit>
+            <trans-unit id="7grHlQq">
+                <source>label.print_format_price</source>
+                <target>Kaina</target>
+            </trans-unit>
+            <trans-unit id="5UUkyFc">
+                <source>label.print_format_published</source>
+                <target>Siūloma pirkti</target>
+            </trans-unit>
+            <trans-unit id="rQJL6UC">
+                <source>label.print_format_required_pixels</source>
+                <target>Reikalingi pikseliai</target>
+            </trans-unit>
+            <trans-unit id="Z9yvUp.">
+                <source>label.print_format_sku</source>
+                <target>Laboratorijos kodas</target>
+            </trans-unit>
+            <trans-unit id="bgVSshv">
+                <source>label.print_format_slug</source>
+                <target>Identifikatorius</target>
+            </trans-unit>
+            <trans-unit id="XCmxjQf">
+                <source>label.print_format_unavailable</source>
+                <target>Šiai nuotraukai šis formatas nebesiūlomas.</target>
+            </trans-unit>
+            <trans-unit id="szsi9sl">
+                <source>label.print_format_vat</source>
+                <target>PVM (%)</target>
+            </trans-unit>
+            <trans-unit id="VDZUxBt">
+                <source>label.print_format_weight</source>
+                <target>Svoris (g)</target>
+            </trans-unit>
+            <trans-unit id="6Lc0Irt">
+                <source>label.print_format_width</source>
+                <target>Plotis (cm)</target>
+            </trans-unit>
+            <trans-unit id="CvpQfWC">
+                <source>label.print_formats</source>
+                <target>Atspaudų formatai</target>
+            </trans-unit>
+            <trans-unit id="r92g8g6">
+                <source>label.print_from</source>
+                <target>Nuo %price%</target>
+            </trans-unit>
+            <trans-unit id="m7Wj8CV">
+                <source>label.print_open_edition</source>
+                <target>Neribotas tiražas</target>
+            </trans-unit>
+            <trans-unit id="WFil_U1">
+                <source>label.print_order</source>
+                <target>Užsisakyti atspaudą</target>
+            </trans-unit>
+            <trans-unit id="G7HeuYD">
+                <source>label.print_order_basket</source>
+                <target>Užsakymas</target>
+            </trans-unit>
+            <trans-unit id="Pn368R1">
+                <source>label.print_order_copies</source>
+                <target>Egzemplioriai</target>
+            </trans-unit>
+            <trans-unit id="JEnPlX0">
+                <source>label.print_order_date</source>
+                <target>Data</target>
+            </trans-unit>
+            <trans-unit id="OBoYCOc">
+                <source>label.print_order_last_error</source>
+                <target>Paskutinis atmetimas</target>
+            </trans-unit>
+            <trans-unit id="Yts5SOD">
+                <source>label.print_order_no_certificate</source>
+                <target>Šiame užsakyme numeruotų egzempliorių nėra.</target>
+            </trans-unit>
+            <trans-unit id="qlsMM.9">
+                <source>label.print_order_provider</source>
+                <target>Laboratorija</target>
+            </trans-unit>
+            <trans-unit id=".316tjt">
+                <source>label.print_order_reference</source>
+                <target>Laboratorijos kodas</target>
+            </trans-unit>
+            <trans-unit id="8YK9CzQ">
+                <source>label.print_order_refunded</source>
+                <target>Pinigai už užsakymą grąžinti prieš išsiunčiant jį laboratorijai: užsakymas atšauktas, jo numeriai grąžinti į tiražą.</target>
+            </trans-unit>
+            <trans-unit id="in9WvOA">
+                <source>label.print_order_refunded_at_lab</source>
+                <target>Pinigai už užsakymą grąžinti po to, kai jis išsiųstas laboratorijai: atšaukite jį laboratorijoje.</target>
+            </trans-unit>
+            <trans-unit id="EKXMnK8">
+                <source>label.print_order_released</source>
+                <target>Užsakymas vėl išsiųstas laboratorijai.</target>
+            </trans-unit>
+            <trans-unit id="im.5FTV">
+                <source>label.print_order_sent_at</source>
+                <target>Perdavimo laboratorijai data</target>
+            </trans-unit>
+            <trans-unit id="9w1kDsQ">
+                <source>label.print_order_shipped_at</source>
+                <target>Išsiuntimo data</target>
+            </trans-unit>
+            <trans-unit id="rYNTtHr">
+                <source>label.print_order_state</source>
+                <target>Būsena</target>
+            </trans-unit>
+            <trans-unit id="tQ04eC0">
+                <source>label.print_order_test_mode</source>
+                <target>Bandomasis užsakymas: niekas nespausdinama ir nenumeruojama.</target>
+            </trans-unit>
+            <trans-unit id="VyMGZKs">
+                <source>label.print_orders</source>
+                <target>Atspaudų užsakymai</target>
+            </trans-unit>
+            <trans-unit id="dZ.ivsQ">
+                <source>label.print_remaining</source>
+                <target>Likę egzemplioriai: %count% iš %total%</target>
+            </trans-unit>
+            <trans-unit id="lRZj_wk">
+                <source>label.print_sale_open</source>
+                <target>Pradėti pardavimą</target>
+            </trans-unit>
+            <trans-unit id="gtGKU6i">
+                <source>label.print_test_mode</source>
+                <target>Atspaudų bandomasis režimas: joks užsakymas iš tikrųjų nebus nei išspausdintas, nei išsiųstas.</target>
+            </trans-unit>
+            <trans-unit id="kh.HNzi">
+                <source>label.print_test_mode_disable</source>
+                <target>Išjungti atspaudų bandomąjį režimą</target>
+            </trans-unit>
+            <trans-unit id="1652ekz">
+                <source>label.print_test_mode_enable</source>
+                <target>Įjungti atspaudų bandomąjį režimą</target>
+            </trans-unit>
+            <trans-unit id="Lh2qFEJ">
+                <source>label.print_unavailable</source>
+                <target>Šis atspaudas nebesiūlomas.</target>
+            </trans-unit>
+            <trans-unit id="N5_e4XX">
+                <source>label.print_unavailable_after_payment</source>
+                <target>Apmokėtas atspaudas nebeparduodamas (nuotrauka pašalinta arba formatas ištrintas): užsakymą reikia sutvarkyti rankiniu būdu.</target>
+            </trans-unit>
+            <trans-unit id="uPsqmgW">
+                <source>label.qrcode</source>
+                <target>QR kodas</target>
+            </trans-unit>
+            <trans-unit id="EtxgfyH">
+                <source>label.qrcode_help</source>
+                <target>Šios galerijos QR kodas, kurį galima atspausdinti ant kortelės, skrajutės ar parodos etiketės.</target>
+            </trans-unit>
+            <trans-unit id="uKaQklK">
+                <source>label.rights_reserved</source>
+                <target>Visos teisės saugomos</target>
+            </trans-unit>
+            <trans-unit id="0kGqgMZ">
+                <source>label.slug</source>
+                <target>URL pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="dtyJZly">
+                <source>label.slug_help</source>
+                <target>Geriausia – artimas pavadinimui (be diakritinių ženklų, didžiųjų raidžių ir tarpų). Keičiamas paspaudus spynelę; peradresavimas išsaugo pozicijas paieškos sistemose.</target>
+            </trans-unit>
+            <trans-unit id=".SmM2FN">
+                <source>label.thumbnail</source>
+                <target>Miniatiūra</target>
+            </trans-unit>
+            <trans-unit id="ZIbme0L">
+                <source>label.title</source>
+                <target>Pavadinimas</target>
+            </trans-unit>
+            <trans-unit id="djuVZpi">
+                <source>print_paper.german_etching</source>
+                <target>Aksominės faktūros 100 % medvilnės popierius, ant kurio puikiai atrodo nespalvotos nuotraukos, architektūra ir medžiagų tekstūros. Tinkamiausias pasirašomiems atspaudams.</target>
+            </trans-unit>
+            <trans-unit id="cEj6yZ5">
+                <source>print_paper.lustre</source>
+                <target>Satininis fotografinis popierius, kurio lengvas perlamutrinis blizgesys išlaiko sodrias spalvas: kasdienis atspaudas, geriausiai tinkantis transporto priemonių, gėlių ar grafičių nuotraukoms.</target>
+            </trans-unit>
+            <trans-unit id="cGMKkg8">
+                <source>print_paper.matte</source>
+                <target>Matinis meninis popierius, visai be atspindžių, todėl blizgesys neužgožia nė vienos vaizdo detalės: santūrus, įrėminti paruoštas atspaudas.</target>
+            </trans-unit>
+            <trans-unit id="DibaQIb">
+                <source>print_paper.photo_rag</source>
+                <target>Lygus 100 % medvilnės popierius, patikimiausias iš meninių: jis išryškina smulkias detales ir tinka bet kokiai temai. Rinkitės jį, jei abejojate.</target>
+            </trans-unit>
+            <trans-unit id="HFrOJ4w">
+                <source>text.meta_category</source>
+                <target>„%category%“ – nuotraukų ir vaizdo įrašų galerija svetainėje %site%, kurią galima naršyti internetu. %summary%</target>
+            </trans-unit>
+            <trans-unit id="qFKsnoI">
+                <source>text.meta_gallery</source>
+                <target>Visos nuotraukų ir vaizdo įrašų galerijos svetainėje %site%: naršykite jas internetu vieną po kitos.</target>
+            </trans-unit>
+            <trans-unit id="ANvhc5C">
+                <source>text.meta_media</source>
+                <target>„%media%“ iš galerijos „%category%“ svetainėje %site% – žiūrėkite internetu.</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

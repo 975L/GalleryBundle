@@ -1,5 +1,12 @@
 # ChangeLog
 
+## v1.36.0
+
+Interface in twelve more languages
+
+- Interface in Greek, Romanian, Czech, Slovak, Hungarian, Bulgarian, Croatian, Slovenian, Estonian, Latvian, Lithuanian and Icelandic, the spoken narrations staying in English, French and Spanish (01/01/2027)
+- French screens: "Graphiques du site" quoted under its real name (01/01/2027)
+
 ## v1.35.1
 
 CI actions up to date

@@ -53,7 +53,7 @@ class GalleryEmailTemplateProviderTest extends TestCase
         $translator = new Translator('fr');
         $translator->setFallbackLocales(['fr']);
         $translator->addLoader('xlf', new XliffFileLoader());
-        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
+        foreach (['fr', 'en', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'] as $locale) {
             $translator->addResource('xlf', __DIR__ . '/../../translations/gallery.' . $locale . '.xlf', $locale, 'gallery');
         }
 

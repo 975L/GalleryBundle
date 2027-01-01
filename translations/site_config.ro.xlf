@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="ro" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Lățimea passe-partout-ului care încadrează un fișier media afișat: "none" (fără cadru, fotografia simplă), "thin" (10 px, implicit) sau "wide" (25 px). Culoarea lui este cea a cernelii temei, albă pe o galerie închisă și neagră pe o galerie deschisă; se setează separat în acest grup.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Numărul de zile calendaristice, inclusiv ziua de azi, pentru care galeria automată arată fișierele media adăugate. Dacă nu s-a adăugat nimic în această perioadă, revine la ultima zi cu o adăugare, astfel încât nu este niciodată goală cât timp există o fotografie. Gol sau sub 1, galeria este închisă: nu se aplică nicio valoare în loc.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Numărul maxim de fișiere media afișate de galeria automată. El protejează ziua în care a intrat dintr-odată o fototecă întreagă – migrare, import – și care altfel ar umple pagina cu mii de miniaturi. Peste această limită, sunt afișate doar cele mai recente. Gol sau sub 1, galeria este închisă.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adresa paginii care spune cum pot fi folosite fotografiile site-ului și cum se cere dreptul de a le folosi (modelul legal „Licența fotografiilor”), o cale a site-ului precum /pages/licence-photos sau un URL complet. Este publicată în datele structurate ale fiecărei fotografii ca licență a ei ("license") când galeria păstrează toate drepturile rezervate și ca pagină de unde se obține o licență ("acquireLicensePage") când fotografia nu este propusă ca print: aceasta este informația pe care Google o citește pentru a afișa insigna „Licențiabilă” în Google Imagini. Gol, nu se publică nimic, cu excepția licenței Creative Commons a unei galerii care a ales una.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Cheia furnizată de laborator, care autentifică fiecare comandă trimisă. Inutilă cu „manual”. Completarea ei nu deschide magazinul: caseta „Vânzare de printuri” face acest lucru.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Cheia contului sandbox, diferită de cea de producție: la Prodigi, același cont le are pe amândouă, cu câte un secret diferit pentru fiecare. Aceasta este folosită cât timp „Laborator în mod de testare” este bifat – cele două se păstrează alături, fără a fi nevoie să lipiți din nou un secret pentru a trece de la una la alta.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>O comandă de print numerotat așteaptă în zona de administrare până când îi semnați certificatul și pleacă la laborator abia după ce este eliberată. Debifați dacă vă ocupați separat de certificat: comanda pleacă atunci ca o ediție deschisă, iar e-mailul care vă amintește să semnați vă parvine oricum.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Deschide magazinul de printuri: butonul de comandă apare sub fotografiile marcate „Disponibil ca print”, iar comenzile plătite pleacă la laborator. Cât timp este debifat, tot restul poate fi configurat și testat fără ca publicul să vadă ceva.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Numele laboratorului care imprimă – „prodigi” pentru imprimare la cerere, „manual” pentru a plasa chiar dumneavoastră comenzile din zona de administrare. Un site care și-a scris propriul driver îi pune aici numele.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Trimite comenzile în mediul de testare al laboratorului: sunt acceptate, nimic nu este imprimat și nimic nu este debitat. De debifat în ziua deschiderii, nu mai devreme – altfel, fiecare încercare este un print real, plătit.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Calea, pornind din public/, a imaginii semnăturii aplicate pe fișierele de imprimare. Este recompusă la dimensiunea printului, nu preluată din imaginea web, care ar fi neclară odată mărită. Gol, printurile pleacă fără semnătură.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Numărul maxim de fotografii afișate de galeria printurilor. Ea reunește fotografiile bifate „Disponibil ca print”, indiferent de galeria lor. Gol sau sub 1, galeria este închisă.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Afișează o inimă sub o fotografie, pe care vizitatorii apasă pentru a spune că le place. Un singur gest, fără notă: pagina arată câte persoane au apreciat-o</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Primul segment al URL-urilor publice ale galeriei, de ex. "gallery" pentru /gallery/ma-categorie. Modificarea este imediată, dar vechile URL-uri vor afișa o pagină negăsită: prevedeți o redirecționare dacă sunt indexate. Gol, se aplică prefixul "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: o fotografie aleasă la întâmplare dintre cele încă nepublicate pe rețele. oldest: de la cea mai veche la cea mai recentă.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Stil gata de folosit al galeriei, aplicat indexului, categoriilor și fiecărui fișier media: "light" (pagină alb murdar) sau "dark" (pagină aproape neagră). Stilul redefinește culorile site-ului doar pentru aceste pagini – fundal, text, titluri, linkuri, bară de navigare și subsol inclusiv – și are prioritate față de modul întunecat al site-ului. Gol, galeria preia culorile site-ului, ca înainte.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Dezactivat (implicit): miniatura își umple pătratul, decupată central, ceea ce ascunde marginile unei fotografii care nu este pătrată. Activat: fotografia întreagă încape în pătrat, iar benzile rămase în jur iau culoarea tokenului --gallery-thumb-background. Fișierul miniaturii conține fotografia întreagă în ambele cazuri, se schimbă doar afișarea: comutarea este imediată și nu regenerează nimic.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Culoarea care acoperă pagina în spatele imaginii deschise la rezoluție înaltă. Gol: se aplică rgba(0, 0, 0, 0.9). O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Fundalul insignei care marchează o miniatură ce deschide un player video. Gol: se aplică rgba(0, 0, 0, 0.55). O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Culoarea triunghiului din insigna video. Gol: se aplică albul #fff. O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Culoarea căii de navigare care deschide fiecare pagină a galeriei. Gol: se aplică color-mix(in srgb, var(--text) 60%, var(--background)). O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Culoarea autorilor și a drepturilor rezervate afișate sub un fișier media. Gol: se aplică color-mix(in srgb, var(--text) 60%, var(--background)). O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Culoarea passe-partout-ului care încadrează un fișier media afișat; lățimea lui se setează separat în acest grup. Gol: se aplică var(--text), cerneala temei, albă pe o galerie închisă și neagră pe o galerie deschisă, fiindcă un cadru de culoarea fundalului este un cadru invizibil. O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Culoarea vârfului săgeților înapoi/înainte așezate pe fișierul media. Gol: se aplică albul #fff, fiindcă săgețile stau pe fotografie, nu pe pagină. O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Fundalul butonului săgeților înapoi/înainte. Gol: se aplică rgba(0, 0, 0, 0.55). O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Culoarea vârfului săgeților la trecerea cu mouse-ul și la focalizarea de la tastatură. Gol: se aplică var(--gallery-nav-color), culoarea săgeților. O culoare CSS: hexazecimal cu # (#ff0000), rgb() sau nume.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Cadru în jurul fișierelor media</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Galerie automată: număr de zile</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Galerie automată: număr maxim de fișiere media</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerie: pagina condițiilor de utilizare a fotografiilor</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Cheia API a laboratorului</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Cheia API de testare a laboratorului</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Reține edițiile limitate până la semnare</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Vânzare de printuri</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laborator</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laborator în mod de testare</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Semnătura printurilor</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galeria printurilor: număr maxim de fotografii</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Aprecieri pentru fișierele media</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Prefixul URL-urilor galeriei</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Ordinea de publicare a fotografiilor</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Stilul galeriei</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Miniaturi care arată fotografia întreagă</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerie: fundalul ferestrei lightbox</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerie: fundalul insignei video</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerie: culoarea insignei video</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerie: culoarea căii de navigare</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerie: culoarea autorilor foto</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerie: culoarea passe-partout-ului</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerie: culoarea săgeților</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerie: fundalul săgeților</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerie: culoarea săgeților la trecerea cu mouse-ul</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="sl" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Širina paspartuja okrog prikazane predstavnosti: „none“ (brez okvira, samo fotografija), „thin“ (10 px, privzeto) ali „wide“ (25 px). Njegova barva je barva črnila teme, bela v temni galeriji in črna v svetli; nastavite jo posebej v tej skupini.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Število koledarskih dni, vključno z današnjim, za katere samodejna galerija prikazuje dodane predstavnosti. Če v tem obdobju ni bilo dodano nič, pokaže zadnji dan, ko je bilo kaj dodano, zato nikoli ni prazna, dokler obstaja vsaj ena fotografija. Če je polje prazno ali je vrednost manjša od 1, je galerija zaprta: namesto nje se ne uporabi nobena druga vrednost.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Največje število predstavnosti, ki jih prikaže samodejna galerija. Varuje pred dnem, ko je bila celotna fototeka dodana naenkrat – ob prenosu ali uvozu – in bi stran sicer napolnilo na tisoče sličic. Nad to mejo so prikazane samo najnovejše. Če je polje prazno ali je vrednost manjša od 1, je galerija zaprta.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Naslov strani, ki pove, kako je dovoljeno uporabljati fotografije spletnega mesta in kako zaprositi za to pravico (predloga pravnega besedila „Licenca fotografij“): pot na spletnem mestu, kot je /pages/licence-photos, ali celoten URL. V strukturiranih podatkih vsake fotografije se objavi kot njena licenca („license“), kadar so za njeno galerijo vse pravice pridržane, in kot stran za pridobitev licence („acquireLicensePage“), kadar fotografija ni na voljo kot odtis: to prebere Google, da v Googlu Slike prikaže oznako o licenci. Če je polje prazno, se ne objavi nič, razen licence Creative Commons pri galeriji, ki jo ima izbrano.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Ključ, ki ga izda laboratorij in potrjuje pristnost vsakega poslanega naročila. Pri „manual“ ni potreben. Vnos ključa ne odpre trgovine: to stori potrditveno polje „Prodaja odtisov“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Ključ računa za preizkušanje, ločen od produkcijskega: pri ponudniku Prodigi ima isti račun oba, vsakega s svojo skrivnostjo. Ta ključ se uporablja, dokler je potrjeno „Laboratorij v preizkusnem načinu“ – oba sta shranjena drug ob drugem, zato ob preklopu ni treba znova lepiti skrivnosti.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Naročilo oštevilčenega odtisa v skrbništvu čaka, da podpišete njegov certifikat, in gre v laboratorij šele, ko ga sprostite. Počistite, če certifikat urejate sami: naročilo se tedaj odpošlje kot pri odprti izdaji, e-sporočilo z opomnikom za podpis pa vseeno prejmete.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Odpre trgovino z odtisi: pod fotografijami z oznako „Na voljo kot odtis“ se pojavi gumb za naročilo, plačana naročila pa gredo v laboratorij. Dokler polje ni potrjeno, lahko vse drugo nastavite in preizkusite, ne da bi bilo kaj vidno javnosti.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Ime laboratorija, ki tiska – „prodigi“ za tisk po naročilu, „manual“ za ročno oddajo naročil iz skrbništva. Spletno mesto z lastnim gonilnikom tu vpiše njegovo ime.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Naročila pošilja v preizkusno okolje laboratorija: so sprejeta, a nič se ne natisne in nič se ne zaračuna. Počistite na dan odprtja, in ne prej – sicer je vsak preizkus pravi, plačan odtis.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Pot, od mape public/, do slike podpisa, ki se doda datotekam za tisk. Podpis se znova sestavi v velikosti odtisa in se ne prevzame iz spletne slike, ki bi bila po povečavi zamegljena. Če je polje prazno, so odtisi brez podpisa.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Največje število fotografij, ki jih prikaže galerija odtisov. Združuje fotografije, pri katerih je potrjeno „Na voljo kot odtis“, ne glede na njihovo galerijo. Če je polje prazno ali je vrednost manjša od 1, je galerija zaprta.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Pod fotografijo prikaže srček, ki ga obiskovalci kliknejo, kadar jim je všeč. En sam klik, brez ocene: stran pokaže, koliko ljudem je všeč</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Prvi del javnih naslovov URL galerije, npr. „gallery“ za /gallery/moja-kategorija. Sprememba začne veljati takoj, vendar stari naslovi URL vrnejo stran z napako 404: če so indeksirani, predvidite preusmeritev. Če je polje prazno, se uporabi predpona „gallery“.</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: fotografija, izbrana naključno med tistimi, ki na omrežjih še niso objavljene. oldest: od najstarejše do najnovejše.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Pripravljen slog galerije, uporabljen za kazalo, kategorije in vsako predstavnost: „light“ (skoraj bela stran) ali „dark“ (skoraj črna stran). Slog samo za te strani na novo določi barve spletnega mesta – vključno z ozadjem, besedilom, naslovi, povezavami, vrstico za krmarjenje in nogo – in ima prednost pred temnim načinom spletnega mesta. Če je polje prazno, galerija kot doslej uporablja barve spletnega mesta.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Izklopljeno (privzeto): sličica zapolni svoj kvadrat in je obrezana na sredino, kar skrije robove fotografije, ki ni kvadratna. Vklopljeno: v kvadratu je vidna cela fotografija, pasova ob njej pa prevzameta barvo žetona --gallery-thumb-background. Datoteka sličice v obeh primerih vsebuje celo fotografijo, spremeni se samo prikaz: preklop je takojšen in ničesar ne ustvari znova.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Barva, ki zastre stran za odprto sliko v visoki ločljivosti. Če je polje prazno, se uporabi rgba(0, 0, 0, 0.9). Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Ozadje oznake na sličici, ki odpre predvajalnik videoposnetka. Če je polje prazno, se uporabi rgba(0, 0, 0, 0.55). Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Barva trikotnika na oznaki videoposnetka. Če je polje prazno, se uporabi bela #fff. Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Barva poti do strani na vrhu vsake strani galerije. Če je polje prazno, se uporabi color-mix(in srgb, var(--text) 60%, var(--background)). Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Barva navedbe avtorjev in pridržanih pravic pod predstavnostjo. Če je polje prazno, se uporabi color-mix(in srgb, var(--text) 60%, var(--background)). Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Barva paspartuja okrog prikazane predstavnosti; njegovo širino nastavite posebej v tej skupini. Če je polje prazno, se uporabi var(--text), barva črnila teme: bela v temni galeriji in črna v svetli, saj je okvir v barvi ozadja neviden. Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Barva puščic za prejšnjo in naslednjo predstavnost, ki ležita na sliki. Če je polje prazno, se uporabi bela #fff, saj sta puščici na fotografiji in ne na strani. Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Ozadje gumbov s puščicama za prejšnjo in naslednjo predstavnost. Če je polje prazno, se uporabi rgba(0, 0, 0, 0.55). Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Barva puščic, ko je nad njimi kazalec ali jih izberete s tipkovnico. Če je polje prazno, se uporabi var(--gallery-nav-color), torej barva puščic. Barva CSS: šestnajstiški zapis z znakom # (#ff0000), rgb() ali ime.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Okvir okrog predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Samodejna galerija: število dni</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Samodejna galerija: največje število predstavnosti</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerija: stran s pogoji uporabe fotografij</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Ključ API laboratorija</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Preizkusni ključ API laboratorija</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Zadrži omejene izdaje do podpisa</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Prodaja odtisov</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorij</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorij v preizkusnem načinu</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Podpis na odtisih</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Galerija odtisov: največje število fotografij</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Všečki pri predstavnostih</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Predpona naslovov URL galerije</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Vrstni red objavljanja fotografij</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Slog galerije</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Sličice prikazujejo celo fotografijo</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerija: ozadje povečane slike</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerija: ozadje oznake videoposnetka</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerija: barva oznake videoposnetka</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerija: barva poti do strani</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerija: barva navedbe avtorjev</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerija: barva paspartuja</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerija: barva puščic</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerija: ozadje puščic</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerija: barva puščic ob prehodu kazalca</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

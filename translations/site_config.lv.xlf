@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="lv" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Paspartū platums ap parādīto multivides failu: "none" (bez rāmja, tikai fotoattēls), "thin" (10 px, noklusējums) vai "wide" (25 px). Tā krāsa ir motīva teksta krāsa – balta tumšā galerijā un melna gaišā; to iestata atsevišķi šajā pašā grupā.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Kalendāro dienu skaits, ieskaitot šodienu, par kurām automātiskā galerija rāda pievienotos multivides failus. Ja šajā laikposmā nekas nav pievienots, tā rāda pēdējo dienu, kurā kaut kas tika pievienots, tāpēc tā nekad nav tukša, kamēr ir kaut viens fotoattēls. Ja lauks ir tukšs vai vērtība mazāka par 1, galerija ir slēgta: nekāda cita vērtība tās vietā netiek lietota.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Lielākais multivides failu skaits, ko rāda automātiskā galerija. Tas pasargā dienā, kad vienā reizē ienāk visa fototēka (pārnešana, imports), kas citādi aizpildītu lapu ar tūkstošiem sīktēlu. Virs šī skaita tiek rādīti tikai jaunākie. Ja lauks ir tukšs vai vērtība mazāka par 1, galerija ir slēgta.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Adrese lapai, kurā paskaidrots, kā drīkst izmantot vietnes fotoattēlus un kā lūgt atļauju (juridiskā veidne “Fotoattēlu licence”): vietnes ceļš, piemēram, /pages/licence-photos, vai pilns URL. Katra fotoattēla strukturētajos datos tā tiek publicēta kā licence ("license"), ja galerija patur visas tiesības, un kā lapa, kurā iegūt licenci ("acquireLicensePage"), ja fotoattēls netiek piedāvāts kā izdruka: to nolasa Google, lai pakalpojumā Google attēli rādītu nozīmīti par licencējamu attēlu. Ja lauks ir tukšs, nekas netiek publicēts, izņemot Creative Commons licenci galerijai, kas tādu izvēlējusies.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Laboratorijas izsniegta atslēga, kas autentificē katru nosūtīto pasūtījumu. Ar “manual” tā nav vajadzīga. Tās ievadīšana neatver veikalu: to dara izvēles rūtiņa “Izdruku pārdošana”.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Izmēģinājumu vides konta atslēga, kas atšķiras no ražošanas vides atslēgas: Prodigi vienā kontā ir abas, katra ar savu slepeno vērtību. Šī tiek izmantota, kamēr ir atzīmēts “Laboratorija testa režīmā” – abas glabājas līdzās, tāpēc, pārejot no vienas uz otru, nekas nav jāielīmē no jauna.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Numurētas izdrukas pasūtījums gaida administrēšanas vidē, līdz parakstāt tā sertifikātu, un nonāk laboratorijā tikai pēc atbrīvošanas. Noņemiet atzīmi, ja sertifikātu kārtojat paši: tad pasūtījums aiziet kā neierobežota tirāža, bet e-pasta atgādinājumu par parakstīšanu jūs saņemsiet tik un tā.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Atver izdruku veikalu: zem fotoattēliem ar atzīmi “Pārdodams kā izdruka” parādās pasūtīšanas poga, un apmaksātie pasūtījumi tiek nosūtīti laboratorijai. Kamēr atzīmes nav, visu pārējo var konfigurēt un pārbaudīt, apmeklētājiem neko neredzot.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Laboratorijas nosaukums, kura drukā: “prodigi” drukai pēc pieprasījuma, “manual”, lai pasūtījumus veiktu paši no administrēšanas vides. Vietne ar savu draiveri šeit norāda tā nosaukumu.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Sūta pasūtījumus uz laboratorijas testa vidi: tie tiek pieņemti, bet nekas netiek drukāts un nauda netiek iekasēta. Noņemiet atzīmi atvēršanas dienā, ne agrāk – citādi katrs izmēģinājums ir īsta, apmaksāta izdruka.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Ceļš no mapes public/ uz paraksta attēlu, ko uzliek drukas failiem. Tas tiek izveidots no jauna izdrukas izmērā, nevis ņemts no tīmekļa attēla, kas palielināts būtu neskaidrs. Ja lauks ir tukšs, izdrukas tiek sūtītas bez paraksta.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Lielākais fotoattēlu skaits, ko rāda izdruku galerija. Tajā apkopoti fotoattēli ar atzīmi “Pārdodams kā izdruka” no visām galerijām. Ja lauks ir tukšs vai vērtība mazāka par 1, galerija ir slēgta.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Rāda zem fotoattēla sirsniņu, uz kuras apmeklētāji klikšķina, lai pateiktu, ka tas viņiem patīk. Viens klikšķis, bez vērtējuma: lapa rāda, cik cilvēkiem tas paticis</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Galerijas publisko URL pirmais segments, piem., "gallery" adresei /gallery/ma-categorie. Izmaiņas stājas spēkā uzreiz, bet iepriekšējie URL atgriež kļūdu, ka lapa nav atrasta: izveidojiet pāradresāciju, ja tie ir indeksēti. Ja lauks ir tukšs, tiek lietots prefikss "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: nejauši izvēlēts fotoattēls no tiem, kas vēl nav publicēti sociālajos tīklos. oldest: no vecākā līdz jaunākajam.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Gatavs galerijas stils, ko lieto indeksam, kategorijām un katram multivides failam: "light" (gandrīz balta lapa) vai "dark" (gandrīz melna lapa). Stils maina vietnes krāsas tikai šajās lapās – fonu, tekstu, virsrakstus, saites, arī navigācijas joslu un kājeni – un ir pārāks par vietnes tumšo režīmu. Ja lauks ir tukšs, galerija izmanto vietnes krāsas kā līdz šim.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Izslēgts (noklusējums): sīktēls aizpilda savu kvadrātu un ir apgriezts ap centru, tāpēc fotoattēlam, kas nav kvadrātveida, malas nav redzamas. Ieslēgts: kvadrātā ietilpst viss fotoattēls, un joslas ap to iegūst mainīgā --gallery-thumb-background krāsu. Abos gadījumos sīktēla failā ir viss fotoattēls, mainās tikai attēlojums: pārslēgšana ir tūlītēja un neko neģenerē no jauna.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Krāsa, kas aizklāj lapu aiz atvērtā augstas izšķirtspējas attēla. Ja lauks ir tukšs, lieto rgba(0, 0, 0, 0.9). CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Fons nozīmītei uz sīktēla, kas atver video atskaņotāju. Ja lauks ir tukšs, lieto rgba(0, 0, 0, 0.55). CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Video nozīmītes trijstūra krāsa. Ja lauks ir tukšs, lieto balto #fff. CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Atrašanās ceļa krāsa katras galerijas lapas sākumā. Ja lauks ir tukšs, lieto color-mix(in srgb, var(--text) 60%, var(--background)). CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Zem multivides faila rādīto autoru un aizsargāto tiesību krāsa. Ja lauks ir tukšs, lieto color-mix(in srgb, var(--text) 60%, var(--background)). CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Krāsa paspartū, kas ierāmē parādīto multivides failu; tā platumu iestata atsevišķi šajā pašā grupā. Ja lauks ir tukšs, lieto var(--text), motīva teksta krāsu – baltu tumšā galerijā un melnu gaišā, jo rāmis fona krāsā nebūtu redzams. CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Krāsa uz multivides faila novietotajām iepriekšējā/nākamā attēla bultiņām. Ja lauks ir tukšs, lieto balto #fff, jo bultiņas atrodas uz fotoattēla, nevis uz lapas. CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Iepriekšējā/nākamā attēla bultiņu pogas fons. Ja lauks ir tukšs, lieto rgba(0, 0, 0, 0.55). CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Bultiņas krāsa, uzvirzot kursoru vai fokusējot ar tastatūru. Ja lauks ir tukšs, lieto var(--gallery-nav-color), bultiņu krāsu. CSS krāsa: heksadecimāls kods ar # (#ff0000), rgb() vai nosaukums.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Rāmis ap multivides failiem</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Automātiskā galerija: dienu skaits</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Automātiskā galerija: lielākais multivides failu skaits</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Galerija: fotoattēlu izmantošanas noteikumu lapa</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>Laboratorijas API atslēga</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Laboratorijas testa API atslēga</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Aizturēt ierobežotas tirāžas pasūtījumus līdz parakstīšanai</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Izdruku pārdošana</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Laboratorija</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Laboratorija testa režīmā</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Izdruku paraksts</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Izdruku galerija: lielākais fotoattēlu skaits</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>“Patīk” multivides failiem</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Galerijas URL prefikss</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Fotoattēlu publicēšanas secība</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Galerijas stils</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Sīktēli ar visu fotoattēlu</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Galerija: lightbox fons</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Galerija: video nozīmītes fons</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Galerija: video nozīmītes krāsa</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Galerija: atrašanās ceļa krāsa</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Galerija: autoru krāsa</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Galerija: paspartū krāsa</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Galerija: bultiņu krāsa</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Galerija: bultiņu fons</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Galerija: bultiņu krāsa, uzvirzot kursoru</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

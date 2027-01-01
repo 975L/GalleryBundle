@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="bg" datatype="plaintext" original="site_config.fr.xlf">
+        <body>
+            <trans-unit id="z1wl9ZU">
+                <source>description.gallery_frame</source>
+                <target>Ширина на паспартуто около показания медиен файл: "none" (без рамка, само снимката), "thin" (10 px, по подразбиране) или "wide" (25 px). Цветът му е основният цвят на темата, бял в тъмна галерия и черен в светла; задава се отделно в тази група.</target>
+            </trans-unit>
+            <trans-unit id="AHd3sWy">
+                <source>description.gallery_latest_days</source>
+                <target>Брой календарни дни, включително днешния, за които автоматичната галерия показва добавените медийни файлове. Ако през този период нищо не е добавено, тя се връща към последния ден с добавен файл, така че никога не е празна, докато съществува поне една снимка. Ако е празно или под 1, галерията е затворена: не се прилага друга стойност вместо тази.</target>
+            </trans-unit>
+            <trans-unit id="6QTN5rG">
+                <source>description.gallery_latest_max</source>
+                <target>Най-голям брой медийни файлове, които автоматичната галерия показва. Той предпазва в деня, в който цяла фототека е влязла наведнъж (прехвърляне, импортиране), иначе страницата би се напълнила с хиляди миниатюри. Над този брой се показват само най-новите. Ако е празно или под 1, галерията е затворена.</target>
+            </trans-unit>
+            <trans-unit id="FEm_w1D">
+                <source>description.gallery_license_url</source>
+                <target>Адрес на страницата, която обяснява как могат да се използват снимките на сайта и как се иска разрешение за това (правният шаблон „Лиценз за снимките“): път в сайта като /pages/licence-photos или пълен URL адрес. Публикува се в структурираните данни на всяка снимка като неин лиценз ("license"), когато галерията ѝ запазва всички права, и като страница за получаване на лиценз ("acquireLicensePage"), когато снимката не се предлага като отпечатък: това чете Google, за да покаже значката за лиценз в Google Изображения. Ако е празно, не се публикува нищо освен лиценза Creative Commons на галерия, за която е избран такъв.</target>
+            </trans-unit>
+            <trans-unit id="bj8kKWN">
+                <source>description.gallery_print_api_key</source>
+                <target>Ключ, предоставен от фотолабораторията, който удостоверява всяка изпратена поръчка. Не е нужен при „manual“. Попълването му не отваря магазина: това прави отметката „Продажба на отпечатъци“.</target>
+            </trans-unit>
+            <trans-unit id="JKmprXw">
+                <source>description.gallery_print_api_key_test</source>
+                <target>Ключ за тестовия акаунт, различен от ключа за реална работа: при Prodigi един акаунт има и двата, с различен секретен код за всеки. Използва се този ключ, докато „Фотолаборатория в тестов режим“ е отметнато – двата се пазят един до друг, без да се налага да поставяте отново секретен код при превключване.</target>
+            </trans-unit>
+            <trans-unit id="fP4OVMW">
+                <source>description.gallery_print_edition_hold</source>
+                <target>Поръчка на номериран отпечатък чака в административния панел, докато подпишете сертификата ѝ, и отива във фотолабораторията едва след като я освободите. Махнете отметката, ако се занимавате със сертификата сами: тогава поръчката тръгва като при неограничен тираж, а имейлът, който ви напомня да подпишете, пак ще пристигне.</target>
+            </trans-unit>
+            <trans-unit id="wHk0mCF">
+                <source>description.gallery_print_enabled</source>
+                <target>Отваря магазина за отпечатъци: бутонът за поръчка се появява под снимките, отбелязани с „Предлага се като отпечатък“, а платените поръчки отиват във фотолабораторията. Докато няма отметка, всичко останало може да се настройва и изпробва, без нищо да е видимо за посетителите.</target>
+            </trans-unit>
+            <trans-unit id="PqaY5vi">
+                <source>description.gallery_print_provider</source>
+                <target>Име на фотолабораторията, която печата: „prodigi“ за печат при поръчка, „manual“, за да подавате поръчките сами от административния панел. Сайт със собствен драйвер въвежда тук неговото име.</target>
+            </trans-unit>
+            <trans-unit id="Pfdmed3">
+                <source>description.gallery_print_sandbox</source>
+                <target>Изпраща поръчките към тестовата среда на фотолабораторията: те се приемат, но нищо не се печата и нищо не се таксува. Махнете отметката в деня на отварянето, не по-рано – иначе всеки опит е истински платен отпечатък.</target>
+            </trans-unit>
+            <trans-unit id="0NknSLg">
+                <source>description.gallery_print_signature</source>
+                <target>Път, започващ от public/, до изображението с подписа, който се поставя върху файловете за печат. Той се създава наново в размера на отпечатъка, а не се взема от уеб изображението, което би се размазало при увеличаване. Ако е празно, отпечатъците тръгват без подпис.</target>
+            </trans-unit>
+            <trans-unit id="ju2r8iI">
+                <source>description.gallery_printable_max</source>
+                <target>Най-голям брой снимки, които галерията с отпечатъци показва. Тя събира снимките с отметка „Предлага се като отпечатък“, независимо от галерията им. Ако е празно или под 1, галерията е затворена.</target>
+            </trans-unit>
+            <trans-unit id="wn2FpRV">
+                <source>description.gallery_rating</source>
+                <target>Показва сърце под снимката, върху което посетителите щракват, за да кажат, че я харесват. Само един жест, без оценка: страницата показва колко души са я харесали</target>
+            </trans-unit>
+            <trans-unit id="a033O9O">
+                <source>description.gallery_route_prefix</source>
+                <target>Първият сегмент от публичните URL адреси на галерията, напр. "gallery" за /gallery/ma-categorie. Промяната влиза в сила веднага, но старите URL адреси водят до ненамерена страница: предвидете пренасочване, ако са индексирани. Ако е празно, се използва префиксът "gallery".</target>
+            </trans-unit>
+            <trans-unit id="hoSnkz2">
+                <source>description.gallery_social_order</source>
+                <target>random: произволна снимка сред още непубликуваните в мрежите. oldest: от най-старата към най-новата.</target>
+            </trans-unit>
+            <trans-unit id="vqewYAX">
+                <source>description.gallery_style</source>
+                <target>Готов стил на галерията, който се прилага към индекса, категориите и всеки медиен файл: "light" (почти бяла страница) или "dark" (почти черна страница). Стилът предефинира цветовете на сайта само за тези страници – фон, текст, заглавия, линкове, включително навигационната лента и долния колонтитул – и има предимство пред тъмния режим на сайта. Ако е празно, галерията приема цветовете на сайта, както досега.</target>
+            </trans-unit>
+            <trans-unit id="GJDJnRp">
+                <source>description.gallery_thumbnail_whole</source>
+                <target>Изключено (по подразбиране): миниатюрата изпълва квадрата си, изрязана по центъра, което скрива краищата на снимка, която не е квадратна. Включено: цялата снимка се побира в квадрата, а ивиците около нея приемат цвета на токена --gallery-thumb-background. И в двата случая файлът на миниатюрата съдържа цялата снимка, променя се само показването: превключването е незабавно и не генерира нищо наново.</target>
+            </trans-unit>
+            <trans-unit id="fZWM8EJ">
+                <source>description.theme_color_gallery_backdrop</source>
+                <target>Цвят, който затъмнява страницата зад отворената висока резолюция. Ако е празно, се прилага rgba(0, 0, 0, 0.9). CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="yqacMzE">
+                <source>description.theme_color_gallery_badge</source>
+                <target>Фон на значката върху миниатюра, която отваря видеоплейър. Ако е празно, се прилага rgba(0, 0, 0, 0.55). CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="My2F0YV">
+                <source>description.theme_color_gallery_badge_text</source>
+                <target>Цвят на триъгълника във видеозначката. Ако е празно, се прилага бяло #fff. CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="_hsufUp">
+                <source>description.theme_color_gallery_breadcrumb</source>
+                <target>Цвят на навигационната пътека в началото на всяка страница от галерията. Ако е празно, се прилага color-mix(in srgb, var(--text) 60%, var(--background)). CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="MFMCksC">
+                <source>description.theme_color_gallery_credits</source>
+                <target>Цвят на авторите и запазените права, показани под медийния файл. Ако е празно, се прилага color-mix(in srgb, var(--text) 60%, var(--background)). CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="t7g1Sy9">
+                <source>description.theme_color_gallery_frame</source>
+                <target>Цвят на паспартуто около показания медиен файл; ширината му се задава отделно в тази група. Ако е празно, се прилага var(--text), основният цвят на темата: бял в тъмна галерия и черен в светла, защото рамка с цвета на фона си е невидима рамка. CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="Yy_JQfE">
+                <source>description.theme_color_gallery_nav</source>
+                <target>Цвят на стрелките за предишен и следващ върху медийния файл. Ако е празно, се прилага бяло #fff, тъй като стрелките са върху снимката, а не върху страницата. CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="Nd0mt8u">
+                <source>description.theme_color_gallery_nav_background</source>
+                <target>Фон на бутоните със стрелки за предишен и следващ. Ако е празно, се прилага rgba(0, 0, 0, 0.55). CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="4Nkzy4F">
+                <source>description.theme_color_gallery_nav_hover</source>
+                <target>Цвят на стрелката при посочване и при фокус от клавиатурата. Ако е празно, се прилага var(--gallery-nav-color), цветът на стрелките. CSS цвят: шестнадесетичен с неговия # (#ff0000), rgb() или име.</target>
+            </trans-unit>
+            <trans-unit id="xKXGBHT">
+                <source>label.gallery_frame</source>
+                <target>Рамка около медийните файлове</target>
+            </trans-unit>
+            <trans-unit id="JV7sMph">
+                <source>label.gallery_latest_days</source>
+                <target>Автоматична галерия: брой дни</target>
+            </trans-unit>
+            <trans-unit id="paiRW9j">
+                <source>label.gallery_latest_max</source>
+                <target>Автоматична галерия: най-голям брой медийни файлове</target>
+            </trans-unit>
+            <trans-unit id="OV5vUuM">
+                <source>label.gallery_license_url</source>
+                <target>Галерия: страница с условията за използване на снимките</target>
+            </trans-unit>
+            <trans-unit id="xRNwvo0">
+                <source>label.gallery_print_api_key</source>
+                <target>API ключ за фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="yRwtUE6">
+                <source>label.gallery_print_api_key_test</source>
+                <target>Тестов API ключ за фотолабораторията</target>
+            </trans-unit>
+            <trans-unit id="SHUl1ZW">
+                <source>label.gallery_print_edition_hold</source>
+                <target>Задържане на ограничените тиражи до подписването</target>
+            </trans-unit>
+            <trans-unit id="DPz9GXt">
+                <source>label.gallery_print_enabled</source>
+                <target>Продажба на отпечатъци</target>
+            </trans-unit>
+            <trans-unit id="m_TvWtA">
+                <source>label.gallery_print_provider</source>
+                <target>Фотолаборатория</target>
+            </trans-unit>
+            <trans-unit id="yQRuFun">
+                <source>label.gallery_print_sandbox</source>
+                <target>Фотолаборатория в тестов режим</target>
+            </trans-unit>
+            <trans-unit id="42wXpyI">
+                <source>label.gallery_print_signature</source>
+                <target>Подпис върху отпечатъците</target>
+            </trans-unit>
+            <trans-unit id="vdLtZx.">
+                <source>label.gallery_printable_max</source>
+                <target>Галерия с отпечатъци: най-голям брой снимки</target>
+            </trans-unit>
+            <trans-unit id="oYheJD4">
+                <source>label.gallery_rating</source>
+                <target>Харесвания на медийните файлове</target>
+            </trans-unit>
+            <trans-unit id="lbaVu72">
+                <source>label.gallery_route_prefix</source>
+                <target>Префикс на URL адресите на галерията</target>
+            </trans-unit>
+            <trans-unit id="3yib2AK">
+                <source>label.gallery_social_order</source>
+                <target>Ред на публикуване на снимките</target>
+            </trans-unit>
+            <trans-unit id="dSr2Xm2">
+                <source>label.gallery_style</source>
+                <target>Стил на галерията</target>
+            </trans-unit>
+            <trans-unit id="vZGtgaH">
+                <source>label.gallery_thumbnail_whole</source>
+                <target>Миниатюри с цялата снимка</target>
+            </trans-unit>
+            <trans-unit id="sk2ukrk">
+                <source>label.theme_color_gallery_backdrop</source>
+                <target>Галерия: фон на лайтбокса</target>
+            </trans-unit>
+            <trans-unit id="kv_lXZe">
+                <source>label.theme_color_gallery_badge</source>
+                <target>Галерия: фон на видеозначката</target>
+            </trans-unit>
+            <trans-unit id="o2chCN0">
+                <source>label.theme_color_gallery_badge_text</source>
+                <target>Галерия: цвят на видеозначката</target>
+            </trans-unit>
+            <trans-unit id="26mNhZU">
+                <source>label.theme_color_gallery_breadcrumb</source>
+                <target>Галерия: цвят на навигационната пътека</target>
+            </trans-unit>
+            <trans-unit id="YHSyo78">
+                <source>label.theme_color_gallery_credits</source>
+                <target>Галерия: цвят на авторите</target>
+            </trans-unit>
+            <trans-unit id="0k_i3KC">
+                <source>label.theme_color_gallery_frame</source>
+                <target>Галерия: цвят на паспартуто</target>
+            </trans-unit>
+            <trans-unit id="2jxfe7Q">
+                <source>label.theme_color_gallery_nav</source>
+                <target>Галерия: цвят на стрелките</target>
+            </trans-unit>
+            <trans-unit id="fdstJrr">
+                <source>label.theme_color_gallery_nav_background</source>
+                <target>Галерия: фон на стрелките</target>
+            </trans-unit>
+            <trans-unit id="_BDgn4k">
+                <source>label.theme_color_gallery_nav_hover</source>
+                <target>Галерия: цвят на стрелките при посочване</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

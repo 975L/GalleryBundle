@@ -37,7 +37,7 @@ class ProdigiCatalogueTest extends TestCase
     {
         foreach ($this->catalogue()->getEntries() as $entry) {
             $this->assertLessThanOrEqual(50, \strlen($entry->slug), $entry->slug);
-            $this->assertLessThanOrEqual(255, \strlen($entry->label), $entry->slug);
+            $this->assertLessThanOrEqual(255, mb_strlen($entry->label), $entry->slug);
             $this->assertLessThanOrEqual(100, \strlen($entry->sku), $entry->slug);
             $this->assertGreaterThan(0, $entry->widthCm, $entry->slug);
             $this->assertGreaterThan(0, $entry->heightCm, $entry->slug);
@@ -68,7 +68,7 @@ class ProdigiCatalogueTest extends TestCase
             $this->assertNotSame('', $entry->paper, $entry->slug);
             $this->assertNotSame('', $entry->paperDescription, $entry->slug);
             $this->assertLessThanOrEqual(100, \strlen($entry->paper), $entry->slug);
-            $this->assertLessThanOrEqual(255, \strlen($entry->paperDescription), $entry->slug);
+            $this->assertLessThanOrEqual(255, mb_strlen($entry->paperDescription), $entry->slug);
         }
     }
 
@@ -77,7 +77,7 @@ class ProdigiCatalogueTest extends TestCase
     {
         $ids = array_unique(array_map(static fn (PrintCatalogueEntry $entry): string => $entry->paperDescription, $this->catalogue()->getEntries()));
 
-        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl'] as $locale) {
+        foreach (['en', 'fr', 'es', 'it', 'no', 'pt', 'sv', 'nl', 'de', 'fi', 'da', 'pl', 'el', 'cs', 'hu', 'ro', 'sk', 'bg', 'hr', 'sl', 'et', 'lv', 'lt', 'is'] as $locale) {
             $sentences = [];
 
             foreach (simplexml_load_file(\dirname(__DIR__, 3) . '/translations/gallery.' . $locale . '.xlf')->file->body->{'trans-unit'} as $unit) {
@@ -86,7 +86,7 @@ class ProdigiCatalogueTest extends TestCase
 
             foreach ($ids as $id) {
                 $this->assertArrayHasKey($id, $sentences, $locale);
-                $this->assertLessThanOrEqual(255, \strlen($sentences[$id]), $id . ' ' . $locale);
+                $this->assertLessThanOrEqual(255, mb_strlen($sentences[$id]), $id . ' ' . $locale);
             }
         }
     }
